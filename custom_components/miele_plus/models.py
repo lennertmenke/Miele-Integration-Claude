@@ -54,6 +54,10 @@ def _temperature(entry: Any) -> float | None:
     return raw / 100
 
 
+# States in which the final elapsed time of the last program is kept
+_KEEP_ELAPSED_STATES = frozenset({MieleStatus.PROGRAM_ENDED, MieleStatus.PROGRAMMED})
+
+
 @dataclass
 class MieleDevice:
     """A single appliance."""
@@ -183,10 +187,11 @@ class MieleDevice:
     def display_elapsed_minutes(self) -> int | None:
         """Elapsed time that keeps the final value after the program ended.
 
-        Miele resets elapsedTime to 0 as soon as a program finishes.
+        Miele resets elapsedTime to 0 as soon as a program finishes and may
+        briefly report "programmed" right after the end.
         """
         elapsed = self.elapsed_minutes
-        if self.status_raw == MieleStatus.PROGRAM_ENDED and not elapsed:
+        if self.status_raw in _KEEP_ELAPSED_STATES and not elapsed:
             return self.last_elapsed_minutes or elapsed
         return elapsed
 
@@ -195,7 +200,7 @@ class MieleDevice:
         elapsed = self.elapsed_minutes
         if self.is_active and elapsed:
             self.last_elapsed_minutes = elapsed
-        elif self.status_raw not in (MieleStatus.PROGRAM_ENDED, None):
+        elif self.status_raw not in _KEEP_ELAPSED_STATES and self.status_raw is not None:
             self.last_elapsed_minutes = None
 
     @property
