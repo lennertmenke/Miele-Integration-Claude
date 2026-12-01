@@ -438,10 +438,11 @@ class MieleLastUpdateSensor(MieleSensor):
 
 @dataclass
 class _TotalData(ExtraStoredData):
+    total: float
     last_program_value: float | None
 
     def as_dict(self) -> dict[str, Any]:
-        return {"last_program_value": self.last_program_value}
+        return {"total": self.total, "last_program_value": self.last_program_value}
 
 
 class MieleTotalSensor(MieleEntity, RestoreSensor):
@@ -463,20 +464,25 @@ class MieleTotalSensor(MieleEntity, RestoreSensor):
     async def async_added_to_hass(self) -> None:
         """Restore the running total."""
         await super().async_added_to_hass()
-        if (last := await self.async_get_last_sensor_data()) is not None:
-            try:
-                self._total = float(last.native_value or 0)
-            except (TypeError, ValueError):
-                self._total = 0.0
-        if (extra := await self.async_get_last_extra_data()) is not None:
-            value = extra.as_dict().get("last_program_value")
-            self._last = float(value) if value is not None else None
+        # Our own extra data replaces RestoreSensor's, so the total is stored
+        # there; older versions only stored the baseline -> fall back to the
+        # last recorded state.
+        stored = extra.as_dict() if (extra := await self.async_get_last_extra_data()) else {}
+        total = stored.get("total")
+        if total is None and (state := await self.async_get_last_state()) is not None:
+            total = state.state
+        try:
+            self._total = float(total or 0)
+        except (TypeError, ValueError):
+            self._total = 0.0
+        value = stored.get("last_program_value")
+        self._last = float(value) if value is not None else None
         self._accumulate()
 
     @property
     def extra_restore_state_data(self) -> _TotalData:
         """Persist the per-program baseline."""
-        return _TotalData(self._last)
+        return _TotalData(self._total, self._last)
 
     @callback
     def _accumulate(self) -> None:
