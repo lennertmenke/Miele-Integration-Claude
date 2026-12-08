@@ -1,0 +1,3426 @@
+[
+{
+"id": "p-61ff865a",
+"part": "recht",
+"topic": "apog",
+"q": "Welche subjektiven Voraussetzungen braucht man für die Betriebserlaubnis einer Apotheke?",
+"a": "Geschäftsfähigkeit, Approbation als Apotheker, Zuverlässigkeit, keine gesundheitliche Ungeeignetheit zur Leitung einer Apotheke. Objektiv kommen geeignete Räume hinzu.",
+"src": "§ 2 ApoG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-92ae52e3",
+"part": "recht",
+"topic": "apbetro",
+"q": "Was muss der Apothekenleiter bei einer Nebentätigkeit beachten?",
+"a": "Jede weitere berufliche Tätigkeit ist der zuständigen Behörde anzuzeigen.",
+"src": "§ 2 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-de2ee326",
+"part": "recht",
+"topic": "apog",
+"q": "Wie wird eine Filialapotheke handelsrechtlich geführt und firmiert?",
+"a": "Als selbstständige Zweigniederlassung im Handelsregister (§ 13 HGB): räumlich selbstständig, betriebswirtschaftlich abhängig. Firmierung z. B. „Ring-Apotheke – Filialapotheke der Center-Apotheke, Inhaber: Apotheker XY“.",
+"src": "§ 13 HGB; ApoG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-6505f67c",
+"part": "recht",
+"topic": "apbetro",
+"q": "Wer gehört zum pharmazeutischen Personal?",
+"a": "Apotheker, PTA, Apothekerassistenten, Pharmazieingenieure, Apothekenassistenten, pharmazeutische Assistenten sowie Personen in der Ausbildung zum Apotheker- bzw. PTA-Beruf.",
+"src": "§§ 1a, 3 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-8690debd",
+"part": "recht",
+"topic": "apbetro",
+"q": "Welches pharmazeutische Personal arbeitet „unter Verantwortung“, welches „unter Aufsicht“ eines Apothekers?",
+"a": "Unter Verantwortung: Apothekerassistenten, Pharmazieingenieure (dürfen auch abgeben). Unter Aufsicht: PTA, pharmazeutische Assistenten und Personen in Ausbildung. Achtung: Die Folie ordnet das umgekehrt zu – im Zweifel mit § 3 ApBetrO abgleichen.",
+"src": "§ 3 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-a749e497",
+"part": "recht",
+"topic": "apbetro",
+"q": "Wer gehört zum nichtpharmazeutischen Personal und was darf es?",
+"a": "Apothekenhelfer, Apothekenfacharbeiter, PKA und Auszubildende dazu. Sie unterstützen das pharmazeutische Personal bei Herstellung, Prüfung, Abfüllung, Abpackung und Vorbereitung der Abgabe sowie bei Bedienung und Pflege der Geräte – keine pharmazeutischen Tätigkeiten.",
+"src": "§ 3 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-0318672a",
+"part": "recht",
+"topic": "apbetro",
+"q": "Was sind pharmazeutische Tätigkeiten?",
+"a": "Entwicklung, Herstellung, Prüfung und Abgabe von Arzneimitteln, Information und Beratung, Überprüfung der Arzneimittelvorräte (Krankenhaus) sowie Beobachtung, Sammlung und Auswertung von Arzneimittelrisiken und Medikationsfehlern.",
+"src": "§ 1a ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-124b5c9c",
+"part": "recht",
+"topic": "apog",
+"q": "Was braucht eine Apotheke für die Heimversorgung?",
+"a": "Schriftlichen Versorgungsvertrag nach § 12a ApoG, genehmigt von der Behörde. Inhalt u. a.: Überprüfung der Vorräte auf den Wohnbereichen, Unterweisung des Pflegepersonals, patientenbezogene Lagerung. Apotheke und Heim im selben oder benachbarten Kreis.",
+"src": "§ 12a ApoG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-af3b9968",
+"part": "recht",
+"topic": "apog",
+"q": "Welche Anforderungen gelten für den Versandhandel mit Arzneimitteln?",
+"a": "Erlaubnis nach § 11a ApoG, QM-System, Information bei Fristüberschreitung, Erfassung der Telefonnummer, Hinweis auf Arztkontakt bei Problemen, Beratung durch pharmazeutisches Personal (auch telefonisch), kostenfreie Zweitzustellung, Sendungsverfolgung, EU-Logo im Onlineshop.",
+"src": "§ 11a ApoG; § 17 Abs. 2a ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-c4a1fd1c",
+"part": "recht",
+"topic": "apbetro",
+"q": "Wann darf ein Arzneimittel nicht versendet werden?",
+"a": "Wenn zur sicheren Anwendung ein Informations- oder Beratungsbedarf besteht, der nur durch persönliche Beratung des Apothekers gedeckt werden kann.",
+"src": "§ 17 Abs. 2a ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-9a2c0d09",
+"part": "recht",
+"topic": "apbetro",
+"q": "Welche Mindestgröße müssen die Betriebsräume haben?",
+"a": "Öffentliche Apotheke: 110 m² (Offizin, Labor, ausreichender Lagerraum, Nachtdienstzimmer). Krankenhausapotheke: 200 m². Zweigapotheke braucht kein Labor.",
+"src": "§ 4 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-d1a5c088",
+"part": "recht",
+"topic": "apbetro",
+"q": "Welche Anforderungen stellt die ApBetrO an die Offizin?",
+"a": "Zugang zu öffentlichen Verkehrsflächen, Vertraulichkeit der Beratung, Abtrennung durch Wände/Türen von anderweitig genutzten Räumen und Ladenstraßen; wesentliche Raumveränderungen vorher der Behörde anzeigen. Apothekenübliche Waren nur in einem Umfang, der den Betrieb nicht beeinträchtigt.",
+"src": "§ 4 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-1e2ae85a",
+"part": "recht",
+"topic": "apbetro",
+"q": "Wie muss ein Ausgangsstoff mit Prüfzertifikat geprüft werden?",
+"a": "Quarantänelagerung bis zur Freigabe; Angaben des Zertifikats prüfen; Identität spezifisch nach Arzneibuch (keine rein organoleptische Prüfung, Beschreibung von Aussehen/Löslichkeit reicht nicht; Drogen: Mikroskopie). Lagerfrist festsetzen, Freigabe durch Apotheker, Standgefäß mit Prüfnummer und Lagerfrist kennzeichnen.",
+"src": "§ 6, § 11 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-b1954dc8",
+"part": "recht",
+"topic": "amg",
+"q": "Was bedeutet „Herstellen“ im Sinne des AMG?",
+"a": "Gewinnen, Anfertigen, Zubereiten, Be- und Verarbeiten, Umfüllen einschließlich Abfüllen, Abpacken, Kennzeichnen und Freigeben. Apotheken brauchen dafür im Rahmen des üblichen Apothekenbetriebs keine Herstellungserlaubnis.",
+"src": "§ 4 Abs. 14, § 13 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-3c0e4497",
+"part": "recht",
+"topic": "apbetro",
+"q": "Rezeptur vs. Defektur – Definition?",
+"a": "Rezeptur: im Einzelfall auf Verschreibung oder sonstige Anforderung einer einzelnen Person, nicht im Voraus hergestellt. Defektur: im Rahmen des üblichen Apothekenbetriebs im Voraus an einem Tag in bis zu 100 abgabefertigen Packungen (oder entsprechender Menge), aufgrund nachweislich häufiger ärztlicher Verschreibung.",
+"src": "§ 1a ApBetrO; § 21 Abs. 2 Nr. 1 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-bd9e5eb0",
+"part": "recht",
+"topic": "amg",
+"q": "Unter welchen Bedingungen darf eine Apotheke ein Arzneimittel einzeln importieren?",
+"a": "Im Herkunftsland verkehrsfähig, von Apotheke bestellt, in geringen Mengen, auf besondere Bestellung einzelner Personen, Abgabe im üblichen Apothekenbetrieb; aus Nicht-EU-Ländern bzw. für Rx nur auf ärztliche Verschreibung. Nur zulässig, wenn in Deutschland kein vergleichbares AM (Wirkstoff, Stärke, Anwendungsgebiet) verfügbar ist.",
+"src": "§ 73 Abs. 3 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-383ceb75",
+"part": "recht",
+"topic": "amg",
+"q": "Was muss bei einem Einzelimport dokumentiert werden?",
+"a": "Bezeichnung des AM, pharmazeutischer Unternehmer, Lieferant, Menge und Darreichungsform, Charge, Patient (Name, Anschrift), verschreibender Arzt, Datum von Bestellung und Abgabe, Namenszeichen des Apothekers, besondere Sicherheitshinweise.",
+"src": "§ 18 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-1b96ecfe",
+"part": "recht",
+"topic": "amg",
+"q": "Was unterscheidet Präsentations- und Funktionsarzneimittel?",
+"a": "Präsentationsarzneimittel sind zur Heilung, Linderung oder Verhütung von Krankheiten bestimmt (Aufmachung/Zweckbestimmung). Funktionsarzneimittel wirken pharmakologisch, immunologisch oder metabolisch oder dienen der Diagnose.",
+"src": "§ 2 Abs. 1 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-55a63c50",
+"part": "recht",
+"topic": "amg",
+"q": "Welche drei Ziele verfolgt das AMG mit der Arzneimittelsicherheit?",
+"a": "Qualität (Identität, Gehalt, Reinheit), Wirksamkeit und Unbedenklichkeit (positives Nutzen-Risiko-Verhältnis).",
+"src": "§ 1 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-d14a477f",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Mindestkennzeichnung muss ein Blister tragen?",
+"a": "Name oder Firma des pharmazeutischen Unternehmers, Bezeichnung des Arzneimittels, Chargenbezeichnung und Verfalldatum mit „verwendbar bis“.",
+"src": "§ 10 Abs. 8 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-b4a02b5f",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Arzneimittel dürfen vom Hersteller direkt an Krankenhäuser abgegeben werden?",
+"a": "U. a. Blutzubereitungen, Gewebezubereitungen, Infusionslösungen über 500 ml, Diagnostika, medizinische Gase, Prüfpräparate für klinische Prüfungen.",
+"src": "§ 47 AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-a289c2ea",
+"part": "recht",
+"topic": "mp",
+"q": "Wie unterscheidet sich ein Medizinprodukt vom Arzneimittel?",
+"a": "Die bestimmungsgemäße Hauptwirkung ist nicht pharmakologisch, immunologisch oder metabolisch, sondern meist physikalisch (z. B. Meersalz-Nasenspray, Gleitgel, künstliche Tränen).",
+"src": "MDR Art. 2; MPDG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-d0068680",
+"part": "recht",
+"topic": "mp",
+"q": "Was bedeutet die Nummer hinter dem CE-Zeichen eines Medizinprodukts?",
+"a": "Kennnummer der Benannten Stelle, die die Konformitätsbewertung durchgeführt hat. Klasse I (Selbstzertifizierung) trägt CE ohne Nummer; Klassen IIa, IIb, III brauchen eine Benannte Stelle.",
+"src": "MDR · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-03e7ed0c",
+"part": "recht",
+"topic": "mp",
+"q": "Was prüft die Apotheke bei apothekenpflichtigen Medizinprodukten?",
+"a": "Verantwortlicher mit Anschrift, CE-Zeichen ggf. mit Nummer der Benannten Stelle, Lot-Nummer, Haltbarkeit, Angaben zum Einmalgebrauch, Funktionsfähigkeit.",
+"src": "§ 12 ApBetrO · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-b2df12c2",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist der Stufenplan und wer ist Stufenplanbeauftragter?",
+"a": "Organisatorisches System des BfArM bzw. PEI zur Erfassung, Bewertung und Abwehr von Arzneimittelrisiken mit Gefahrenstufen I und II (§ 63 AMG). Der Stufenplanbeauftragte des Herstellers sammelt Risikomeldungen, bewertet sie und koordiniert Maßnahmen (§ 63a AMG).",
+"src": "§§ 62–63a AMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-85ac149e",
+"part": "recht",
+"topic": "btm",
+"q": "Was steht in den drei Anlagen des BtMG?",
+"a": "Anlage I: nicht verkehrsfähig (z. B. Heroin, LSD). Anlage II: verkehrsfähig, aber nicht verschreibungsfähig (Rohstoffe, Zwischenprodukte). Anlage III: verkehrs- und verschreibungsfähig.",
+"src": "BtMG Anlagen I–III · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-5eea7617",
+"part": "recht",
+"topic": "btm",
+"q": "Was sind ausgenommene Zubereitungen? Beispiele.",
+"a": "Zubereitungen, die ganz oder teilweise von den BtM-Vorschriften ausgenommen sind, z. B. Diazepam-Tabletten (Valium) oder Dihydrocodein-Tropfen bis zu bestimmten Gehalten.",
+"src": "BtMG Anlage III · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-68e206b7",
+"part": "recht",
+"topic": "btm",
+"q": "Darf eine Apotheke BtM an eine andere Apotheke abgeben?",
+"a": "Grundsätzlich nein, keine kollegiale Aushilfe. Ausnahme: Opioide als transdermale oder transmucosale Fertigarzneimittel für den unaufschiebbaren Bedarf eines ambulanten Palliativpatienten – mit Abgabebeleg. Abgabe an den Nachfolger im Betrieb ist ebenfalls zulässig (mit Abgabebelegen, Inventurliste reicht nicht).",
+"src": "§ 4 Abs. 1 BtMG · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-af6ed363",
+"part": "recht",
+"topic": "btm",
+"q": "Wie lange ist eine BtM-Notfallverschreibung gültig und was folgt danach?",
+"a": "Auf normalem Rezept mit Vermerk „Notfall-Verschreibung“, gültig 1 Tag. Die Apotheke benachrichtigt den Arzt; dieser reicht unverzüglich ein BtM-Rezept mit „N“ nach, das nicht mehr beliefert wird. Beide Rezepte aufbewahren. Für Substitutionsmittel nicht zulässig.",
+"src": "§ 8 Abs. 6 BtMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-ea952195",
+"part": "recht",
+"topic": "btm",
+"q": "Welche Angaben muss ein BtM-Rezept enthalten?",
+"a": "Patient (bzw. Tierart und Halter oder Praxisbedarf), Ausstellungsdatum, Arzneimittelbezeichnung mit Gewichtsmenge je abgeteilter Form und Darreichungsform, Menge in g/ml/Stück („1 OP“ oder „N2“ reicht nicht), Gebrauchsanweisung oder Hinweis auf schriftliche Anweisung, ggf. Kennzeichen, Arzt mit Berufsbezeichnung, Anschrift, Telefon und eigenhändige Unterschrift.",
+"src": "§ 9 BtMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-44b19baf",
+"part": "recht",
+"topic": "btm",
+"q": "Was darf die Apotheke auf einem fehlerhaften BtM-Rezept ändern?",
+"a": "Bei erkennbarem Irrtum oder Unvollständigkeit nach Rücksprache mit dem Arzt ergänzen bzw. ändern und auf allen Teilen vermerken. Fehlende Patientenangaben darf die Apotheke selbst ergänzen. Im dringenden Notfall ohne Rücksprache: Abgabe einer Teilmenge, dokumentieren.",
+"src": "§ 12 BtMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-fb179267",
+"part": "recht",
+"topic": "btm",
+"q": "Wann können Codein/Dihydrocodein als ausgenommene Zubereitung trotzdem ein BtM-Rezept erfordern?",
+"a": "Bei Verschreibung für betäubungsmittel- oder alkoholabhängige Personen. Die Abgabe ist zu dokumentieren, der Erwerb nicht.",
+"src": "BtMG Anlage III · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-7bd9f609",
+"part": "recht",
+"topic": "btm",
+"q": "Wer darf Substitutionsmittel unter Sicht abgeben?",
+"a": "Substituierender Arzt und sein Personal, Apotheker und pharmazeutisches Personal, Pflegedienste, Krankenhaus, Rehaeinrichtungen, Alten- und Pflegeheime, Hospize, Gesundheitsamt und anerkannte Suchthilfe – jeweils mit schriftlicher Vereinbarung; die Verantwortung bleibt beim Arzt.",
+"src": "§ 5 Abs. 10 BtMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-36daf767",
+"part": "recht",
+"topic": "btm",
+"q": "Was gilt für ein Take-home-Rezept („ST“) in der Substitution?",
+"a": "Grundsätzlich bis 7 Tage Bedarf, in begründeten Einzelfällen bis 30 Tage. Reichdauer in Tagen auf dem Rezept. Aushändigung nur in persönlicher Konsultation. Abgabe nur in Einzeldosen und kindergesicherter Verpackung.",
+"src": "§ 5 Abs. 8–9 BtMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-1564b885",
+"part": "recht",
+"topic": "btm",
+"q": "Welche Substitutionsmittel darf der Arzt verordnen?",
+"a": "Methadon, Levomethadon, Buprenorphin, retardiertes Morphin, Diamorphin (Sonderregelung); Codein und Dihydrocodein nur in begründeten Ausnahmefällen. Nicht zur intravenösen Anwendung bestimmt.",
+"src": "§ 5 BtMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-57182bd5",
+"part": "recht",
+"topic": "tr",
+"q": "Was muss die Apotheke beim T-Rezept dokumentieren?",
+"a": "Bezeichnung und Menge des AM, Darreichungsform, Charge, Datum von Erwerb und Abgabe, Lieferant, verschreibender Arzt, Patient mit Name, Anschrift und Geburtsdatum. Rezeptdurchschriften wöchentlich ans BfArM, Versanddatum vermerken.",
+"src": "§ 17 Abs. 6b ApBetrO; § 3a AMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-f46d8b12",
+"part": "recht",
+"topic": "tr",
+"q": "Zählt beim T-Rezept der Ausstellungstag mit?",
+"a": "Nein: höchstens 6 Tage nach dem Ausstellungsdatum, der Ausstellungstag zählt nicht mit. Der Arzt bestätigt durch Ankreuzen die Einhaltung der Sicherheitsmaßnahmen, die Aushändigung des Informationsmaterials und ob es in- oder off-label verordnet ist.",
+"src": "§ 3a Abs. 4 AMVV · Stollner, Spezielle Rechtsgebiete"
+},
+{
+"id": "p-3357b8ef",
+"part": "recht",
+"topic": "btm",
+"q": "Welche Aufgaben hat die Bundesopiumstelle?",
+"a": "Teil des BfArM (Bonn): Erlaubnisse und Überwachung des BtM- und Grundstoffverkehrs, Vergabe der BtM-Nummern, Ein-/Ausfuhrgenehmigungen, Ausgabe der BtM-Rezepte und Anforderungsscheine, Substitutionsregister, T-Register und T-Rezepte, Meldungen ans Internationale Suchtstoffkontrollamt (INCB).",
+"src": "BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-ec28b69c",
+"part": "recht",
+"topic": "btm",
+"q": "Ab welcher Menge ist Diazepam eine ausgenommene Zubereitung?",
+"a": "Ohne weiteren Stoff der Anlagen I–III: bis 1 % als Sirup oder Tropflösung, aber nicht mehr als 250 mg je Packung, oder je abgeteilter Form bis 10 mg Diazepam.",
+"src": "BtMG Anlage III · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-ef1674b0",
+"part": "recht",
+"topic": "btm",
+"q": "Ist Tilidin/Naloxon ein BtM?",
+"a": "Schnell freisetzende Formen (z. B. Tropfen) ja, seit 2013. Ausgenommen sind feste Retardformen mit bis 300 mg Tilidin je Form und mind. 7,5 % Naloxon-HCl bezogen darauf – Retardtabletten sind also kein BtM.",
+"src": "BtMG Anlage III · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-03af1b4d",
+"part": "recht",
+"topic": "btm",
+"q": "Braucht eine Apotheke eine Erlaubnis nach § 3 BtMG?",
+"a": "Nein (§ 4 Abs. 1 BtMG), aber sie muss die Teilnahme am BtM-Verkehr vorher dem BfArM anzeigen (Name, Anschrift, Datum und Behörde der Betriebserlaubnis, Beginn). Das BfArM vergibt dann eine BtM-Nummer.",
+"src": "§ 4 Abs. 1 und 3 BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-17e3b4b0",
+"part": "recht",
+"topic": "btm",
+"q": "Kann die BtM-Nummer beim Verkauf einer Apotheke mitverkauft werden?",
+"a": "Nein. Sie ist an die Person des Apothekenleiters und die Betriebsstätte gebunden. Für Filialen wird sie auf den Inhaber der Betriebserlaubnis erteilt; Änderungen sind der Bundesopiumstelle mitzuteilen.",
+"src": "§ 4 Abs. 3 BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-025d1b6b",
+"part": "recht",
+"topic": "btm",
+"q": "Wann darf ein Arzt einem Palliativpatienten BtM selbst überlassen (§ 13 Abs. 1a BtMG)?",
+"a": "Bei nicht aufschiebbarem Bedarf für höchstens 3 Tage, wenn das BtM in einer dienstbereiten Apotheke in der Nähe nicht verfügbar ist oder nicht rechtzeitig beschafft werden kann. Der Arzt muss vorher bei der Apotheke anfragen; beide dokumentieren (Apotheke: Datum/Uhrzeit, Arzt, BtM, ob und wann vorrätig) und bewahren 3 Jahre auf.",
+"src": "§ 13 Abs. 1a BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-e1cb8aa6",
+"part": "recht",
+"topic": "btm",
+"q": "Wie müssen BtM in der Apotheke gelagert werden?",
+"a": "Gesondert und gegen unbefugte Entnahme gesichert: zertifizierter Wertschutzschrank Widerstandsgrad I nach EN 1143-1, unter 1000 kg verankert. Alternativ im Kommissionierer, wenn Entwendung wesentlich erschwert, Zugriff nur nach Authentifizierung und ein Alarm vorhanden ist (chaotische EDV-Lagerung von BtM-Fertigarzneimitteln).",
+"src": "§ 15 BtMG; BfArM-Richtlinie 4114 · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-f96135dc",
+"part": "recht",
+"topic": "btm",
+"q": "Wie werden verfallene BtM vernichtet?",
+"a": "Vom Eigentümer auf eigene Kosten in Gegenwart von zwei Zeugen so, dass keine auch nur teilweise Wiedergewinnung möglich ist und Mensch und Umwelt geschützt sind. Niederschrift anfertigen, 3 Jahre aufbewahren.",
+"src": "§ 16 BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-180199fe",
+"part": "recht",
+"topic": "btm",
+"q": "Was passiert mit BtM, die ein Patient in die Apotheke zurückbringt?",
+"a": "Sachgerecht vernichten, keine Eintragung in die BtM-Kartei, kein Vernichtungsprotokoll vorgeschrieben. Anders bei BtM Verstorbener aus Heimen: dokumentieren, weil auch das Heim nachweispflichtig ist.",
+"src": "BtMG/BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-61a1aa8f",
+"part": "recht",
+"topic": "btm",
+"q": "Wie läuft das BtM-Abgabebelegverfahren zwischen Teilnehmern?",
+"a": "Vierteiliger Beleg (elektronisch): Abgabemeldung (binnen einer Woche ans BfArM), Empfangsbestätigung und Lieferschein gehen mit der Ware, Lieferscheindoppel bleibt beim Abgebenden. Der Erwerber schickt die Empfangsbestätigung spätestens am nächsten Werktag zurück. Aufbewahrung 3 Jahre.",
+"src": "BtMBinHV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-82b443e5",
+"part": "recht",
+"topic": "btm",
+"q": "Was tun bei einer BtM-Falschlieferung?",
+"a": "Abweichungen auf Lieferschein und Empfangsbestätigung korrigieren und die korrigierte Empfangsbestätigung an den Lieferanten zurückschicken. Dieser vermerkt die Abweichung auf dem Lieferscheindoppel und schickt es an das BfArM.",
+"src": "BtMBinHV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-c70c127b",
+"part": "recht",
+"topic": "btm",
+"q": "Welche Kennzeichnungen gibt es auf Abgabebelegen zwischen Apotheken?",
+"a": "„P“ für Abgabe an eine andere Apotheke zur Palliativversorgung (§ 4 Abs. 1 Nr. 1f BtMG), „VA“ zwischen Haupt- und Filialapotheke, „N“ bzw. „Nachfolger“ bei Übergabe an den Nachfolger.",
+"src": "BtMBinHV; § 4 BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-73f92749",
+"part": "recht",
+"topic": "btm",
+"q": "Ein Arzt verordnet „0,5 g Diazepam, divide in partes aequales, 20 Tütchen“. Problem?",
+"a": "Nach § 1 BtMVV dürfen BtM nur als Zubereitung verschrieben werden. Hier liegt eine Rezeptur vor (Pulverkapseln/-briefchen mit Hilfsstoff) – die Apotheke stellt eine Zubereitung her; reine Substanzabgabe wäre unzulässig.",
+"src": "§ 1 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-a25c2d50",
+"part": "recht",
+"topic": "btm",
+"q": "Welche BtM darf ein Arzt nicht für Patienten, wohl aber für den Praxisbedarf verschreiben?",
+"a": "Alfentanil, Cocain (bei Eingriffen am Kopf, Lösung bis 20 %, Salbe bis 2 %), Remifentanil, Sufentanil; Etorphin gar nicht für Patienten. Praxisbedarf bis zum durchschnittlichen Zweiwochenbedarf, mindestens kleinste Packung, Monatsbedarf nicht überschreiten.",
+"src": "§ 2 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-d68d98e4",
+"part": "recht",
+"topic": "btm",
+"q": "Was darf ein Zahnarzt an BtM verschreiben?",
+"a": "Anlage-III-BtM außer u. a. Alfentanil, Amfetamin, Cocain, Diamorphin, Fentanyl, Methadon, Methylphenidat, Nabilon, Opium, Pentobarbital, Remifentanil, Sufentanil. Für den Praxisbedarf zusätzlich Alfentanil, Fentanyl, Remifentanil, Sufentanil. Cannabis darf er nicht verschreiben.",
+"src": "§ 3 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-63f70a1b",
+"part": "recht",
+"topic": "btm",
+"q": "Was gilt für BtM im Heim, die ein Patient nicht mehr braucht (§ 5c BtMVV)?",
+"a": "Wurden sie unter Verantwortung des Arztes im Heim/Hospiz/SAPV gelagert, kann der Arzt sie für einen anderen Patienten derselben Einrichtung erneut verschreiben, sie an die versorgende Apotheke zur Weiterverwendung zurückgeben oder in den Notfallvorrat eines Hospizes/SAPV überführen.",
+"src": "§ 5c BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-b59b7276",
+"part": "recht",
+"topic": "btm",
+"q": "Was gilt für den BtM-Notfallvorrat in Hospizen und SAPV?",
+"a": "Vorrat für unvorhersehbare, dringende Fälle; Arzt verschreibt auf Anforderungsschein bis zum durchschnittlichen Zweiwochenbedarf. Vereinbarung mit einer Apotheke, die halbjährlich prüft; die Apotheke zeigt die Vereinbarung der Landesbehörde an.",
+"src": "§ 5d BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-61da05f7",
+"part": "recht",
+"topic": "btm",
+"q": "Wie wird der Rettungsdienst mit BtM versorgt?",
+"a": "Wie Stationsbedarf über einen beauftragten Arzt. Laut schriftlicher Vereinbarung kontrolliert eine (Krankenhaus-)Apotheke mindestens halbjährlich den BtM-Umgang und protokolliert dies.",
+"src": "§ 6 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-253c0622",
+"part": "recht",
+"topic": "btm",
+"q": "Welche drei Teile hat das BtM-Rezept und wo bleiben sie?",
+"a": "Teil I (Durchschrift): Apotheke zum Nachweis. Teil II (Original): Abrechnung mit der Kasse. Teil III: verbleibt beim Arzt, 3 Jahre geordnet aufzubewahren. Gelbliches Formular, Rezeptnummer fluoresziert unter UV-Licht grünlich.",
+"src": "§ 8 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-479d45b9",
+"part": "recht",
+"topic": "btm",
+"q": "Ein BtM-Rezept vom 16.9. wird am 23.9. vorgelegt. Belieferbar?",
+"a": "Ja. Gültig bis zum Ablauf des 7. Tages nach dem Ausstellungsdatum („7 + 1“), also bis einschließlich 23.9.",
+"src": "§ 12 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-fc3a0fa1",
+"part": "recht",
+"topic": "btm",
+"q": "Was steht auf einem BtM-Anforderungsschein?",
+"a": "Krankenhaus und Station mit Anschrift, Ausstellungsdatum, Arzneimittelbezeichnung mit Gewichtsmenge und Darreichungsform, Menge, Name und Telefon des Arztes, Unterschrift. Dreiteilig: Teil I gelb, II und III weiß; I und II gehen an die Apotheke, III bleibt beim Arzt.",
+"src": "§§ 10, 11 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-f6e2b036",
+"part": "recht",
+"topic": "btm",
+"q": "Wann darf ein BtM-Rezept nicht beliefert werden?",
+"a": "Wenn es nicht hätte ausgestellt werden dürfen (z. B. Cocain für Patienten), nicht auf dem dreiteiligen Formblatt steht (außer Notfall), Pflichtangaben fehlen, es älter als 7 Tage ist, eine Notfallverschreibung älter als 1 Tag oder nicht gekennzeichnet ist; Take-home nicht in Einzeldosen und kindergesichert.",
+"src": "§ 12 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-1f5d8a4f",
+"part": "recht",
+"topic": "btm",
+"q": "Was vermerkt die Apotheke bei Abgabe auf dem BtM-Rezept?",
+"a": "Name und Anschrift der Apotheke, Abgabedatum, ggf. Änderungen/Ergänzungen und Teilmengen, Namenszeichen des Abgebenden.",
+"src": "§ 12 Abs. 3 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-e41ff70b",
+"part": "recht",
+"topic": "btm",
+"q": "Unter welchen Bedingungen darf ein BtM ausgetauscht werden (aut idem)?",
+"a": "Wirkstoff und Wirkstärke identisch, gleiche Packungsgröße bzw. Menge, gleiche oder austauschbare Darreichungsform, gleiches Anwendungsgebiet, BtM-rechtlich zulässig. Retardformen mit unterschiedlicher Wirkdauer (12 h vs. 24 h) sind nicht austauschbar. Pflaster: Beladungsmenge und Freisetzungsrate müssen identisch sein.",
+"src": "Rahmenvertrag § 129 SGB V · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-4483c5d9",
+"part": "recht",
+"topic": "btm",
+"q": "Was muss bei der BtM-Nachweisführung dokumentiert werden und wer prüft?",
+"a": "Bezeichnung, Datum von Zu-/Abgang, Menge und neuer Bestand, Lieferant bzw. Empfänger, bei Abgabe auf Rezept Arzt und Rezeptnummer. Unverzüglich nach jeder Änderung. Am Ende jedes Kalendermonats prüft der Apothekenleiter persönlich und zeichnet ab (nicht delegierbar).",
+"src": "§§ 13, 14 BtMVV · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-d887264d",
+"part": "recht",
+"topic": "btm",
+"q": "Ist Medizinalcannabis ein BtM?",
+"a": "Seit 1.4.2024 nicht mehr: Cannabisblüten und -zubereitungen sind aus Anlage III gestrichen und nur noch verschreibungspflichtig (MedCanG, BfArM zuständig). Ausnahme: das vollsynthetische Nabilon bleibt BtM. Zahnärzte und Tierärzte dürfen kein Cannabis verschreiben.",
+"src": "MedCanG; BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-a80f5b0c",
+"part": "recht",
+"topic": "btm",
+"q": "Was regelt das Konsumcannabisgesetz (KCanG)?",
+"a": "Seit 1.4.2024: Anbauvereinigungen mit max. 500 Mitgliedern ab 18 Jahren; Abgabe max. 25 g pro Tag und 50 g pro Monat (unter 21: 30 g/Monat, reduzierter THC-Gehalt); Mitführen bis 25 g; Eigenanbau bis 3 Pflanzen. Kommerzielle Modellprojekte (2. Säule) sind bisher nicht umgesetzt.",
+"src": "KCanG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-7c26067a",
+"part": "recht",
+"topic": "btm",
+"q": "Eine Patientin will mit Morphin nach Spanien. Was ist nötig?",
+"a": "Schengen-Staat: amtliches Formular, vom Arzt ausgefüllt (Reisebedarf max. 30 Tage, Dosierung), von der zuständigen Landesbehörde beglaubigt. Gilt auch für Medizinalcannabis. Außerhalb Schengen: internationale Bescheinigung (Vordruck Bundesopiumstelle) plus Regeln der Botschaft des Ziellandes.",
+"src": "Art. 75 SDÜ · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-c53e5e7b",
+"part": "recht",
+"topic": "btm",
+"q": "Was regelt das Grundstoffüberwachungsgesetz in der Apotheke?",
+"a": "Abgabe von Drogen-Vorläuferstoffen. Kategorie 1 (z. B. Ephedrin, Ergotamin): nur an Kunden mit Erlaubnisschein, Endverbleibserklärung, 3 Jahre aufbewahren. Kategorie 2: Abgabe, wenn Missbrauch ausgeschlossen, Dokumentation empfohlen. Kategorie 3: überwiegend Lösungsmittel. Kategorie 4: Ephedrin/Pseudoephedrin-FAM, Ausfuhr außerhalb der EU genehmigungspflichtig. Ungewöhnliche Mengen an die GÜS beim BKA melden; kein Kontrahierungszwang.",
+"src": "GÜG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-848acb08",
+"part": "recht",
+"topic": "btm",
+"q": "Was regelt das Neue-psychoaktive-Stoffe-Gesetz (NpSG)?",
+"a": "Verbietet ganze Stoffgruppen (z. B. Amfetamin-Verwandte/Cathinone, synthetische Cannabinoide, Benzodiazepine, Tryptamine) statt Einzelstoffe, damit „Legal Highs“ nicht durch kleine Molekülveränderungen dem BtMG entgehen. Anlage 2 erfasst z. B. GBL und Lachgas.",
+"src": "NpSG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-427065fd",
+"part": "recht",
+"topic": "btm",
+"q": "Was dürfen Notfallsanitäter mit BtM?",
+"a": "Anlage-III-BtM ohne vorherige ärztliche Anordnung verabreichen, wenn sie nach standardisierten ärztlichen Vorgaben handeln, das Eintreffen eines Arztes nicht abgewartet werden kann und es zur Abwendung von Gesundheitsgefahren oder Linderung erheblicher Beschwerden nötig ist.",
+"src": "§ 13 Abs. 1b BtMG · Sieling, BtM-Recht (PBU 2026)"
+},
+{
+"id": "p-50ed50cb",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist der Zweck des AMG (§ 1)?",
+"a": "Im Interesse einer ordnungsgemäßen Versorgung der Bevölkerung für Sicherheit im Arzneimittelverkehr zu sorgen, insbesondere für Qualität, Wirksamkeit und Unbedenklichkeit.",
+"src": "§ 1 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-bc4a32e0",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Ereignisse prägten die Geschichte des AMG?",
+"a": "AMG 1961 (Registrierungspflicht, Herstellungserlaubnis), nach Contergan 1964 Nachweis von Wirksamkeit und Unbedenklichkeit, AMG 1976 mit Zulassungspflicht und Regeln für klinische Prüfung, 1980 Stufenplan und Haftung. Tierarzneimittel stehen seit 2022 im TAMG.",
+"src": "AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-978dca48",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist nach § 2 Abs. 3 AMG kein Arzneimittel?",
+"a": "Tierarzneimittel (TAMG), Lebensmittel, Kosmetika, Tabakerzeugnisse, Biozide, Futtermittel, Medizinprodukte, Organe im Sinne des Transplantationsgesetzes. Im Zweifel entscheidet die Bundesoberbehörde (§ 2 Abs. 4, § 21 Abs. 4 AMG).",
+"src": "§ 2 Abs. 3 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-d1bf3a8f",
+"part": "recht",
+"topic": "amg",
+"q": "Woran unterscheidet man Arzneimittel und Nahrungsergänzungsmittel?",
+"a": "AM: krankheitsbezogen, Wirkstoffe, „verwendbar bis“, Dosierungsempfehlung. NEM: gesundheitsbezogen, Zutaten, „mindestens haltbar bis“, Verzehrsempfehlung.",
+"src": "§ 2 AMG; NemV · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-c7e5b2f7",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist ein Fertigarzneimittel?",
+"a": "Ein im Voraus hergestelltes AM in einer zur Abgabe an Verbraucher bestimmten Packung, oder ein anderes für Verbraucher bestimmtes AM, bei dessen Zubereitung ein industrielles Verfahren angewandt wird oder das (außer in Apotheken) gewerblich hergestellt wird. Zwischenprodukte sind keine FAM.",
+"src": "§ 4 Abs. 1 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-038d73ac",
+"part": "recht",
+"topic": "amg",
+"q": "Was sind bedenkliche Arzneimittel und was gilt für sie?",
+"a": "AM, bei denen nach Stand der Wissenschaft der begründete Verdacht besteht, dass sie bei bestimmungsgemäßem Gebrauch schädliche Wirkungen über ein vertretbares Maß hinaus haben (z. B. Negativmonographien). Inverkehrbringen und Anwendung sind verboten; Strafe bis 3 Jahre (§ 95).",
+"src": "§ 5 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-00644f7d",
+"part": "recht",
+"topic": "amg",
+"q": "Was verbietet § 8 AMG zum Schutz vor Täuschung?",
+"a": "AM, die in der Qualität nicht unerheblich gemindert oder irreführend bezeichnet sind; gefälschte AM und Wirkstoffe; AM mit abgelaufenem Verfalldatum in Verkehr zu bringen (es gibt kein Mindesthaltbarkeitsdatum).",
+"src": "§ 8 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-1fbf8cb1",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist ein gefälschtes Arzneimittel?",
+"a": "AM mit falschen Angaben über Identität (Verpackung, Kennzeichnung, Bezeichnung, Zusammensetzung), Herkunft (Hersteller, Land, Zulassungsinhaber) oder den dokumentierten Vertriebsweg.",
+"src": "§ 4 Abs. 40 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-2ab41fb2",
+"part": "recht",
+"topic": "amg",
+"q": "Was bedeutet „Inverkehrbringen“?",
+"a": "Das Vorrätighalten zum Verkauf oder zur sonstigen Abgabe, das Feilhalten, Feilbieten und die Abgabe an andere.",
+"src": "§ 4 Abs. 17 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-87ebb992",
+"part": "recht",
+"topic": "amg",
+"q": "Wer ist pharmazeutischer Unternehmer?",
+"a": "Bei zulassungs- oder registrierungspflichtigen AM der Inhaber der Zulassung/Registrierung; außerdem wer AM im Parallelvertrieb oder sonst unter seinem Namen in Verkehr bringt. Sitz in EU/EWR erforderlich (§ 9 Abs. 2).",
+"src": "§ 4 Abs. 18, § 9 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-8e2c5cda",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Angaben verlangt § 10 AMG auf der Packung eines Fertigarzneimittels?",
+"a": "PU mit Anschrift, Bezeichnung mit Stärke und Darreichungsform, Zulassungsnummer, Charge, Inhalt, Art der Anwendung, Wirkstoffe nach Art und Menge, sonstige Bestandteile nach Art, Verfalldatum („verwendbar bis“), „Verschreibungspflichtig“ bzw. „Apothekenpflichtig“, ggf. „Unverkäufliches Muster“, Hinweis „für Kinder unzugänglich“, bei OTC der Verwendungszweck. Bezeichnung auch in Blindenschrift.",
+"src": "§ 10 Abs. 1 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-cf2a84f9",
+"part": "recht",
+"topic": "amg",
+"q": "Was regelt § 10 Abs. 1c AMG (securPharm)?",
+"a": "Rx-Arzneimittel tragen Sicherheitsmerkmale (individuelles Erkennungsmerkmal im Data-Matrix-Code) und einen Erstöffnungsschutz. Die Apotheke verifiziert und bucht die Packung bei Abgabe aus.",
+"src": "§ 10 Abs. 1c AMG; EU-Fälschungsrichtlinie · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-5fa447ed",
+"part": "recht",
+"topic": "amg",
+"q": "In welcher Reihenfolge ist die Packungsbeilage aufgebaut?",
+"a": "Überschrift „Gebrauchsinformation“; Identifizierung; Anwendungsgebiete; was vor der Einnahme zu beachten ist (Gegenanzeigen, Vorsichtsmaßnahmen, Wechselwirkungen, Warnhinweise); Dosierung und Art der Anwendung; Nebenwirkungen und Gegenmaßnahmen; Hinweis auf das Verfalldatum.",
+"src": "§ 11 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-651e19f9",
+"part": "recht",
+"topic": "amg",
+"q": "Wer hat Anspruch auf die Fachinformation?",
+"a": "Ärzte, Zahnärzte, Tierärzte und Apotheker; bei nicht verschreibungspflichtigen AM auch andere Heilkundige (z. B. Heilpraktiker). Sie muss mit der genehmigten SmPC übereinstimmen.",
+"src": "§ 11a AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-bf08abf0",
+"part": "recht",
+"topic": "amg",
+"q": "Ist das Auflösen eines Antibiotika-Trockensafts in der Apotheke „Herstellen“?",
+"a": "Nein, das ist Rekonstitution: Überführung eines FAM in die anwendungsfähige Form unmittelbar vor der Anwendung nach Packungsbeilage – keine Herstellung im Sinne des AMG.",
+"src": "§ 4 Abs. 31 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-31cd859f",
+"part": "recht",
+"topic": "amg",
+"q": "Wer braucht eine Herstellungserlaubnis und wer nicht?",
+"a": "Wer AM gewerbs- oder berufsmäßig herstellt (§ 13 AMG; NRW: Bezirksregierung). Nicht nötig für Apotheken im üblichen Apothekenbetrieb, für Rekonstitution, für Ärzte/Heilpraktiker bei Herstellung zur persönlichen Anwendung an einem bestimmten Patienten.",
+"src": "§ 13 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-180e1e0a",
+"part": "recht",
+"topic": "amg",
+"q": "Wer darf sachkundige Person (QP) werden und was macht sie?",
+"a": "Approbierte Apotheker oder Absolventen eines mind. vierjährigen Studiums (Pharmazie, Chemie, Biologie, Medizin u. a.) mit mind. 2 Jahren praktischer Tätigkeit in der AM-Prüfung. Sie bescheinigt vor dem Inverkehrbringen für jede Charge die vorschriftsmäßige Herstellung und Prüfung (Freigaberegister).",
+"src": "§§ 14, 15, 19 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-3e3fb214",
+"part": "recht",
+"topic": "amg",
+"q": "Wie ist eine Charge definiert?",
+"a": "Die jeweils aus derselben Ausgangsmenge in einem einheitlichen Herstellungsvorgang (oder bei kontinuierlicher Herstellung in einem bestimmten Zeitraum) erzeugte Menge eines AM.",
+"src": "§ 4 Abs. 16 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-76705607",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist die AMWHV und was die GMP-Leitlinie?",
+"a": "AMWHV: Verordnung (Ermächtigung § 54 AMG) über gute Herstellungspraxis für Betriebe mit Herstellungserlaubnis – QMS, Personal, Räume, Hygiene, Herstellung, Prüfung, Freigabe, Rückstellmuster, Rückruf. EU-GMP-Leitlinie: detaillierte EU-Vorgaben, über § 3 AMWHV verbindlich.",
+"src": "AMWHV; EU-GMP · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-c62dabf4",
+"part": "recht",
+"topic": "amg",
+"q": "Ist das Arzneibuch für Apotheken verbindlich?",
+"a": "Ja: § 55 AMG (Ph. Eur., DAB, HAB) i. V. m. § 6 ApBetrO – AM sind nach anerkannten pharmazeutischen Regeln herzustellen und zu prüfen; andere Methoden sind erlaubt, wenn sie gleiche Ergebnisse liefern. Ausgangsstoffe und Primärpackmittel müssen Arzneibuchqualität haben.",
+"src": "§ 55 AMG; § 6 ApBetrO · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-8460d274",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Verordnungen stützen sich auf das AMG?",
+"a": "AMWHV und AM-HandelsV (§ 54), AMPreisV (§ 78), AMVV (§ 48), AMVerkRV (§§ 45, 46) u. a.",
+"src": "AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-f39580f1",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Arzneimittel sind von der Zulassungspflicht ausgenommen (§ 21 Abs. 2)?",
+"a": "Defektur (bis 100 Packungen/Tag auf häufige Verschreibung), Rezepturen mit Stoffen menschlicher Herkunft, patientenindividuelle Zubereitungen aus zugelassenen FAM (Zytostatika, parenterale Ernährung, Blister, unverändertes Abfüllen), bestimmte Gewebe, Heilwässer vor Ort, medizinische Gase für Einzelpersonen, Therapieallergene als Rezeptur, Prüfpräparate.",
+"src": "§ 21 Abs. 2 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-98f6b452",
+"part": "recht",
+"topic": "amg",
+"q": "Wie kommen homöopathische und traditionelle pflanzliche Arzneimittel auf den Markt?",
+"a": "Homöopathika: Registrierung ohne Wirksamkeitsnachweis (§ 38), max. 1 Teil pro 10.000 der Urtinktur bzw. 1/100 der kleinsten Rx-Dosis. Traditionelle Pflanzliche: Registrierung (§ 39a), wenn mind. 30 Jahre medizinische Verwendung, davon 15 in der EU, nachgewiesen sind.",
+"src": "§§ 38, 39a AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-d685e270",
+"part": "recht",
+"topic": "amg",
+"q": "Was gilt für klinische Prüfungen?",
+"a": "EU-Verordnung 536/2014 (seit 2022): Antrag über das EU-Portal CTIS, Genehmigung durch Bundesoberbehörde und gleichrangiges Votum der Ethikkommission. Ergebnisse müssen immer veröffentlicht werden. Beteiligte: Sponsor, Prüfer, ggf. CRO.",
+"src": "VO (EU) 536/2014; §§ 40 ff. AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-f077a951",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Arzneimittel sind freiverkäuflich?",
+"a": "Nicht-Rx-AM, die nicht durch Verordnung ausgeschlossen sind und z. B. nicht zur Heilung von Krankheiten bestimmt sind, Heilwässer, Heilerden, Pflanzen/Pflanzenteile, Pflaster, äußerliche Desinfektionsmittel, Mund- und Rachendesinfektionsmittel. Details: AMVerkRV.",
+"src": "§ 44 AMG; AMVerkRV · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-9dd0cf8f",
+"part": "recht",
+"topic": "amg",
+"q": "Frau Müller zahlt die ganze Pillenpackung, bekommt einen Blister jetzt, den Rest nach Rezept. Zulässig?",
+"a": "Nein. Rx-AM dürfen nur auf Verschreibung abgegeben werden; auch eine Teilabgabe vor Vorlage des Rezepts ist eine unzulässige Abgabe (§ 48 AMG, strafbar nach § 96). Ausnahme nur bei dringendem Fall mit telefonischer Rücksprache mit dem Arzt (§ 4 AMVV).",
+"src": "§ 48 AMG; § 4 AMVV · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-4b8a7317",
+"part": "recht",
+"topic": "amg",
+"q": "Was braucht ein Drogeriemarkt für den Verkauf freiverkäuflicher Arzneimittel?",
+"a": "Eine Person mit Sachkenntnis (Sachkenntnisprüfung oder Ausbildung z. B. PTA, PKA, Apotheker), die während der Verkaufszeiten anwesend ist, und eine Anzeige bei der Behörde vor Aufnahme der Tätigkeit.",
+"src": "§§ 50, 67 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-c86513b5",
+"part": "recht",
+"topic": "amg",
+"q": "Was regelt das Selbstbedienungsverbot und gilt es für die Freiwahl?",
+"a": "AM dürfen nicht über Automaten oder Selbstbedienung in Verkehr gebracht werden; Ausnahmen z. B. Kondome, äußerliche Desinfektionsmittel, Sauerstoff und freiverkäufliche AM bei anwesender sachkundiger Person. Freiwahl in der Apotheke ist Selbstbedienung – daher dürfen dort nur freiverkäufliche AM frei zugänglich stehen (Fall Hüffenhardt: Videoterminal-Abgabe unzulässig).",
+"src": "§ 52 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-6bc14244",
+"part": "recht",
+"topic": "amg",
+"q": "Wem dürfen Hersteller Arzneimittelmuster abgeben?",
+"a": "Ärzten und Zahnärzten, Ausbildungsstätten (keine T-Rezept-AM), OTC auch Heilpraktikern – nur auf schriftliche/elektronische Anforderung, in der kleinsten Packung, max. 2 Muster je FAM pro Jahr, mit Fachinformation. Apotheken dürfen keine Muster abgeben.",
+"src": "§ 47 Abs. 3 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-12141b73",
+"part": "recht",
+"topic": "amg",
+"q": "Wie ist Großhandel definiert und braucht eine Apotheke eine Großhandelserlaubnis?",
+"a": "Jede berufs-/gewerbsmäßige Beschaffung, Lagerung, Abgabe oder Ausfuhr zum Handeltreiben, außer Abgabe an Verbraucher (außer Ärzte/Krankenhäuser). Erlaubnis nach § 52a AMG nötig; Apotheken brauchen sie im Rahmen des üblichen Apothekenbetriebs nicht. Grundlage für Großhändler: AM-HandelsV und EU-GDP-Leitlinie.",
+"src": "§ 4 Abs. 22, § 52a AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-3e50c9be",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Sondervertriebswege gibt es, an denen die Apotheke nicht beteiligt ist?",
+"a": "AM zum Schwangerschaftsabbruch (z. B. Mifepriston) nur vom PU an Einrichtungen nach § 13 SchKG auf Verschreibung (§ 47a). Diamorphin nur vom PU an anerkannte Einrichtungen (§ 47b).",
+"src": "§§ 47a, 47b AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-db16a462",
+"part": "recht",
+"topic": "amg",
+"q": "Was ist der Unterschied zwischen Lieferengpass, Versorgungsengpass und Versorgungsmangel?",
+"a": "Lieferengpass: Unterbrechung der üblichen Auslieferung über voraussichtlich 2 Wochen oder nicht bedienbare Mehrnachfrage. Versorgungsengpass: Lieferengpass eines versorgungsrelevanten Wirkstoffs ohne Alternative. Versorgungsmangel: nur, wenn vom BMG im Bundesanzeiger festgestellt – dann sind Ausnahmen vom AMG möglich (§ 79).",
+"src": "§§ 52b, 79 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-e977cb09",
+"part": "recht",
+"topic": "amg",
+"q": "Was müssen Hersteller und Großhändler zur Liefersicherheit leisten?",
+"a": "PU: bedarfsgerechte, kontinuierliche Belieferung vollversorgender Großhändler, Krankenhäuser über Rx-Lieferengpässe informieren. Vollversorgende Großhändler: durchschnittlichen Bedarf für 2 Wochen vorhalten. BfArM führt Liste versorgungsrelevanter Wirkstoffe.",
+"src": "§ 52b AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-72485d30",
+"part": "recht",
+"topic": "amg",
+"q": "Was muss ein Zulassungsinhaber in der Pharmakovigilanz leisten?",
+"a": "Pharmakovigilanz-System mit Stammdokumentation, Risikomanagementsystem je AM, regelmäßige PSURs, alle Nebenwirkungsverdachtsfälle an EudraVigilance (schwerwiegend 15 Tage, sonst 90 Tage).",
+"src": "§§ 62 ff. AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-7325bd78",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Beauftragten muss ein pharmazeutischer Unternehmer bestellen?",
+"a": "Stufenplanbeauftragten (§ 63a: Pharmakovigilanz) und Informationsbeauftragten (§ 74a: wissenschaftliche Information, korrekte Kennzeichnung, Packungsbeilage, Fachinfo, Werbung) – beide anzeigepflichtig, können dieselbe Person sein. Außerdem Deckungsvorsorge (§ 94).",
+"src": "§§ 63a, 74a, 94 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-51433de0",
+"part": "recht",
+"topic": "amg",
+"q": "Wer darf Pharmaberater sein?",
+"a": "Apotheker bzw. Absolventen von Pharmazie, Chemie, Biologie, Medizin; Apothekerassistenten und technische Assistenten (u. a. PTA); geprüfte Pharmareferenten.",
+"src": "§ 75 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-d667beff",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Befugnisse hat die Überwachungsbehörde in der Apotheke und welche Pflichten hat die Apotheke?",
+"a": "Betreten zu Geschäftszeiten, Unterlagen einsehen und kopieren, Auskünfte verlangen, Proben ziehen (gegen Quittung, wenn möglich mit Gegenprobe – bei Rezepturen meist nicht), vorläufige Anordnungen bis zur Schließung. Apotheke muss dulden und mitwirken; Auskunftsverweigerungsrecht bei Selbstbelastung.",
+"src": "§§ 64–66 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-503ccd20",
+"part": "recht",
+"topic": "amg",
+"q": "Wofür ist das PEI, wofür das BfArM zuständig?",
+"a": "PEI: Sera, Impfstoffe, Blut- und Gewebezubereitungen, Allergene, Arzneimittel für neuartige Therapien, staatliche Chargenprüfung. BfArM: alle übrigen AM – Zulassung, Pharmakovigilanz, Genehmigung klinischer Prüfungen, Medizinprodukte, BtM.",
+"src": "§ 77 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-95019acb",
+"part": "recht",
+"topic": "amg",
+"q": "Wer ist in NRW zuständig für Betriebserlaubnis, Herstellungserlaubnis, Zulassung?",
+"a": "Apothekenbetriebserlaubnis und Verstöße gegen die ApBetrO: Kreis/kreisfreie Stadt (Amtsapotheker). Herstellungs-, Großhandels-, Einfuhrerlaubnis: Bezirksregierung. Zulassung, Registrierung, Nebenwirkungen: BfArM (bzw. PEI).",
+"src": "AMG; Landesrecht NRW · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-c0f6fce0",
+"part": "recht",
+"topic": "amg",
+"q": "Einfuhr vs. Verbringen?",
+"a": "Einfuhr: Überführung aus Drittstaaten (nicht EWR) in den zollrechtlich freien Verkehr – braucht Einfuhrerlaubnis (§ 72) und GMP-Zertifikat (§ 72a). Verbringen: jede Beförderung in, durch oder aus Deutschland.",
+"src": "§ 4 Abs. 32, §§ 72, 73 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-592fae8a",
+"part": "recht",
+"topic": "amg",
+"q": "Darf eine öffentliche Apotheke Einzelimporte nach § 73 Abs. 3 AMG bevorraten?",
+"a": "Nein, nur auf Bestellung einzelner Personen. Krankenhausapotheken und krankenhausversorgende Apotheken dürfen in angemessenem Umfang vorübergehend bevorraten.",
+"src": "§ 73 Abs. 3 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-7ba16a84",
+"part": "recht",
+"topic": "amg",
+"q": "Wie haftet der pharmazeutische Unternehmer für Arzneimittelschäden?",
+"a": "Gefährdungshaftung (§ 84) bei Tod oder erheblicher Gesundheitsverletzung durch zulassungspflichtige oder standardzugelassene AM, wenn unvertretbare schädliche Wirkungen oder fehlerhafte Information vorliegen. Beweislastumkehr bei Eignung zur Schadensverursachung; Auskunftsanspruch (§ 84a). Höchstbetrag bei Massenschäden 120 Mio. € (§ 88).",
+"src": "§§ 84–94 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-5f2e4fd8",
+"part": "recht",
+"topic": "amg",
+"q": "Welche Strafen drohen bei AMG-Verstößen?",
+"a": "Bedenkliche AM in Verkehr bringen: bis 3 Jahre (§ 95). Herstellung/Einfuhr ohne Erlaubnis, nicht zugelassene FAM, Rx-Abgabe ohne Rezept, Großhandel ohne Erlaubnis: bis 1 Jahr (§ 96). Verfallene AM, fehlende Packungsbeilage: Ordnungswidrigkeit (§ 97).",
+"src": "§§ 95–97 AMG · Moritz, AMG (PBU 2026)"
+},
+{
+"id": "p-75f87025",
+"part": "recht",
+"topic": "mp",
+"q": "Welche Rechtsgrundlagen gelten für Medizinprodukte?",
+"a": "EU: MDR (VO 2017/745, anwendbar seit 26.5.2021 nach Verschiebung) und IVDR (VO 2017/746, seit 26.5.2022). National: MPDG (Durchführungsgesetz), MPBetreibV (Betreiber/Benutzer), MPAMIV (Meldungen), MPAV (Abgabe, Apothekenpflicht).",
+"src": "MDR, IVDR, MPDG · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-2dd11930",
+"part": "recht",
+"topic": "mp",
+"q": "Was sind die wichtigsten Neuerungen der MDR?",
+"a": "Strengere Klassifizierung, schärfere Anforderungen an technische Dokumentation und klinische Bewertung, UDI-System zur Rückverfolgbarkeit, Pflicht zur Marktüberwachung (Post-Market Surveillance), europäische Datenbank EUDAMED, höhere Anforderungen an Benannte Stellen.",
+"src": "MDR · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-6a8ca413",
+"part": "recht",
+"topic": "mp",
+"q": "Was ist ein In-vitro-Diagnostikum? Beispiele.",
+"a": "Medizinprodukt, das aus Proben außerhalb des Körpers (Blut, Urin, Speichel) Informationen gewinnt, z. B. Schwangerschaftstest, Corona-/Influenza-Schnelltest, HIV-Selbsttest, Blutzuckermessgerät mit Teststreifen, INR-Gerät. Kein IVD: Blutdruckmessgerät, EKG (messen direkt am Patienten).",
+"src": "IVDR Art. 2 · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-6ccdefbe",
+"part": "recht",
+"topic": "mp",
+"q": "Welche Pflichten hat die Apotheke als Händler von Medizinprodukten?",
+"a": "Sachgerechte Lagerung (Temperatur, Feuchte), CE-Kennzeichnung, Kennzeichnung und Gebrauchsanweisung prüfen, Beratung zur Anwendung, Rückverfolgbarkeit (Lieferanten und belieferte Einrichtungen benennen können), Rückrufe umsetzen, schwerwiegende Vorkommnisse an das BfArM melden.",
+"src": "Art. 14, 25, 87 MDR; MPAMIV · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-f92fb374",
+"part": "recht",
+"topic": "mp",
+"q": "Muss die Apotheke Kunden in jedes verkaufte Medizinprodukt einweisen?",
+"a": "Nein. Die Einweisungspflicht der MPBetreibV gilt für aktive Produkte mit Sicherheitsfunktion (z. B. Infusionspumpe) oder wenn der Hersteller sie vorschreibt. Beim reinen Verkauf reicht die Gebrauchsanweisung; Beratungspflicht nach § 20 ApBetrO bleibt.",
+"src": "§ 4 MPBetreibV · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-a1ee2863",
+"part": "recht",
+"topic": "mp",
+"q": "Wann ist die Apotheke Betreiber eines Medizinprodukts und was folgt daraus?",
+"a": "Wenn sie das Gerät selbst nutzt, z. B. Blutdruckmessgerät für Kundenmessungen. Dann gelten MPBetreibV-Pflichten: Einweisung, messtechnische Kontrollen (MTK, z. B. bei nichtinvasiven Blutdruckmessgeräten), ggf. sicherheitstechnische Kontrollen, Medizinproduktebuch/Bestandsverzeichnis. Beim reinen Verkauf keine MTK/STK-Pflicht.",
+"src": "MPBetreibV · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-d86855c4",
+"part": "recht",
+"topic": "mp",
+"q": "Arzneimittel, Medizinprodukt, Heilmittel, Hilfsmittel – Unterschiede?",
+"a": "AM: pharmakologisch/immunologisch/metabolisch. MP: physikalisch, mechanisch (z. B. Pflaster, Meersalzspray). Heilmittel (§ 32 SGB V): Dienstleistungen wie Physiotherapie, Logopädie. Hilfsmittel (§ 33 SGB V): Gegenstände zum Behinderungsausgleich oder zur Sicherung der Behandlung – oft, aber nicht immer zugleich MP.",
+"src": "AMG, MDR, SGB V · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-3344406d",
+"part": "recht",
+"topic": "mp",
+"q": "Ordne zu: Meersalz-Nasenspray, Xylometazolin-Spray, Narbengel, NaCl-Augentropfen, Antibiotika-Augentropfen.",
+"a": "Meersalzspray, Narbengel (Barriere) und NaCl-Augentropfen: Medizinprodukte. Xylometazolin-Spray und antibiotische Augentropfen: Arzneimittel.",
+"src": "MDR; AMG · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-dc2c8eb6",
+"part": "recht",
+"topic": "mp",
+"q": "Wonach richtet sich die Risikoklasse eines Medizinprodukts?",
+"a": "Nach Zweckbestimmung, Anwendungsort und -dauer (Verletzbarkeit des Körpers). Klassen I, IIa, IIb, III; ab IIa ist eine Benannte Stelle beteiligt. CE ist Marktzugangsvoraussetzung, kein Qualitätssiegel.",
+"src": "Anhang VIII MDR · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-633be3df",
+"part": "recht",
+"topic": "mp",
+"q": "Was regelt Klassifizierungsregel 21 der MDR?",
+"a": "Stoffliche Medizinprodukte, die über Körperöffnungen eingeführt oder auf die Haut aufgetragen und vom Körper aufgenommen werden: Klasse III bei systemischer Aufnahme; IIa auf der Haut oder in Nasen-/Mundhöhle bis Rachen; sonst IIb.",
+"src": "MDR Regel 21 · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-886967dd",
+"part": "recht",
+"topic": "mp",
+"q": "Wer benennt und überwacht in Deutschland die Benannten Stellen?",
+"a": "Die ZLG (Zentralstelle der Länder für Gesundheitsschutz bei Arzneimitteln und Medizinprodukten). Beispiele für Benannte Stellen: TÜV, Dekra.",
+"src": "MDR; MPDG · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-99f4047e",
+"part": "recht",
+"topic": "mp",
+"q": "Was ist die UDI?",
+"a": "Unique Device Identification: eindeutige Produktkennung (Produkt- und Herstellungskennung) auf Medizinprodukten zur Rückverfolgbarkeit und für Rückrufe; bei Implantaten bis zum Patienten.",
+"src": "Art. 27 MDR · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-27fc990d",
+"part": "recht",
+"topic": "mp",
+"q": "Was regelt die Medizinprodukte-Abgabeverordnung (MPAV)?",
+"a": "Welche Medizinprodukte verschreibungspflichtig bzw. apothekenpflichtig sind (z. B. MP mit Stoffen, die als AM verschreibungspflichtig wären); bei Abgabe besteht Beratungspflicht.",
+"src": "MPAV · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-157fb405",
+"part": "recht",
+"topic": "mp",
+"q": "Ab wann ist Software ein Medizinprodukt?",
+"a": "Wenn sie nicht nur dokumentiert, sondern einen medizinischen Zweck erfüllt, z. B. Therapie- oder Dosierungsempfehlungen gibt (z. B. Bolusrechner). Dann gilt die MDR mit Klassifizierung und CE.",
+"src": "MDR Regel 11 · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-95e236c4",
+"part": "recht",
+"topic": "mp",
+"q": "Wer ist für Medizinprodukte behördlich zuständig?",
+"a": "BfArM: Risikobewertung, Meldungen schwerwiegender Vorkommnisse, klinische Prüfungen. PEI: bestimmte IVD (Blutgruppen, Gewebetypisierung). Landesbehörden: Marktüberwachung, Inspektionen bei Händlern. RKI: Hygiene und Aufbereitung.",
+"src": "MPDG · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-9656c119",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Welche Risikoklasse haben Schwangerschaftstest und Blutdruckmessgerät, und was beachtest du bei der Beratung?",
+"a": "Laut Skript Schwangerschaftstest Klasse IIb (Eigenanwendungs-IVD) und Blutdruckmessgerät Klasse IIa. Beratung: beim Test Zeitpunkt und Sensitivität (Morgenurin, ab Ausbleiben der Periode); beim Blutdruckgerät passende Manschettengröße, Messung in Ruhe und auf Herzhöhe.",
+"src": "MDR/IVDR · Bender, Medizinprodukterecht (PBU 2026)"
+},
+{
+"id": "p-a7af4a1f",
+"part": "recht",
+"topic": "tier",
+"q": "Welche Rechtsgrundlagen regeln Tierarzneimittel?",
+"a": "EU-TAMV (VO (EU) 2019/6, seit 28.01.2022) + nationales TAMG (ergänzend). Dazu ApBetrO (Kennzeichnung, Dokumentation), TÄHAV, BtMVV, ApoG.",
+"src": "VO (EU) 2019/6, TAMG · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-a21133fe",
+"part": "recht",
+"topic": "tier",
+"q": "Welche Tiere gelten trotz typischer Nutztierart NICHT als Lebensmittel liefernd?",
+"a": "Pferde, wenn der Halter sie per Tierhaltererklärung im Equidenpass von der Lebensmittelgewinnung ausgeschlossen hat (Turnierpferde: Doping beachten); Brieftauben; als Heimtier gehaltene Kaninchen.",
+"src": "VO (EG) 470/2009 · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-376646ac",
+"part": "recht",
+"topic": "tier",
+"q": "Was ist die Wartezeit?",
+"a": "Mindestzeitraum zwischen letzter Verabreichung eines Tierarzneimittels und Gewinnung von Lebensmitteln von diesem Tier, damit keine gesundheitsschädlichen Rückstände enthalten sind. Muss bei LM-Tieren auf dem Rezept stehen – auch wenn sie 0 ist.",
+"src": "EU-TAMV Art. 4, Art. 105 · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-8d7857f7",
+"part": "recht",
+"topic": "tier",
+"q": "Was regelt die VO (EU) 37/2010?",
+"a": "Rückstandshöchstmengen pharmakologisch wirksamer Stoffe in Lebensmitteln tierischen Ursprungs. Tabelle 1: zulässige Stoffe (mit/ohne MRL); Tabelle 2: verbotene Stoffe (z. B. Chloramphenicol, Colchicin, Metronidazol).",
+"src": "VO (EU) 37/2010 · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-0971cc71",
+"part": "recht",
+"topic": "tier",
+"q": "Welche Tierarzneimittel darf eine Apotheke versenden?",
+"a": "Apothekenpflichtige, nicht verschreibungspflichtige Tier-AM; verschreibungspflichtige Tier-AM für NICHT der Lebensmittelgewinnung dienende Tiere; verschreibungspflichtige veterinärmedizinische Produkte. Voraussetzung: Versanderlaubnis § 11a ApoG + Eintrag ins BVL-Versandhandelsregister (Website: EU-Sicherheitslogo, Link zum Register, Überwachungsbehörde).",
+"src": "§§ 30, 44a TAMG, Art. 104 EU-TAMV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-ca8ec0c4",
+"part": "recht",
+"topic": "tier",
+"q": "Wie lange ist ein tierärztliches Rezept über ein antimikrobielles Arzneimittel gültig? Darf es wiederholt beliefert werden?",
+"a": "5 Tage ab Ausstellung. Tierärztliche Rezepte sind EU-weit gültig; eine wiederholte Abgabe auf dasselbe Rezept ist nicht möglich.",
+"src": "Art. 105 EU-TAMV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-1cb5709f",
+"part": "recht",
+"topic": "tier",
+"q": "Pflichtangaben einer tierärztlichen Verschreibung (Art. 105 EU-TAMV)?",
+"a": "Identität des Tieres/der Tiergruppe; Name + Kontakt des Halters; Ausstellungsdatum; Name + Kontakt des Tierarztes (ggf. Kammer-ID); Unterschrift/elektr. Identifikation; Arzneimittel + Wirkstoffe; Darreichungsform, Stärke; Menge/Packungen; Dosierungsschema; bei LM-Tieren Wartezeit (auch 0); Warnhinweise; Erklärung bei Umwidmung (Art. 112–114) bzw. Art. 107 Abs. 3/4.",
+"src": "Art. 105 EU-TAMV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-e3915b18",
+"part": "recht",
+"topic": "tier",
+"q": "Was muss die Apotheke bei einem Rezept für ein Lebensmittel lieferndes Tier zusätzlich tun?",
+"a": "Die Chargenbezeichnung auf dem Originalrezept für den Tierhalter aufbringen.",
+"src": "§ 19 Abs. 2 ApBetrO · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-740843da",
+"part": "recht",
+"topic": "tier",
+"q": "Umwidmungskaskade für nicht Lebensmittel liefernde Tiere?",
+"a": "Nur bei Therapienotstand: 1. Tier-AM für andere Indikation/andere Tierart (D/EU/EWR) → 2. in D/EU/EWR zugelassenes Humanarzneimittel → 3. Rezeptur nach tierärztlicher Verschreibung → 4. Import eines im Drittland für dieselbe Tierart und Indikation zugelassenen AM.",
+"src": "Art. 112 EU-TAMV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-e1702cb1",
+"part": "recht",
+"topic": "tier",
+"q": "Was gilt bei Umwidmung für Lebensmittel liefernde Tiere zusätzlich?",
+"a": "Nur Wirkstoffe aus Tabelle 1 der VO (EU) 37/2010, Out-of-Scope-Substanzen oder (bei Schlachtequiden) aus der Positivliste. Landtiere: Art. 113, Wassertiere: Art. 114 EU-TAMV.",
+"src": "Art. 113/114 EU-TAMV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-4efd93fc",
+"part": "recht",
+"topic": "tier",
+"q": "Wie wird ein verschreibungspflichtiges Human-FAM berechnet, das für ein Tier abgegeben wird?",
+"a": "AMPreisV § 3: EK + 3 % + Festzuschlag + USt, aber OHNE den Notdienst- und den pDL-Zuschlag. ⚠ Die Steen-Folie nennt 8,10 €; der Festzuschlag ist laut Wiesner (BWL 2026) ab 1.7.2026 9,00 € und ab 1.1.2027 9,50 € – vor der Prüfung den aktuellen Stand prüfen.",
+"src": "§ 3 AMPreisV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-4684a706",
+"part": "recht",
+"topic": "tier",
+"q": "Darf ein Tierhalter einem Tier ein nicht verschreibungspflichtiges Humanarzneimittel einfach geben?",
+"a": "Nur mit tierärztlicher Verschreibung oder Behandlungsanweisung (Ausnahme: registrierte homöopathische AM bei Nicht-LM-Tieren). Die Abgabe ist der Apotheke nicht explizit verboten, aber es besteht Beratungspflicht und die Apotheke haftet beim Off-label-use.",
+"src": "§ 50 Abs. 2 TAMG, § 20 ApBetrO · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-54726799",
+"part": "recht",
+"topic": "tier",
+"q": "Welche BtM darf ein Tierarzt verschreiben?",
+"a": "BtM der Anlage III außer u. a. Alfentanil, Cocain, Diamorphin, Etorphin, Fenetyllin, Fentanyl, Levacetylmethadol, Methadon, Methylphenidat, Nabilon, Oxycodon, Papaver somniferum, Pentobarbital, Remifentanil, Secobarbital, Sufentanil (für den Praxisbedarf teils erlaubt). Notfallverschreibung + Nachreichen mit „N“ möglich.",
+"src": "§ 4 BtMVV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-8daf2139",
+"part": "recht",
+"topic": "tier",
+"q": "Was gilt für Rezepturen für Tiere?",
+"a": "Nur bei Therapienotstand und auf tierärztliche Verschreibung, nicht auf Kundenwunsch. Bei LM-Tieren nur Stoffe aus Tab. 1 VO 37/2010, Out-of-Scope-Substanzen oder Positivliste Equiden. Kennzeichnung nach § 14 ApBetrO, bei LM-Tieren zusätzlich „für Tiere“/Zieltierart und Wartezeit bzw. „keine Wartezeit erforderlich“; Dokumentation mit Herstellungsdatum statt Charge.",
+"src": "§ 14 ApBetrO · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-678a0f75",
+"part": "recht",
+"topic": "tier",
+"q": "Wie werden Tierrezepturen preislich berechnet?",
+"a": "Wie Humanrezepturen: Rx nach §§ 4, 5 AMPreisV – Abfüllung 100 % Zuschlag + USt; Zubereitung 90 % + Rezepturzuschlag + 8,35 € + USt.",
+"src": "§§ 4, 5 AMPreisV · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-e5a08373",
+"part": "recht",
+"topic": "tier",
+"q": "Gibt es noch Standardzulassungen für Tierarzneimittel?",
+"a": "Nein, seit 28.01.2022 nicht mehr. Übergangsfrist: Betroffene AM dürfen bis 29.01.2027 in Verkehr gebracht werden (z. B. Ameisensäure 60 %, Oxalsäure 3,5 %, Milchsäure 15 % für Bienen; Ethanol 70 %).",
+"src": "TAMG Übergangsrecht · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-e4b0b73a",
+"part": "recht",
+"topic": "tier",
+"q": "Was muss die Apotheke bei verschreibungspflichtigen Tierarzneimitteln dokumentieren, und wie lange?",
+"a": "Erwerb (Lieferscheine/Rechnungen chronologisch: Datum, Lieferant, AM, Charge, Menge, Zulassungsnr.) und Abgabe (Rezeptkopie, Datum, Empfänger, Tierarzt, AM, Charge, Menge, Zulassungsnr.). Bei umgewidmeten Rx-Humanarzneimitteln immer die Abgabe, den Erwerb nur bei bekanntem Zweck. Aufbewahrung 5 Jahre (min. 1 Jahr nach Verfall). Mindestens jährliche Bestandsprüfung durch den Leiter. Keine Dokumentation bei OTC.",
+"src": "Art. 103 EU-TAMV, §§ 19, 22 ApBetrO · PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-790f231e",
+"part": "recht",
+"topic": "tier",
+"q": "Welche Behörden sind für Tierarzneimittel zuständig?",
+"a": "BMLEH (Gesetzgebung, Tierschutz/-gesundheit); BVL (Zulassung, Überwachung, UAW-Auswertung, Versandhandelsregister, Standardzulassungsliste); PEI (immunologische Tierarzneimittel).",
+"src": "PBU Steen, Tier-AM 2026"
+},
+{
+"id": "p-d331ede1",
+"part": "recht",
+"topic": "tfg",
+"q": "Warum gibt es das Transfusionsgesetz?",
+"a": "Als Folge des „Blutskandals“ der 1980er (in Deutschland ca. 4500 Hämophilie-Patienten mit HIV/HCV infiziert, 1993 aufgedeckt). Das TFG gilt seit 1998. Zweck: sichere Gewinnung von Blut, sichere Versorgung mit Blutprodukten, Förderung der freiwilligen, unentgeltlichen Spende.",
+"src": "§ 1 TFG · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-93689c41",
+"part": "recht",
+"topic": "tfg",
+"q": "Was sind Blutprodukte im Sinne des TFG?",
+"a": "Blutzubereitungen (§ 4 Abs. 2 AMG), Sera aus menschlichem Blut und Blutbestandteile, die zur Herstellung von Wirkstoffen oder Arzneimitteln bestimmt sind.",
+"src": "§ 2 Nr. 3 TFG · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-78891651",
+"part": "recht",
+"topic": "tfg",
+"q": "Wofür gilt die Dokumentationspflicht nach § 17 Abs. 6a ApBetrO?",
+"a": "Erwerb und Abgabe von Blutzubereitungen, Sera aus menschlichem Blut, Zubereitungen aus anderen Stoffen menschlicher Herkunft und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie (auch rekombinante).",
+"src": "§ 17 Abs. 6a ApBetrO · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-ccaa4ad3",
+"part": "recht",
+"topic": "tfg",
+"q": "Was wird bei TFG-Arzneimitteln dokumentiert?",
+"a": "1. Bezeichnung; 2. Charge und Menge; 3. Datum von Erwerb und Abgabe; 4. Name/Anschrift des verschreibenden Arztes sowie des Lieferanten; 5. Name, Vorname, Geburtsdatum, Adresse des Patienten (bei Praxisbedarf: Arzt). Dokumentation am selben Tag, Aufbewahrung 30 Jahre.",
+"src": "§ 17 Abs. 6a, § 22 ApBetrO · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-536197e6",
+"part": "recht",
+"topic": "tfg",
+"q": "Was gilt zusätzlich bei Hämophilie-Arzneimitteln (seit 2019)?",
+"a": "Meldepflicht der Apotheke gegenüber dem behandelnden (hämophiliebehandelnden) Arzt über die abgegebenen Präparate inkl. Charge, damit dieser an das Deutsche Hämophilieregister melden kann.",
+"src": "§ 17 Abs. 6a ApBetrO · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-0e9d73de",
+"part": "recht",
+"topic": "tfg",
+"q": "Nenne Beispiele für Blutprodukte in der Apotheke.",
+"a": "Humanalbumin, Immunglobuline (z. B. Tetanus-Ig), Gerinnungsfaktoren VII/VIII/IX/XIII, Fibrinogen, Fibrinkleber, Prothrombinkomplex (PPSB), Antithrombin III, C1-Inaktivator, Alpha1-Proteinase-Inhibitor, Plasmaproteinlösung, nicht-gentechnische Interferone.",
+"src": "PBU Flühe, TFG 2026"
+},
+{
+"id": "p-1edb9b40",
+"part": "recht",
+"topic": "tfg",
+"q": "Sind Blutegel Blutprodukte? Was ist zu dokumentieren?",
+"a": "Nein, nicht im Sinne des TFG. Das BfArM verlangt nach der Blutegel-Leitlinie (2009) trotzdem eine Dokumentation; statt der Charge wird die Teichnummer („T + Zahl“) erfasst.",
+"src": "BfArM-Leitlinie 2009 · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-b4e8568d",
+"part": "recht",
+"topic": "tfg",
+"q": "Müssen homöopathische Eigenblutprodukte nach TFG dokumentiert werden?",
+"a": "Nein (Ausnahme nach § 28 TFG). Sie sind aber Rezepturarzneimittel, daher Dokumentation nach § 7 ApBetrO.",
+"src": "§ 28 TFG, § 7 ApBetrO · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-9d00dd66",
+"part": "recht",
+"topic": "tfg",
+"q": "Ist Tetanus-Immunglobulin ein Serum im Sinne von § 4 Abs. 3 AMG?",
+"a": "Nein. Sera enthalten Antikörper(fragmente) als Wirkstoff und gelten nicht als Blutzubereitungen; Tetanus-Immunglobulin (Tetagam P) zählt nicht dazu (es ist eine Blutzubereitung). Beispiel für ein Serum: Diphtherieserum.",
+"src": "§ 4 Abs. 2, 3 AMG · PBU Flühe, TFG 2026"
+},
+{
+"id": "p-0879750b",
+"part": "praxis",
+"topic": "subst",
+"q": "Wo ist die Opioid-Substitution rechtlich geregelt?",
+"a": "§§ 5, 5a (Diamorphin), 5b (Substitutionsregister) BtMVV; Details in der BÄK-Richtlinie zur substitutionsgestützten Behandlung Opioidabhängiger (2023), auf die § 5 Abs. 11 verweist; für die Apotheke die BAK-Leitlinie „Herstellung und Abgabe der BtM zur Opioidsubstitution“ (2022).",
+"src": "§§ 5–5b BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-64f23cfb",
+"part": "praxis",
+"topic": "subst",
+"q": "Welche Substitutionsmittel sind zulässig?",
+"a": "Vor allem Methadon, Levomethadon, Buprenorphin (auch Naloxon-Kombi, Depot: Buvidal, Sixmo). Im Ausnahmefall Codein/Dihydrocodein. Daneben ein zur Substitution zugelassenes AM (z. B. retardiertes Morphin, Substitol) sowie Diamorphin (§ 5a). Nie zur i.v.-Anwendung bestimmt.",
+"src": "§ 5 Abs. 6 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-f9740556",
+"part": "praxis",
+"topic": "subst",
+"q": "Methadon vs. Levomethadon – was ist bei Umstellung zu beachten?",
+"a": "Methadon ist ein Racemat; D-Methadon verursacht Schwitzen, Depression, Schlaflosigkeit; QT-Verlängerung. Levomethadon (Polamidon) ist etwa doppelt so stark → bei Umstellung von Methadon die Dosis halbieren.",
+"src": "PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-8359cbaa",
+"part": "praxis",
+"topic": "subst",
+"q": "Besonderheiten von Buprenorphin in der Substitution?",
+"a": "Lange Wirkdauer (Gabe alle 2 Tage möglich), kaum atemdepressiv und sedierend (Ceiling-Effekt), hoher First-Pass-Effekt → sublingual oder als Depot.",
+"src": "PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-3649be77",
+"part": "praxis",
+"topic": "subst",
+"q": "Darf ein Arzt ohne suchtmedizinische Qualifikation substituieren?",
+"a": "Ja, höchstens 10 Patienten gleichzeitig, in Abstimmung mit einem qualifizierten Konsiliarius (Vorstellung zu Beginn und einmal pro Quartal), mit denselben Pflichten und Meldung ans Substitutionsregister.",
+"src": "§ 5 Abs. 3, 4 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-3bbf9efc",
+"part": "praxis",
+"topic": "subst",
+"q": "Was wird ans Substitutionsregister gemeldet, und wozu dient es?",
+"a": "Register beim BfArM. Der Arzt meldet Patientencode, Datum der ersten und letzten Anwendung, das Substitutionsmittel, eigene Daten und ggf. die des Konsiliarius. Zweck: Mehrfachverordnungen verhindern, Qualifikation prüfen, Statistik, Behörden unterrichten.",
+"src": "§ 5b BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-2ea9522b",
+"part": "praxis",
+"topic": "subst",
+"q": "Vertretung des Substitutionsarztes im Urlaub?",
+"a": "Durch einen suchtmedizinisch qualifizierten Arzt; notfalls durch einen nicht qualifizierten: max. 4 Wochen am Stück und max. 12 Wochen pro Jahr, in Abstimmung.",
+"src": "§ 5 Abs. 5 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-a3fa509b",
+"part": "praxis",
+"topic": "subst",
+"q": "Was bedeuten „S“ und „ST“ auf einem BtM-Rezept? Wie lange reicht Take-home?",
+"a": "S = Substitution (immer anzugeben); ST = Take-home zur eigenverantwortlichen Einnahme. Regelmäßig bis 7 Tage (Patient stabil, kein Beikonsum, Selbst-/Fremdgefährdung weitgehend ausgeschlossen); in begründeten Einzelfällen bis 30 Tage (z. B. Immobilität, Beruf, Urlaub) bei mindestens 1 persönlichen Konsultation in 30 Tagen. Sichteinnahme etwa 1x/Woche; Mischrezepte möglich.",
+"src": "§ 5 Abs. 8 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-ea91b195",
+"part": "praxis",
+"topic": "subst",
+"q": "Zusätzliche Angaben auf einem Substitutionsrezept?",
+"a": "Neben den üblichen BtM-Angaben: S bzw. ST, Gebrauchsanweisung, bei ST die Reichdauer in Tagen und ggf. Abgabezeitpunkte von Teilmengen bzw. Tage der Sichteinnahme; eigenhändige Unterschrift (Vertretung „i. V.“).",
+"src": "§ 9 Abs. 1 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-3e9479b1",
+"part": "praxis",
+"topic": "subst",
+"q": "Wann darf ein Substitutionsrezept NICHT beliefert werden?",
+"a": "Wenn es vor mehr als 7 Tagen ausgestellt wurde, wenn es eine Notfallverschreibung ist (für Substitution nicht zulässig), bei erkennbarer Fälschung oder sonstigen ernsten Bedenken.",
+"src": "§ 12 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-57f2e7a3",
+"part": "praxis",
+"topic": "subst",
+"q": "Muss die Apotheke den Sichtbezug anbieten?",
+"a": "Nein. Der Sichtbezug in der Apotheke ist freiwillig und setzt eine Vereinbarung zwischen Substitutionsarzt und Apotheke voraus. Durchgeführt wird er von Apotheker oder pharmazeutischem Personal unter Verantwortung des Arztes. Die Belieferung des Rezepts selbst unterliegt dem Kontrahierungszwang.",
+"src": "§ 5 Abs. 9 BtMVV, § 17 Abs. 4 ApBetrO · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-f7d17ac6",
+"part": "praxis",
+"topic": "subst",
+"q": "Wer darf Substitutionsmittel zum unmittelbaren Verbrauch überlassen (Sichtbezug)?",
+"a": "Der Arzt und sein medizinisches Personal (auch beim Hausbesuch); Personal in Reha, Gesundheitsamt, Alten-/Pflegeheim, Hospiz, Krankenhaus, ambulanter Pflege/SAPV, anerkannter Suchthilfe; in der Apotheke Apotheker und pharmazeutisches Personal. Jeweils nur mit Vereinbarung.",
+"src": "§ 5 Abs. 10 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-2157e1f9",
+"part": "praxis",
+"topic": "subst",
+"q": "Wie gibt die Apotheke ST-Substitutionsmittel ab und wie lagert sie sie?",
+"a": "Abgabe in abgeteilten Einzeldosen und kindergesicherten Behältnissen. Herstellung nur durch pharmazeutisches Personal. Lagerung im Wertschutzschrank, patientenbezogen getrennt und nicht von der Offizin aus einsehbar (BfArM-Richtlinie 4114-K).",
+"src": "§ 12 Abs. 1 BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-b87d3512",
+"part": "praxis",
+"topic": "subst",
+"q": "Voraussetzungen der Diamorphin-Substitution?",
+"a": "Schwere Opioidabhängigkeit mit schweren körperlichen/psychischen Störungen; laut § 5a BtMVV: Patient ≥ 23 Jahre, seit ≥ 5 Jahren abhängig, ≥ 2 erfolglose Behandlungen (davon eine ≥ 6 Monate Substitution). Nur durch einen qualifizierten Arzt in einer Einrichtung mit Landeserlaubnis. Das Rezept geht an den pharmazeutischen Unternehmer, NICHT an die Apotheke.\n⚠ Die PBU-Folie nennt „2 Jahre / mind. 18 Jahre“ – im Gesetzestext nachlesen.",
+"src": "§ 5a BtMVV · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-e2068f16",
+"part": "praxis",
+"topic": "subst",
+"q": "Wie können Substitutionspatienten ins Ausland reisen?",
+"a": "Bis zu 30 Tage Bedarf per Take-home-Rezept, nur bei persönlicher Konsultation. Schengen-Staaten: Bescheinigung nach Art. 75 SDÜ je BtM, max. 30 Tage gültig, vor Reiseantritt von der obersten Landesgesundheitsbehörde (o. ä.) beglaubigt. Andere Länder: Botschaft befragen, mehrsprachige Bescheinigung (BfArM-Formular).",
+"src": "Art. 75 SDÜ · PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-3fefff6e",
+"part": "praxis",
+"topic": "subst",
+"q": "Benzodiazepine bei Substitutionspatienten?",
+"a": "Problematisch (Missbrauch, Atemdepression in Kombination mit Opioiden). Es gibt eine Handlungsempfehlung der Ärzte- und Apothekerkammern NR/WL (2006). Kritisch prüfen, ggf. Rücksprache mit dem Arzt.",
+"src": "PBU Sieling, Substitution 2026"
+},
+{
+"id": "p-c694ccee",
+"part": "praxis",
+"topic": "rez",
+"q": "Welche drei Voraussetzungen müssen für pharmazeutische Bedenken vorliegen?",
+"a": "Im konkreten Einzelfall ist trotz zusätzlicher Beratung der Therapieerfolg oder die Arzneimittelsicherheit gefährdet. Die Entscheidung trifft der Apotheker (Kann-Entscheidung).",
+"src": "§ 17 Abs. 5 ApBetrO, Rahmenvertrag § 129 SGB V · PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-c7588e9c",
+"part": "praxis",
+"topic": "rez",
+"q": "Wie dokumentiert man pharmazeutische Bedenken retaxsicher?",
+"a": "Sonder-PZN mit Faktor 8 (eines der 4 günstigsten AM bei Rabattvertrag) bzw. 9 (teureres FAM) aufdrucken, dazu eine konkrete, objektiv nachvollziehbare Begründung, Datum und Namenszeichen auf dem Rezept.",
+"src": "GKV-Rahmenvertrag · PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-915b0426",
+"part": "praxis",
+"topic": "rez",
+"q": "Wofür stehen die Faktoren der Sonder-PZN (Rahmenvertrag)?",
+"a": "1 Normalfall · 2–4 Nichtverfügbarkeit (2: RV-AM nicht lieferbar → eines der 4 günstigsten; 3: kein RV → teureres FAM; 4: RV → teureres) · 5/6 Dringender Fall (Begründung, Datum, Unterschrift) · 7 Wunscharzneimittel (Patient zahlt, erhält Kopie) · 8/9 Pharmazeutische Bedenken.",
+"src": "GKV-Rahmenvertrag · PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-865e5b2a",
+"part": "praxis",
+"topic": "rez",
+"q": "Nenne kritische Wirkstoffgruppen beim Austausch.",
+"a": "Stoffe mit enger therapeutischer Breite: Antiepileptika, Antikoagulanzien, Herzglykoside, Schilddrüsenhormone, Opioide, Antiarrhythmika, Immunsuppressiva, Lithium, Neuroleptika, Antidepressiva, Zytostatika, Antiparkinsonmittel, Antidiabetika, Antiasthmatika. Einige davon stehen auf der Substitutionsausschlussliste des G-BA.",
+"src": "PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-1866a8d7",
+"part": "praxis",
+"topic": "rez",
+"q": "Welche Darreichungsformen und Patientengruppen sind beim Austausch kritisch?",
+"a": "Darreichungsformen: Retard, magensaftresistent, transdermal und auf Schleimhäute, pulmonal/nasal systemisch, Inhalatoren (Device-Wechsel!), i.m., Implantate, topische Formen. Patientengruppen: Kinder, Geriatrie/Multimorbidität, Krebs- und Palliativpatienten, Allergiker und Hilfsstoff-Unverträglichkeiten.",
+"src": "PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-47127635",
+"part": "praxis",
+"topic": "rez",
+"q": "Praxisbeispiele für begründete pharmazeutische Bedenken?",
+"a": "Tamoxifen bei verunsicherter Brustkrebs-Patientin (Adhärenz bei lebensbedrohlicher Erkrankung gefährdet; Vermerk in der Kundendatei, damit nicht jeder neu diskutiert); Tavor Expidet zu Therapiebeginn (Schmelztablette einzig geeignete Form); Autohaler statt Dosieraerosol bei Koordinationsproblemen oder Spacer passt nur zum Original; Kind mit Dosierspritze/Geschmack; laktosehaltiges Rabatt-AM bei Intoleranz.",
+"src": "PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-3442a356",
+"part": "praxis",
+"topic": "rez",
+"q": "Was ist ein potenziell inadäquates Substitut (PIS)?",
+"a": "Ein rabattbedingt ausgetauschtes Präparat, das zwar allgemein wirkt, beim individuellen Patienten aber zu arzneimittelbezogenen Problemen führt (Verwechslung, Nonadhärenz, Unverträglichkeit). Die Folgekosten können die Einsparung übersteigen.",
+"src": "PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-82360e88",
+"part": "praxis",
+"topic": "rez",
+"q": "Welche Austauschkriterien nennt § 129 Abs. 1 SGB V (aut idem)?",
+"a": "Gleicher Wirkstoff, gleiche Wirkstärke, gleiche Packungsgröße (N-Bereich), gleiche oder austauschbare Darreichungsform, Zulassung für mindestens ein gleiches Anwendungsgebiet.",
+"src": "§ 129 SGB V · PBU Schulz, Pharmazeutische Bedenken 2026"
+},
+{
+"id": "p-6de1c8e1",
+"part": "recht",
+"topic": "arbeit",
+"q": "Haupt- und Nebenpflichten aus dem Arbeitsvertrag?",
+"a": "Hauptpflichten: Der Arbeitnehmer erbringt die Arbeitsleistung, der Arbeitgeber zahlt das Entgelt. Nebenpflichten: Arbeitnehmer Treue und Verschwiegenheit; Arbeitgeber Fürsorge, Gleichbehandlung, angemessene Arbeitsbedingungen.",
+"src": "PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-d575bcbf",
+"part": "recht",
+"topic": "arbeit",
+"q": "Was ist eine betriebliche Übung und wie vermeidet man sie?",
+"a": "Ein Anspruch des Arbeitnehmers aus regelmäßigem, vorbehaltlosem Verhalten des Arbeitgebers, z. B. Weihnachtsgeld, das wiederholt (laut Folie schon zweimal) gezahlt wurde. Danach nur schwer zu beseitigen (Änderungskündigung, Aufhebungsvertrag). Vermeiden durch einen Freiwilligkeitsvorbehalt im Vertrag oder auf der Abrechnung.",
+"src": "PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-2c006f22",
+"part": "recht",
+"topic": "arbeit",
+"q": "Regeln der sachgrundlosen Befristung?",
+"a": "Höchstens 2 Jahre, darin höchstens 3 Verlängerungen. Ausgeschlossen, wenn in den letzten 3 Jahren schon ein Arbeitsverhältnis beim selben Arbeitgeber bestand. Schriftlich VOR Vertragsbeginn. Fehlerhafte Befristung oder Weiterbeschäftigung nach Fristende → unbefristet.",
+"src": "§ 14 Abs. 2, 4 TzBfG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-971567e0",
+"part": "recht",
+"topic": "arbeit",
+"q": "Wann gilt der BRTV (Bundesrahmentarifvertrag für Apothekenmitarbeiter)?",
+"a": "Bei Tarifbindung beider Seiten (ADA als Arbeitgeberverband, ADEXA als Gewerkschaft), bei Bezugnahme im Arbeitsvertrag oder durch betriebliche Übung. Er gilt in öffentlichen Apotheken für Apotheker, PTA, PKA und Azubis. ⚠ Nicht in Sachsen (eigener Tarif) – prüfen.",
+"src": "BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-45e46b06",
+"part": "recht",
+"topic": "arbeit",
+"q": "Probezeit und Kündigung in der Probezeit nach BRTV?",
+"a": "Die ersten 3 Monate gelten als Probezeit (verlängerbar auf bis zu 6 Monate). Kündigungsfrist bei 3 Monaten Probezeit 1 Woche, bei längerer Probezeit 2 Wochen.",
+"src": "BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-618f1365",
+"part": "recht",
+"topic": "arbeit",
+"q": "Arbeitszeit laut ArbZG und BRTV?",
+"a": "Tariflich 40 h/Woche (laut Folie 39 h; Grundvergütung 1/173 des Monatsgehalts pro Stunde). ArbZG: max. 8 h/Tag, Verlängerung auf 10 h, wenn innerhalb von 6 Monaten bzw. 24 Wochen auf 8 h ausgeglichen. Flexible Arbeitszeit: Vollzeit 29–48 h, Teilzeit 75–130 %, Ausgleich in 12 Monaten, schriftliche Vereinbarung, Ankündigung 2 Wochen vorher.",
+"src": "§ 3 ArbZG, BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-f7559c65",
+"part": "recht",
+"topic": "arbeit",
+"q": "Notdienstbereitschaft nach BRTV – Regeln?",
+"a": "Höchstens die Hälfte der Notdienste der Apotheke pro Mitarbeiter, möglichst gleichmäßig und proportional zur Wochenarbeitszeit verteilt. Nach max. 24 h Dienst (inkl. Notdienst) mindestens 12 h Freizeit. Jahresarbeitszeit inkl. Notdienst max. 2112 h. Freizeitausgleich: Nacht 18:30–22:00 = 3,5 h, 22:00–8:00 = 5,5 h, Sonn-/Feiertag 8:00–18:30 = 10,5 h. Ab 13 % über Tarif ist der Notdienst abgegolten.",
+"src": "BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-33d29a03",
+"part": "recht",
+"topic": "arbeit",
+"q": "Mehrarbeitszuschläge nach BRTV?",
+"a": "41.–50. Stunde +25 %; ab der 51. Stunde +50 %; Nachtarbeit (22–6 Uhr) +50 %; Sonn- und Feiertagsarbeit +85 % der Grundvergütung.",
+"src": "BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-88f0eb1b",
+"part": "recht",
+"topic": "arbeit",
+"q": "Urlaub nach BRTV – wie viele Tage, und wie wird umgerechnet?",
+"a": "35 Werktage (Mo–Sa) für alle; nach 4 Jahren ununterbrochener Betriebszugehörigkeit +1 Werktag. Bei weniger als 6 Arbeitstagen pro Woche: Werktage ÷ 6 × Arbeitstage. Keine Kürzung bei Krankheit oder Mutterschutz; Elternzeit −1/12 pro vollem Monat. Fortbildung: Apotheker 6 Tage pro 2 Jahre (nach 6 Monaten Beschäftigung).",
+"src": "BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-a84ad71b",
+"part": "recht",
+"topic": "arbeit",
+"q": "Sonderzahlung und Entgeltfortzahlung nach BRTV bzw. EFZG?",
+"a": "Jährliche Sonderzahlung 100 % des Tarifmonatsgehalts (unter Bedingungen auf 50 % kürzbar), anteilig nach Betriebszugehörigkeit. Entgeltfortzahlung im Krankheitsfall 6 Wochen nach 4 Wochen ununterbrochener Beschäftigung; der Arbeitnehmer muss unverzüglich informieren.",
+"src": "BRTV, EFZG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-ef35da6d",
+"part": "recht",
+"topic": "arbeit",
+"q": "Bezahlte Freistellung aus besonderen Anlässen (BRTV)?",
+"a": "Insgesamt bis zu 2 Arbeitstage im Jahr, je 1 Tag z. B. bei eigener Heirat, Heirat von Kind oder Geschwister, Niederkunft der Ehefrau, Tod/Beerdigung naher Angehöriger. Außerdem die nötige Zeit für Behörde/Gericht, Arzt (wenn nicht außerhalb möglich) und Vorstellungsgespräche. Kind < 16 krank (mit Attest): bis 5 Tage jährlich.",
+"src": "BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-ab420dde",
+"part": "recht",
+"topic": "arbeit",
+"q": "Kündigungsfristen: BGB vs. BRTV?",
+"a": "§ 622 BGB: 4 Wochen zum 15. oder zum Monatsende. BRTV: für beide Seiten zunächst 1 Monat zum Monatsende; für den Arbeitgeber verlängert sich die Frist gestaffelt nach Betriebszugehörigkeit. Schriftform mit eigenhändiger Unterschrift (§ 623 BGB), keine Begründung nötig.",
+"src": "§§ 622, 623 BGB, BRTV · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-a81d855b",
+"part": "recht",
+"topic": "arbeit",
+"q": "Wann gilt das Kündigungsschutzgesetz und welche Kündigungsgründe gibt es?",
+"a": "Bei mehr als 10 Arbeitnehmern (Azubis zählen nicht; Teilzeit ≤ 20 h = 0,5, ≤ 30 h = 0,75) und mehr als 6 Monaten Beschäftigung. Dann muss die Kündigung sozial gerechtfertigt sein: personenbedingt (z. B. Krankheit), verhaltensbedingt (in der Regel nach Abmahnung) oder betriebsbedingt (mit Sozialauswahl: Alter, Betriebszugehörigkeit, Unterhaltspflichten, Schwerbehinderung).",
+"src": "KSchG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-d08d35e5",
+"part": "recht",
+"topic": "arbeit",
+"q": "Fristlose Kündigung – Voraussetzungen?",
+"a": "Ein wichtiger Grund nach § 626 BGB mit Interessenabwägung (z. B. Diebstahl, massive Beleidigung, Selbstbeurlaubung, beharrliche Arbeitsverweigerung). Zugang innerhalb von 2 Wochen ab Kenntnis. Grund auf Verlangen schriftlich mitteilen.",
+"src": "§ 626 BGB · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-8a8936a6",
+"part": "recht",
+"topic": "arbeit",
+"q": "Frist für die Kündigungsschutzklage?",
+"a": "3 Wochen ab Zugang der Kündigung beim Arbeitsgericht, sonst gilt die Kündigung als wirksam. Gilt für alle Kündigungsarten.",
+"src": "§ 4 KSchG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-9d3bff44",
+"part": "recht",
+"topic": "arbeit",
+"q": "Aufhebungsvertrag vs. Änderungskündigung?",
+"a": "Aufhebungsvertrag: einvernehmliche Beendigung (ggf. Abfindung), ohne Kündigungsschutz; dem Arbeitnehmer droht eine ALG-Sperrzeit. Änderungskündigung: Kündigung plus Angebot geänderter Bedingungen, z. B. um eine betriebliche Übung zu beseitigen.",
+"src": "PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-01c964d5",
+"part": "recht",
+"topic": "arbeit",
+"q": "Arbeitszeugnis – Arten und Grundsätze?",
+"a": "Anspruch auf ein einfaches Zeugnis, auf Verlangen ein qualifiziertes (Leistung, Führung), auch ein Zwischenzeugnis. Grundsätze: Wahrheit, Vollständigkeit, Individualität, Wohlwollen; keine Geheimcodes. Arbeitssuchend-Meldung des Arbeitnehmers 3 Monate vor Ende bzw. innerhalb von 3 Tagen nach Kenntnis.",
+"src": "§ 109 GewO · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-b84ab645",
+"part": "recht",
+"topic": "arbeit",
+"q": "Wichtige Regeln des Mutterschutzes in der Apotheke?",
+"a": "Arbeitgeber benachrichtigt die Aufsichtsbehörde unverzüglich. Keine Mehrarbeit über 8,5 h/Tag bzw. 90 h pro Doppelwoche; keine Arbeit 20–6 Uhr sowie an Sonn- und Feiertagen (Ausnahmen möglich); kein Heben > 5 kg regelmäßig / > 10 kg gelegentlich; ab dem 6. Monat nicht > 4 h stehen. Keine Gefahrstoffe (Zytostatika), keine infektiösen Materialien (keine Blutzuckermessung). Gefährdungsbeurteilung.",
+"src": "MuSchG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-bf8c85f7",
+"part": "recht",
+"topic": "arbeit",
+"q": "Schutzfristen und Kündigungsschutz nach MuSchG?",
+"a": "6 Wochen vor der Entbindung (verzichtbar), 8 Wochen danach absolut (12 bei Früh-/Mehrlingsgeburt oder Behinderung des Kindes). Kündigungsverbot in der Schwangerschaft, bis 4 Monate nach der Entbindung und bis 4 Monate nach einer Fehlgeburt nach der 12. SSW; Ausnahme nur mit Zustimmung der Behörde. Mutterschaftsgeld während der Schutzfristen, Mutterschutzlohn bei Beschäftigungsverbot.",
+"src": "MuSchG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-61ff76dc",
+"part": "recht",
+"topic": "arbeit",
+"q": "Jugendarbeitsschutz – wichtigste Regeln?",
+"a": "Unter 18: max. 8 h/Tag, 40 h/Woche, 5-Tage-Woche. Freistellung für die Berufsschule; keine Arbeit vor Unterricht, der vor 9 Uhr beginnt, und einmal pro Woche nach mehr als 5 Unterrichtsstunden. Urlaub 30/27/25 Werktage (unter 16/17/18). Erstuntersuchung (≤ 14 Monate alt) und Nachuntersuchung nach 1 Jahr.",
+"src": "JArbSchG · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-307fd166",
+"part": "recht",
+"topic": "arbeit",
+"q": "Schwerbehinderte im Arbeitsrecht?",
+"a": "Schwerbehindert ab GdB 50, Gleichstellung ab GdB 30. Beschäftigungspflicht 5 % ab 20 Arbeitsplätzen, sonst Ausgleichsabgabe. Kündigung nach mehr als 6 Monaten Beschäftigung nur mit vorheriger Zustimmung des Integrationsamts; Frist mind. 4 Wochen. Zusatzurlaub 1 Arbeitswoche.",
+"src": "SGB IX · PBU Cromberg, Arbeitsrecht/BRTV 2026"
+},
+{
+"id": "p-9c868bed",
+"part": "recht",
+"topic": "berufs",
+"q": "Was regelt die Bundes-Apothekerordnung (BApoO)?",
+"a": "Pflichten des Apothekers (§ 1), Berufsausübung (§ 2), Schutz der Berufsbezeichnung (§ 3), Approbation (§ 4), Ermächtigung für die AAppO (§ 5), Verlust der Approbation (§§ 6–10).",
+"src": "BApoO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-4b8c8b5a",
+"part": "recht",
+"topic": "berufs",
+"q": "Was steht in § 1 BApoO?",
+"a": "Der Apotheker ist berufen, die Bevölkerung ordnungsgemäß mit Arzneimitteln (Human- und Tierarzneimitteln) zu versorgen. Er dient damit der Gesundheit des Einzelnen und des ganzen Volkes. Er ist Angehöriger eines freien Heilberufs und bedient sich dazu eines Gewerbebetriebs.",
+"src": "§ 1 BApoO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-3846ed5b",
+"part": "recht",
+"topic": "berufs",
+"q": "Materielle Voraussetzungen der Approbation?",
+"a": "Deutscher bzw. EU/EWR-Staatsangehöriger (heute auch Drittstaatler möglich), Würdigkeit und Zuverlässigkeit, gesundheitliche Eignung, bestandene Pharmazeutische Prüfung, ausreichende Deutschkenntnisse. Antrag bei der obersten Landesgesundheitsbehörde des Landes des 3. Abschnitts (u. a. Führungszeugnis ≤ 4 Wochen alt, ärztliches Attest, Erklärung zu Strafverfahren).",
+"src": "§ 4 BApoO, § 20 AAppO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-6393dd34",
+"part": "recht",
+"topic": "berufs",
+"q": "Wie kann die Approbation enden oder ruhen?",
+"a": "Sie wird auf Lebenszeit erteilt. Endet durch Rücknahme (Voraussetzungen fehlten bei Erteilung), Widerruf (z. B. später Unwürdigkeit/Unzuverlässigkeit), Ruhen (vorübergehend, z. B. gesundheitlich, Strafverfahren) oder Verzicht (schriftlich).",
+"src": "§§ 6–10 BApoO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-2fe614df",
+"part": "recht",
+"topic": "berufs",
+"q": "Wie lange darf der Apothekenleiter vertreten werden, und von wem?",
+"a": "Grundsätzlich von einem Apotheker, insgesamt max. 3 Monate im Jahr (länger nur mit Zustimmung der Behörde). Ausnahmsweise durch Apothekerassistent oder Pharmazieingenieur max. 4 Wochen im Jahr, nicht in der Hauptapotheke eines Filialverbunds, nicht bei Parenteraliaherstellung oder Krankenhausversorgung. Der Vertreter übernimmt alle Pflichten des Leiters.",
+"src": "§ 2 Abs. 5–7 ApBetrO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-544c0ba2",
+"part": "recht",
+"topic": "berufs",
+"q": "Was sind pharmazeutische Tätigkeiten nach § 1a Abs. 3 ApBetrO?",
+"a": "Entwicklung, Herstellung, Prüfung und Abgabe von Arzneimitteln; Information und Beratung; Überprüfung der AM-Vorräte sowie Beobachtung, Sammlung und Auswertung von AM-Risiken und Medikationsfehlern im Krankenhaus; Medikationsmanagement.",
+"src": "§ 1a Abs. 3 ApBetrO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-0c9a79c7",
+"part": "recht",
+"topic": "berufs",
+"q": "Was darf eine PTA, was nicht?",
+"a": "Pharmazeutische Tätigkeiten unter Aufsicht eines Apothekers (Abgabe, Herstellung, Prüfung, Beratung), Verantwortlichkeiten schriftlich festgelegt (§ 20 ApBetrO). Nach dem PTA-Reformgesetz kann der Leiter bei Erfüllung von Voraussetzungen (Note/Berufsjahre 3 bzw. 5 Jahre, ≥ 1 Jahr im Betrieb, Fortbildungszertifikat) die Aufsicht bei bestimmten Tätigkeiten lockern. Keine Vertretung der Leitung, kein alleiniger Notdienst.",
+"src": "§ 3 Abs. 5, 5b ApBetrO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-f25c829b",
+"part": "recht",
+"topic": "berufs",
+"q": "Was darf das nichtpharmazeutische Personal (PKA)?",
+"a": "Nur unterstützende Tätigkeiten: bei Herstellung und Prüfung, beim Abfüllen und Abpacken, bei der Vorbereitung zur Abgabe, Pflege der Geräte; dazu Warenwirtschaft und kaufmännische Aufgaben. KEINE Beratung und KEINE Abgabe apothekenpflichtiger AM. PKA ist ein 3-jähriger dualer Ausbildungsberuf.",
+"src": "§ 3 Abs. 5a ApBetrO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-772ddcbf",
+"part": "recht",
+"topic": "berufs",
+"q": "Welche Befugnisse haben die DDR-Berufe?",
+"a": "Pharmazieingenieur: unter Verantwortung des Leiters; Vertretung wie Apothekerassistent (bis 4 Wochen). Apothekenassistent: wie PTA, unter Aufsicht, keine Vertretung. Pharmazeutischer Assistent: unter Aufsicht, aber KEINE Abgabe. Apothekenfacharbeiter: nichtpharmazeutisches Personal (wie Apothekenhelfer).",
+"src": "PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-edfeced0",
+"part": "recht",
+"topic": "berufs",
+"q": "Ausbildung zum Apotheker?",
+"a": "4 Jahre Studium, 8 Wochen Famulatur, 12 Monate praktische Ausbildung (PJ), danach Pharmazeutische Prüfung (3 Abschnitte) → Approbation. PhiP arbeiten nur entsprechend ihrem Ausbildungsstand unter Aufsicht eines Apothekers.",
+"src": "AAppO · PBU Potthast, Aufgaben/Berufsgruppen 2026"
+},
+{
+"id": "p-bffa7fc3",
+"part": "praxis",
+"topic": "rhb",
+"q": "Was ist Pharmakovigilanz (WHO)?",
+"a": "Wissenschaftliche Aktivitäten zur Entdeckung, Beurteilung und Vorbeugung von Nebenwirkungen und anderen arzneimittelbezogenen Problemen. Zwei Säulen: Arzneimittelsicherheit (Produkt) und AMTS (Medikationsprozess).",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-5bd5a8fb",
+"part": "praxis",
+"topic": "rhb",
+"q": "Welche Arzneimittelrisiken unterscheidet der Stufenplan?",
+"a": "Patientenbezogen (UAW): Nebenwirkungen inkl. Medikationsfehler, Wechselwirkungen, Missbrauch/Fehlgebrauch/Off-label, Gewöhnung/Abhängigkeit. Produktbezogen (Qualitätsmangel): galenische Mängel, Mängel von Behältnis/Umhüllung, Kennzeichnung/FI/GI, Fälschungen.",
+"src": "§ 63 AMG, AVwV Stufenplan · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-0991dc83",
+"part": "praxis",
+"topic": "rhb",
+"q": "Definition Nebenwirkung nach § 4 Abs. 13 AMG?",
+"a": "Schädliche und unbeabsichtigte Reaktion auf ein Arzneimittel – bei bestimmungsgemäßem und nicht bestimmungsgemäßem Gebrauch, also auch durch Medikationsfehler, Missbrauch oder berufliche Exposition.",
+"src": "§ 4 Abs. 13 AMG · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-04366713",
+"part": "praxis",
+"topic": "rhb",
+"q": "Häufigkeitsangaben von Nebenwirkungen (mit Beispielen)?",
+"a": "Sehr häufig ≥ 10 % (Phenprocoumon – Zahnfleischbluten); häufig 1–10 % (Ramipril – Husten); gelegentlich 0,1–1 % (Ibuprofen – Ulzera); selten 0,01–0,1 % (Pantoprazol – Gynäkomastie); sehr selten < 0,01 % (Metamizol – Agranulozytose).",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-0dd355ae",
+"part": "praxis",
+"topic": "rhb",
+"q": "Warum sind Spontanmeldungen nach der Zulassung so wichtig?",
+"a": "Klinische Prüfungen sind klein (Phase III ca. 500–3000 Patienten) und erfassen kaum Ältere, Multimorbide oder Komedikation. Für eine UAW mit 1:10.000 braucht man rund 30.000 Patienten (Rule of three). Seltene UAW, Langzeitrisiken und Missbrauch fallen erst im Markt auf.",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-c3daca12",
+"part": "praxis",
+"topic": "rhb",
+"q": "Welche Meldepflicht hat der Apotheker bei Arzneimittelrisiken?",
+"a": "Berufsrecht (§ 6 Berufsordnung): Beobachtungen unverzüglich an die AMK melden. ApBetrO § 21: alle Beanstandungen unverzüglich an den Leiter; bei herstellerbedingten Qualitätsmängeln unverzüglich die zuständige Landesbehörde informieren; bei Fälschungsverdacht ebenso.",
+"src": "§ 6 BO, § 21 ApBetrO · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-5c2c4dae",
+"part": "praxis",
+"topic": "rhb",
+"q": "Minimalkriterien einer gültigen UAW-Meldung?",
+"a": "1. Identifizierbarer Patient (Initialen, Geschlecht, Geburtsdatum/Alter); 2. identifizierbare Meldequelle; 3. verdächtigtes Arzneimittel; 4. beobachtete Nebenwirkung.",
+"src": "BfArM/PEI-Bekanntmachung · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-74bddd7c",
+"part": "praxis",
+"topic": "rhb",
+"q": "Was sollte man unbedingt melden?",
+"a": "Jede schwerwiegende UAW; unbekannte UAW; UAW bei Kindern und Schwangeren; Medikationsfehler, Missbrauch, Abhängigkeit, Fälschungen; UAW bei neuen Wirkstoffen, OTC-AM und AM mit schwarzem Dreieck ▼ (zusätzliche Überwachung). Hatte ein Qualitätsmangel gesundheitliche Folgen → UAW-Bogen verwenden.",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-4cf0b95f",
+"part": "praxis",
+"topic": "rhb",
+"q": "Was tut die Apotheke bei Verdacht auf ein gefälschtes Arzneimittel?",
+"a": "Quarantäne (separat lagern), ggf. Bestand und Charge prüfen, die zuständige Landesbehörde unverzüglich informieren, Maßnahmen dokumentieren, an die AMK melden. securPharm-Alarm: interne Klärung max. 7 Tage, danach automatische Meldung; bei weiteren Indizien (z. B. beschädigter Erstöffnungsschutz) sofort an die Behörde.",
+"src": "§ 21 ApBetrO · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-1fee9b1b",
+"part": "praxis",
+"topic": "rhb",
+"q": "Was ist ein Rote-Hand-Brief, was ein Blaue-Hand-Brief?",
+"a": "Rote Hand (DHPC): behördlich abgestimmte, werbefreie Information des pU an die Fachkreise über neue, wichtige Risiken. Blaue Hand: behördlich genehmigtes Schulungsmaterial (Teil der Zulassung, Risikominimierung), z. B. Patientenkarten, Broschüren für Patienten oder Fachkreise.",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-a446dc01",
+"part": "praxis",
+"topic": "rhb",
+"q": "Was regelt § 63 AMG (Stufenplan)?",
+"a": "Zusammenarbeit von Bundesoberbehörden (BfArM, PEI, BVL), Landesbehörden, AMKs der Heilberufe, EMA/PRAC und EDQM. Gefahrenstufe I: Informationsaustausch; Stufe II: Anhörung des pU zu risikomindernden Maßnahmen. Mögliche Maßnahmen: Warnhinweise, Unterstellung unter Verschreibungs- oder Apothekenpflicht, Chargenrückruf, Ruhen oder Widerruf der Zulassung.",
+"src": "§ 63 AMG · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-8e970c01",
+"part": "praxis",
+"topic": "rhb",
+"q": "Fristen für die Weiterleitung von UAW an EudraVigilance?",
+"a": "Schwerwiegende UAW innerhalb von 15 Tagen, nicht schwerwiegende innerhalb von 90 Tagen. Die Signalerkennung macht der PRAC der EMA.",
+"src": "§ 62 AMG · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-079809ae",
+"part": "praxis",
+"topic": "rhb",
+"q": "Wie beurteilt man die Kausalität einer UAW?",
+"a": "Zeitlicher Zusammenhang? Alternative Ursachen? Pharmakologische Plausibilität? Dechallenge (Besserung nach Absetzen), Rechallenge (erneutes Auftreten bei Reexposition). WHO-UMC-Kategorien: sicher, wahrscheinlich, möglich, unwahrscheinlich, unklassifiziert, unklassifizierbar.",
+"src": "WHO-UMC · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-bbc7b549",
+"part": "praxis",
+"topic": "rhb",
+"q": "Definition Medikationsfehler?",
+"a": "Jedes Abweichen vom optimalen Medikationsprozess, das zu einer grundsätzlich vermeidbaren Schädigung des Patienten führt oder führen könnte (Verordnung, Zubereitung, Abgabe, Anwendung). Arten: mit Schaden, ohne Schaden, abgefangen, potenziell. Meldung an die AMK; CIRS als Lernsystem.",
+"src": "AMTS-Koordinierungsgruppe BMG · PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-529e0a7b",
+"part": "praxis",
+"topic": "rhb",
+"q": "Was ist die AMK-PHAGRO-Schnellinformation?",
+"a": "Eilinformation der AMK über den Großhandel (mit der Lieferung) an alle Apotheken bei dringenden chargenbezogenen Risiken. Ziel: sofortiger Abgabestopp. Ware erst zurückgeben, wenn das APG-Formular veröffentlicht ist.",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-eb9e10fa",
+"part": "praxis",
+"topic": "rhb",
+"q": "Wer ist national für was zuständig – Bund oder Land?",
+"a": "Bund (BfArM, PEI, BVL): Sammlung und Bewertung von Nebenwirkungen, Medikationsfehlern und MP-Vorkommnissen. Länder: Qualitätsmängel und Überwachung von Firmen und Apotheken (koordiniert durch die ZLG).",
+"src": "PBU Schwarzrock-Fabian (AMK), AM-Sicherheit 2026"
+},
+{
+"id": "p-c321992e",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie berechnet sich der Preis eines Rx-FAM nach AMPreisV, und wie ändert er sich 2026/27?",
+"a": "AEP + 3 % + Festzuschlag + Notdienstzuschlag + pDL-Zuschlag 0,20 € + 19 % USt. Festzuschlag 8,35 € → ab 1.7.2026 9,00 € → ab 1.1.2027 9,50 €. Notdienstzuschlag 0,21 € → ab 2027 0,41 €. GKV-Abschlag 1,77 € brutto → ab 2027 2,07 € (1,74 € netto). Beispiel AEP 10 €: AVP 22,68 € → 24,05 € (2027). ⚠ Vor der Prüfung den Stand prüfen.",
+"src": "§ 3 AMPreisV, § 130 SGB V · PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-91339b92",
+"part": "praxis",
+"topic": "bwl",
+"q": "Großhandelsvergütung nach AMPreisV?",
+"a": "0,73 € Festzuschlag + max. 3,15 % auf den ApU, Zuschlag gekappt bei 37,80 € (ab ca. 1.200 € ApU).",
+"src": "§ 2 AMPreisV · PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-5100ff30",
+"part": "praxis",
+"topic": "bwl",
+"q": "Typische Kennzahlen einer Apotheke mit 3 Mio. € Umsatz?",
+"a": "Wareneinsatz ca. 80 % → Rohgewinn ca. 20 % (610 T€). Personalkosten ca. 10 %, Raumkosten ca. 1,4 %, Gewinn vor Steuern ca. 3,8 % (115 T€). Rx-Anteil wertmäßig ca. 85 %, mengenmäßig ca. 59 %. GKV-Anteil am Umsatz (West) ca. 85 %.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-ec404907",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie berechnet man Wareneinsatz, Lagerumschlag und Lagerquote?",
+"a": "Wareneinsatz = Anfangsbestand + Einkauf (nach Rabatt/Skonto) − Endbestand. Lagerumschlag = Wareneinsatz ÷ durchschnittlicher Lagerbestand (Beispiel 2,39 Mio ÷ 105 T = 22,8 × pro Jahr). Lager in % vom Umsatz = Ø Bestand ÷ Nettoumsatz (3,5 %).",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-d9f3b934",
+"part": "praxis",
+"topic": "bwl",
+"q": "Warum bringt ein billiges Rx-AM prozentual mehr Rohgewinn als ein teures (Kombimodell)?",
+"a": "Der Fixzuschlag dominiert. EK 1 € → Rohgewinn nach Abschlag ca. 7,50 € (88 % vom VK); EK 1000 € → ca. 37,50 € (3,6 %). Hochpreiser drücken die Rohertragsquote und binden Kapital.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-65eca65e",
+"part": "praxis",
+"topic": "bwl",
+"q": "Lohnt sich Skonto? Rechne: 1 % Skonto in 1 Woche, Ziel 4 Wochen.",
+"a": "Effektiver Jahreszins = Skonto % × 52 ÷ (Zahlungsziel − Skontofrist) = 1 × 52 ÷ 3 ≈ 17,3 % p. a. Liegt der Kontokorrentzins darunter (z. B. 11 %), Skonto ziehen und den Kredit nutzen.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-ac12c70b",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie rechnet man einen Naturalrabatt (10+1) in einen Prozentrabatt um? Und Valuta?",
+"a": "Naturalrabatt: Zusatzmenge ÷ Gesamtmenge × 100 = 1/11 = 9,09 %. (Bei Rx-AM sind Naturalrabatte verboten.) Valutavorteil = Valutamonate × Bankzins ÷ 12 (z. B. 2 × 11 % ÷ 12 = 1,8 %).",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-b8dcc384",
+"part": "praxis",
+"topic": "bwl",
+"q": "Preissenkung im OTC: EK 6 €, VK 10 € netto, Senkung um 20 %. Wie viel muss man mehr verkaufen?",
+"a": "Rohertrag pro Packung sinkt von 4 € auf 2 € → für den gleichen Rohertrag 100 % mehr Packungen. Daher Vorsicht bei Rabattaktionen.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-035a122b",
+"part": "praxis",
+"topic": "bwl",
+"q": "Was sind die 4 P des Marketing-Mix in der Apotheke?",
+"a": "Product (Sortiment, Dienstleistungen; bei Rx kaum gestaltbar), Price (nur OTC/Freiwahl frei; Rx fest nach AMPreisV), Place (Offizin, Kundenlauf, Botendienst, Versand, Abholung), Promotion (Werbung, Beratung, Image – HWG und Berufsordnung beachten!).",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-40dd9e82",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie hoch sind die Personalzusatzkosten?",
+"a": "Rund 25–26 % des Jahresbruttos (AG-Anteil SV ca. 20 %, Unfallversicherung, Insolvenzgeld 0,15 %, Umlagen U1/U2, freiwillige Leistungen). Netto bleiben in StKl I ca. 63 % vom Brutto.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-b0c9193e",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie berechnet man die Gewerbesteuer?",
+"a": "Gewinn + Hinzurechnungen − Kürzungen − Freibetrag 24.500 € = Gewerbeertrag; × Messzahl 3,5 % = Messbetrag; × Hebesatz der Gemeinde (z. B. 400 %) = Gewerbesteuer. Anrechnung auf die ESt mit dem 4-fachen Messbetrag (max. tatsächlich gezahlt).",
+"src": "GewStG, § 35 EStG · PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-59d8f24a",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wann ist ein Umsatz umsatzsteuerpflichtig, und was ist die Vorsteuer?",
+"a": "Lieferung oder sonstige Leistung durch einen Unternehmer im Rahmen seines Unternehmens im Inland gegen Entgelt. Die gezahlte USt auf Eingangsrechnungen (Ware, Einrichtung, Miete) wird als Vorsteuer abgezogen; an das Finanzamt geht nur die USt auf den geschaffenen Mehrwert (Zahllast).",
+"src": "UStG · PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-df941399",
+"part": "praxis",
+"topic": "bwl",
+"q": "Bilanz vs. GuV?",
+"a": "Bilanz: Stichtagsübersicht von Vermögen (Aktiva: Anlage- und Umlaufvermögen) und Kapital (Passiva: Eigen- und Fremdkapital). GuV: Erträge minus Aufwendungen eines Zeitraums = Gewinn/Verlust. Grundlage ist die Buchführung (keine Buchung ohne Beleg, GoB, HGB); dazu die Inventur.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-d163812e",
+"part": "praxis",
+"topic": "bwl",
+"q": "Lohnsteuerklassen I–VI?",
+"a": "I ledig; II Alleinerziehende (Entlastungsbetrag); III verheiratet, Partner ohne oder mit wenig Lohn (Partner V); IV beide verheiratet und verdienend (ggf. mit Faktor); V Gegenstück zu III; VI zweites und weiteres Arbeitsverhältnis.",
+"src": "EStG · PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-2e7e9a1e",
+"part": "praxis",
+"topic": "bwl",
+"q": "Kurzfristige Finanzierung der Apotheke?",
+"a": "Kontokorrentkredit (flexibel, tagesgenaue Zinsen, aber teuer: ca. 8–11 %), Lieferantenkredit (Zahlungsziel, Kosten = entgangenes Skonto). Grundsatz: Langfristige Investitionen langfristig finanzieren, Liquidität vor Rentabilität.",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-f7c1794d",
+"part": "praxis",
+"topic": "bwl",
+"q": "Minijob – Grenzen und Abgaben (2026)?",
+"a": "Bis 603 €/Monat (Mindestlohn 13,90 €). Arbeitgeber pauschal ca. 30 %: 13 % KV, 15 % RV, 2 % Pauschalsteuer, plus U1/U2/Insolvenzgeld/BG. Arbeitnehmer zahlt 3,6 % RV (Befreiung auf Antrag).",
+"src": "PBU Wiesner, BWL II 2026"
+},
+{
+"id": "p-bc79d3aa",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Akute vs. chronische Wunde?",
+"a": "Akut: äußere Ursache (Schnitt, Biss), heilt meist spontan. Chronisch: keine Heilungstendenz in 4–8 Wochen, mit eigener Pathophysiologie (Dekubitus, Ulcus cruris, diabetisches Fußsyndrom, exulzerierende Tumoren, pAVK).",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-fba5cbef",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Phasen der Wundheilung und was der Verband jeweils leisten muss?",
+"a": "1. Exsudations-/Reinigungsphase (Tag 1–4): stark saugen, Beläge/Keime binden, Mazeration vermeiden. 2. Granulationsphase (2–14): Wundruhe, feucht halten, lange Wechselintervalle. 3. Epithelisierungsphase (3–21): schützen, Mazeration und Hypergranulation vermeiden.",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-92ac330e",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Was bedeutet das TIME-Prinzip?",
+"a": "T = Tissue (Debridement von Nekrosen/Belägen), I = Infection/Inflammation, M = Moisture (Exsudatmanagement), E = Edge (Wundrand, Epithelisierung).",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-bb1547c9",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Anforderungen an einen modernen Wundverband?",
+"a": "Atraumatischer Wechsel, Schutz vor Keimen, Druck und Reibung, ideal feuchtes Milieu, Gasaustausch, Aufnahme von überschüssigem Exsudat, keine toxischen Stoffe, Wärmeisolierung, Wirtschaftlichkeit (seltene Wechsel sparen Personalkosten).",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-feb5c1c9",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Welche Wundspüllösungen und Antiseptika gibt es?",
+"a": "NaCl 0,9 % bzw. Ringer (ohne antimikrobielle Wirkung); Polyhexanid (Prontosan, Lavanid); hypochlorige Lösungen (Granudacyn, Lavanox); Octenidin (Octenisept – nicht unter Druck in Wundhöhlen ohne Abfluss: Gefahr von Gewebeschäden). Einwirkzeit beachten.",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-bda632a3",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Wofür sind Alginate, Hydrofasern, Hydrogele, Schaum und Hydrokolloide jeweils geeignet?",
+"a": "Alginat (SeaSorb): stark exsudierend, auch als Tamponade, bindet das ca. 18-fache Eigengewicht. Hydrofaser (Aquacel): bindet vertikal, schont den Wundrand. Hydrogel (Purilon, NuGel): trockene Wunden/Nekrosen rehydrieren, Autolyse. Schaum (Mepilex, Tielle): alle Phasen, mittleres Exsudat. Hydrokolloid (Comfeel): schwach exsudierende Wunden in Granulation/Epithelisierung; Wechsel, wenn die Gelblase den Rand erreicht.",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-51da403c",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Wann sind Mull- oder Saugkompressen ungeeignet?",
+"a": "Bei schwach nässenden, granulierenden, epithelisierenden oder sekundär heilenden Wunden (verkleben mit dem Wundgrund) sowie bei tiefen, unterminierten Wunden. Geeignet für die postoperative Erstabdeckung und stark nässende Wunden.",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-3dfa38d9",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Was sind silberhaltige Auflagen und Cutimed Sorbact (DACC)?",
+"a": "Silber (Actisorb Silver, Silvercel) wirkt bakterizid und geruchsbindend bei kolonisierten/infizierten Wunden. Sorbact: DACC-Beschichtung bindet Keime rein physikalisch und irreversibel, keine Endotoxinfreisetzung, keine Resistenzen.",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-bcc94439",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Was gehört zu den obsoleten Wundbehandlungen (Negativliste)?",
+"a": "Lebensmittel (Honig aus dem Supermarkt, Quark), Farbstoffe (Rivanol, Kaliumpermanganat), die meisten Enzyme, lokale Antibiotika, H2O2 3 %, PVP-Jod (laut Folie), systemische AM lokal (Heparin).",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-799fffb1",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Welche Nährstoffe braucht die Wundheilung?",
+"a": "Energie (Dekubitus: Bedarf × 1,3–2), Flüssigkeit, Eiweiß, Zink, Eisen, Vitamin A, B-Komplex und C. „Die Wunde isst mit.“",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-6344c321",
+"part": "praxis",
+"topic": "hilfs",
+"q": "Wofür eignen sich Vakuumtherapie und Madentherapie?",
+"a": "Lokale Unterdrucktherapie (NPWT): keimdicht, saugt Exsudat ab, fördert Granulation, verkleinert die Wunde. Madentherapie (Lucilia sericata): biochirurgisches Debridement von Nekrosen und Fibrin.",
+"src": "PBU Schöttler, Verbandmittel 2026"
+},
+{
+"id": "p-f317de0f",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Desogestrel/Etonogestrel (Aug. 2026): Worum geht es?",
+"a": "Bei Langzeitanwendung (≥ 1 Jahr) leicht erhöhtes Meningeom-Risiko (OR 1,3; ≥ 7 Jahre OR 2,1; NNH ca. 67.300). Kontraindiziert bei Meningeom oder Meningeom in der Anamnese. Auf Symptome achten (Sehstörung, Hörverlust, zunehmende Kopfschmerzen, Krampfanfälle), bei Diagnose absetzen. Höheres Risiko nach Vortherapie mit Cyproteron, Nomegestrol, Medroxyprogesteron oder Chlormadinon. Betrifft Minipille, NuvaRing und Implanon.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-e8587e21",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Mykronor (Norepinephrin 5 µg/ml, Juli 2026)?",
+"a": "Risiko für Medikationsfehler: neue, stark niedrigere Konzentration in µg/ml (Verwechslung mit mg/ml), nur für perioperative Anästhesie-Hypotonie bei Erwachsenen, nicht für Notfälle oder die Intensivstation. Gebrauchsfertig, NICHT verdünnen. 20/50-ml-Flaschen sehen den bisherigen Noradrenalin-Präparaten ähnlich.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-c700917b",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Ontozry (Cenobamat, Mai 2026)?",
+"a": "Schwere Leberschäden bis Leberversagen, meist bei Polytherapie mit anderen Antiepileptika. Leberwerte vor und während der Therapie kontrollieren; Patienten über Warnzeichen aufklären (Müdigkeit, Appetitlosigkeit, Oberbauchschmerz, dunkler Urin, Ikterus). Bei Verdacht Dosis senken oder absetzen, möglichst nicht abrupt (Rebound-Anfälle).",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-f42fbf85",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Litfulo (Ritlecitinib, Aug. 2026)?",
+"a": "Die Klassenrisiken der JAK-Inhibitoren (MACE, Malignome, schwere Infektionen, VTE, Mortalität) gelten auch für Ritlecitinib (Alopecia areata ab 12 Jahren). Bei ≥ 65 Jahren, kardiovaskulären Risiken (auch Langzeitraucher) und Malignom-Risiko nur ohne Alternative einsetzen; regelmäßiges Hautkrebs-Screening.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-1254153a",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Tavneos (Avacopan, Juli 2026)?",
+"a": "Empfehlung zum Widerruf der EU-Zulassung (GPA/MPA): Die Zulassungsstudie ADVOCATE ist wegen Datenintegritätsproblemen nicht mehr verwertbar, dazu kommen Leberschäden (DILI, Vanishing-Bile-Duct-Syndrom, auch tödlich). Keine Neueinstellungen; laufende Therapien beenden; bis dahin engmaschige Leberkontrollen, bei VBDS-Verdacht sofort absetzen.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-e19faae5",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Famenita 200 mg (Progesteron, Mai 2026)?",
+"a": "Fehlerhafte Blindenschrift (Braille) auf der äußeren Umhüllung einiger Chargen. Abgestimmt mit der Landesbehörde (Regierung von Oberbayern) – ein Qualitätsmangel der Kennzeichnung, kein Wirkstoffproblem.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-63c4fad3",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Tecovirimat SIGA (Mai 2026)?",
+"a": "Indikation eingeschränkt: keine Neueinstellung bei Mpox, weil RCTs keine Wirksamkeit gezeigt haben (kein Sicherheitsproblem). Laufende Therapie darf beendet werden. Zulassung für Pocken, Kuhpocken und Vaccinia-Komplikationen (ab 13 kg) bleibt bestehen.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-9c050bec",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Evrysdi (Risdiplam, Juni 2026)?",
+"a": "Unlösliche PTFE-(Teflon-)Partikel (0,3–2,7 mm) in der zubereiteten Lösung bestimmter Chargen (B2033–B2039); entdeckt durch die Meldung einer deutschen Apotheke! Klinisches Risiko gering (inert, nicht resorbiert). Beispiel dafür, warum Qualitätsmängel aus der Rezeptur/Zubereitung gemeldet werden sollen.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-fe4541a0",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Fosphenytoin Desitin (Mai 2026)?",
+"a": "Nicht bei Kindern unter 5 Jahren anwenden (tödliche Überdosierungen). Medikationsfehler durch zu hohe Dosis oder zu schnelle Infusion → Herzstillstand. Dosierungen (in Phenytoin-Natrium-Äquivalenten) streng nach Fachinformation; Monitoring; Dosieranleitungen in der Packung.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-0a76afdc",
+"part": "praxis",
+"topic": "rhb",
+"q": "RHB Keppra-Lösung 100 mg/ml (Juli 2026)?",
+"a": "Bei der 150-ml-Flasche für Kinder von 6 Monaten bis 4 Jahren ersetzt eine 5-ml-Spritze (bis 500 mg) die bisherige 3-ml-Spritze (bis 300 mg); zusätzliche 0,25-ml-Skalierung. Betreuungspersonen bei der Abgabe einweisen (Dosis in ml, Abmessen, Überdosierungszeichen) – Risiko von Medikationsfehlern.",
+"src": "Rote-Hand-Briefe 2026"
+},
+{
+"id": "p-e0019528",
+"part": "praxis",
+"topic": "impf",
+"q": "Aktive vs. passive Immunisierung?",
+"a": "Aktiv: Antigen → eigene Antikörper und Gedächtnis, Schutz über Jahre. Passiv: fertige Antikörper (Immunglobuline), wirken sofort, halten aber nur Tage (tierisch) bis Wochen (human). Humane Immunglobuline sind Blutprodukte → Chargendokumentation nach TFG.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-5ecc1bf6",
+"part": "praxis",
+"topic": "impf",
+"q": "Lebend- vs. Totimpfstoff – Unterschiede?",
+"a": "Lebendimpfstoff: attenuiert und vermehrungsfähig, zelluläre und humorale Antwort, selten Booster nötig, kontraindiziert bei Immunsuppression und Schwangerschaft, ohne Adjuvans; Abstand zu anderen Lebendimpfstoffen 4 Wochen, sofern nicht simultan. Totimpfstoff: inaktiviert bzw. Teilkomponente, v. a. humoral, regelmäßige Booster, oft adjuvantiert, keine Mindestabstände.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-936e4def",
+"part": "praxis",
+"topic": "impf",
+"q": "Wer ist die STIKO, und wie verbindlich sind ihre Empfehlungen?",
+"a": "Ständige Impfkommission am RKI, ehrenamtliche Mitglieder, vom BMG für 3 Jahre berufen (§ 20 Abs. 2 IfSG). Die Empfehlungen sind nicht unmittelbar rechtsverbindlich, gelten aber als medizinischer Standard. Sie sind Grundlage der Länderempfehlungen (§ 20 Abs. 3) und der Schutzimpfungsrichtlinie des G-BA (Kostenübernahme durch die GKV). Veröffentlicht im Epidemiologischen Bulletin.",
+"src": "§ 20 IfSG · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-fc86c463",
+"part": "praxis",
+"topic": "impf",
+"q": "Was ist bei Verdacht auf eine übermäßige Impfreaktion zu tun? Was ist ein Impfschaden?",
+"a": "Meldepflicht des Arztes an das Gesundheitsamt (§ 6 Abs. 1 Nr. 3 IfSG), das über die Landesbehörde an das PEI meldet. Impfschaden: gesundheitliche Schädigung über das übliche Maß hinaus, ≥ 6 Monate, Kausalität wahrscheinlich; Entschädigung nach SGB XIV bei öffentlich empfohlenen Impfungen.",
+"src": "§ 6 IfSG, SGB XIV · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-7470807a",
+"part": "praxis",
+"topic": "impf",
+"q": "Grundimmunisierung im Säuglingsalter (Reifgeborene)?",
+"a": "6-fach (DTaP-IPV-Hib-HepB) und Pneumokokken mit 2, 4 und 11 Monaten (2+1; Frühgeborene 3+1 mit 2, 3, 4, 11 Monaten). Rotavirus oral ab 6 Wochen (Rotarix 2 Dosen, RotaTeq 3). MenB mit 2, 4, 12 Monaten. MMR + Varizellen mit 11 und 15 Monaten. MenACWY mit 12–14 Jahren. RSV: Nirsevimab einmalig vor bzw. in der ersten Saison.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-345db31d",
+"part": "praxis",
+"topic": "impf",
+"q": "Tetanus/Diphtherie/Pertussis: Auffrischungen?",
+"a": "Mit 5–6 Jahren Tdap, mit 9–16 Jahren Tdap-IPV, danach alle 10 Jahre Td. Die erste fällige Td-Auffrischung im Erwachsenenalter einmalig als Tdap. Pertussis in jeder Schwangerschaft im 3. (ggf. 2.) Trimenon.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-6c478ebb",
+"part": "praxis",
+"topic": "impf",
+"q": "Tetanusprophylaxe im Verletzungsfall?",
+"a": "Saubere, geringfügige Wunde: ungeimpft/unbekannt → Impfung + TIG; 1–2 Impfungen → nur Impfung; ≥ 3 Impfungen → nur auffrischen, wenn die letzte > 10 Jahre her ist. Alle anderen Wunden: unbekannt oder < 3 Impfungen → Impfung + TIG; ≥ 3 Impfungen → auffrischen, wenn die letzte > 5 Jahre her ist.",
+"src": "STIKO · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-4227f955",
+"part": "praxis",
+"topic": "impf",
+"q": "Standardimpfungen ab 60 Jahren?",
+"a": "Influenza jährlich mit Hochdosis- oder MF59-adjuvantiertem Impfstoff (Efluelda, Fluad); Pneumokokken (PCV20); Herpes zoster (Shingrix, 2 Dosen im Abstand von 2–6 Monaten); COVID-19-Auffrischung jährlich im Herbst; RSV ab 75 (bzw. 60–74 mit schweren Grunderkrankungen) einmalig.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-b8c43fe2",
+"part": "praxis",
+"topic": "impf",
+"q": "HPV-Impfung – wer und wie?",
+"a": "Mädchen und Jungen 9–14 Jahre: 2 Dosen im Abstand von ≥ 5 Monaten. Ab 15 Jahren oder bei kürzerem Abstand: 3 Dosen. Nachholen bis 17 Jahre (vor dem 18. Geburtstag). Möglichst vor dem ersten Sexualkontakt.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-c7225f77",
+"part": "praxis",
+"topic": "impf",
+"q": "Was regelt das Masernschutzgesetz?",
+"a": "Seit 2020 Nachweispflicht für Kinder in Kita, Tagespflege und Schule (ab 1 Jahr 1 Dosis, ab 2 Jahren 2 Dosen MMR oder Immunität) und für das Personal von Gemeinschafts- und Gesundheitseinrichtungen (nach 1970 Geborene).",
+"src": "§ 20 Abs. 8 IfSG · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-5d43a3b6",
+"part": "praxis",
+"topic": "impf",
+"q": "Pneumokokken-Indikationsimpfung bei Erwachsenen: welcher Impfstoff?",
+"a": "Ungeimpft: PCV20. Nach PCV10/13/15: PCV20 nach 1 Jahr. Nach PPSV23 bzw. PCV13/15 + PPSV23: PCV20 nach 6 Jahren.",
+"src": "STIKO · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-1c3d460a",
+"part": "praxis",
+"topic": "impf",
+"q": "FSME-Impfung – Schema?",
+"a": "Totimpfstoff (FSME-IMMUN, Encepur, je für Kinder und Erwachsene), ab 1 Jahr: 3 Dosen (2. Dosis nach 1–3 Monaten, 3. nach 5–12 Monaten). Erste Auffrischung nach 3 Jahren, dann alle 5 Jahre (ab 60: alle 3 Jahre). Jede Impfung zählt.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-d9179226",
+"part": "praxis",
+"topic": "impf",
+"q": "Hepatitis-A- und -B-Impfung (Reise)?",
+"a": "Hep A monovalent (Havrix): 2 Dosen im Abstand von 6–12 Monaten, Schutz schon nach der 1. Dosis. Twinrix (A+B): 0-1-6 Monate, Schnellschema 0-7-21 Tage plus Dosis nach 12 Monaten. Hep B bei Risiko (Gesundheitswesen): Titerkontrolle 4–8 Wochen nach der Grundimmunisierung.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-745317b3",
+"part": "praxis",
+"topic": "impf",
+"q": "Was sind echte und falsche Kontraindikationen beim Impfen?",
+"a": "Echt: schwere Allergie gegen Bestandteile (Neomycin, Hühnereiweiß); Lebendimpfstoffe bei Immundefizienz oder Schwangerschaft. Vorübergehend: akute schwere Erkrankung. FALSCH: banaler Infekt < 38,5 °C, Fieberkrämpfe in der Anamnese, Krampfanfälle in der Familie, Ekzeme, niedrig dosierte oder lokale Kortikoide, Stillzeit (außer Gelbfieber/Dengue), Frühgeburt, Schwangerschaft der Mutter des Impflings.",
+"src": "STIKO · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-c3014130",
+"part": "praxis",
+"topic": "impf",
+"q": "Impfabstände – Regeln?",
+"a": "Lebend–Lebend: simultan oder ≥ 4 Wochen Abstand. Totimpfstoffe: keine Mindestabstände (auch nicht zu Lebendimpfstoffen). Grundimmunisierung: zwischen vorletzter und letzter Dosis meist ≥ 6 Monate. Es gibt keine unzulässig großen Abstände – jede Impfung zählt, nicht neu beginnen.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-7f8935ba",
+"part": "praxis",
+"topic": "impf",
+"q": "Impfungen bei Kinderwunsch, in Schwangerschaft und Stillzeit?",
+"a": "Kinderwunsch: MMR und Varizellen (lebend) vorher nachholen, danach 4 Wochen Verhütung. Schwangerschaft: Totimpfstoffe sicher, möglichst nicht im 1. Trimenon; empfohlen Influenza (ab 2. Trimenon), Pertussis (3. Trimenon), COVID nach STIKO; Lebendimpfstoffe kontraindiziert. Stillzeit: alle Impfungen möglich außer Gelbfieber und Dengue.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-76e7edee",
+"part": "praxis",
+"topic": "impf",
+"q": "Impfen unter Chemotherapie oder nach Transplantation?",
+"a": "Vor der Therapie: Totimpfstoffe bis 2 Wochen, Lebendimpfstoffe bis 4 Wochen vorher. Unter Therapie: Lebendimpfstoffe streng kontraindiziert, Totimpfstoffe früh im Zyklus. Danach: Totimpfstoffe ab 3 Monaten, Lebendimpfstoffe ab 6 Monaten. Nach Transplantation Totimpfstoffe ab 6 Monaten (Influenza ab 4 Wochen). HIV: Lebendimpfstoffe kontraindiziert bei CD4 < 200/µl.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-548006f2",
+"part": "praxis",
+"topic": "impf",
+"q": "Was gilt beim Impfen in der Apotheke (Lagerung, Durchführung)?",
+"a": "Lagerung bei 2–8 °C, nicht an der Rückwand oder in der Tür, nicht einfrieren (Ausnahme: mRNA-Langzeitlagerung), Temperatur dokumentieren. Kurz vorher entnehmen, nach dem Aufziehen die Kanüle wechseln. i.m. in den M. deltoideus (Kleinkinder M. vastus lateralis); mehrere Impfungen ≥ 2 cm auseinander. Grundlage: BAK-Leitlinie; Grippe- und COVID-Impfung seit 2022, weitere Totimpfstoffe (z. B. Tetanus, FSME) seit 2026 laut Folie.",
+"src": "§ 20b IfSG · PBU Krane, STIKO 2026"
+},
+{
+"id": "p-6082fc5d",
+"part": "praxis",
+"topic": "impf",
+"q": "Welche postexpositionellen Maßnahmen gibt es?",
+"a": "Postexpositionelle Impfung (Masern, Mumps, Mpox, Meningokokken), Chemoprophylaxe mit Antibiotika (Diphtherie, Hib, Meningokokken), passive Immunisierung mit Immunglobulinen (Masern, Varizellen, Tetanus, Tollwut).",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-13b80321",
+"part": "praxis",
+"topic": "impf",
+"q": "Influenza-Impfstoffe – was ist neu?",
+"a": "Es gibt nur noch trivalente Impfstoffe. Ab 60: Hochdosis (Efluelda) oder adjuvantiert (Fluad). Zellkultur-basiert und eiweißfrei: Flucelvax. Indikation u. a. Schwangere ab dem 2. Trimenon, chronisch Kranke ab 6 Monaten, berufliches Risiko. Bestellung schon im Frühjahr.",
+"src": "PBU Krane, STIKO 2026"
+},
+{
+"id": "p-35726941",
+"part": "praxis",
+"topic": "strat",
+"q": "Was ist Pharmakogenomik?",
+"a": "Der Einfluss des Genoms auf die Arzneimitteltherapie. Pharmakokinetik: Polymorphismen von Enzymen (CYP) und Transportern (OATP, P-gp/MDR1). Pharmakodynamik: Unterschiede bei Zielstrukturen. Folgen: Responder vs. Non-Responder, UAW-Risiko. Phänotypen: PM (poor), IM, NM/EM (normal), UM (ultrarapid).",
+"src": "PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-05738e79",
+"part": "praxis",
+"topic": "strat",
+"q": "Warum ist Codein bei Kindern < 12 Jahren und bei CYP2D6-Ultraschnellmetabolisierern kontraindiziert?",
+"a": "Codein ist ein Prodrug, das über CYP2D6 zu Morphin wird. Ultraschnelle Metabolisierer bilden zu viel Morphin → tödliche Atemdepression (Fälle bei Kindern). Kontraindiziert auch in der Stillzeit.",
+"src": "PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-88387979",
+"part": "praxis",
+"topic": "strat",
+"q": "Klassische Beispiele genetischer Einflüsse auf AM-Wirkungen?",
+"a": "Isoniazid: Langsamacetylierer → periphere Neuropathie. Succinylcholin: Pseudocholinesterase-Mangel → stundenlange Muskelrelaxation. Primaquin (auch Dapson, Rasburicase): G6PD-Mangel → Hämolyse.",
+"src": "PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-78447fcf",
+"part": "praxis",
+"topic": "strat",
+"q": "Welche wichtigen Arzneistoffe werden über CYP2D6 bzw. CYP2C19 verstoffwechselt?",
+"a": "CYP2D6 (ca. 25 % aller AM): Codein, Tramadol, Tamoxifen, viele Antidepressiva und Neuroleptika, Betablocker (Metoprolol), Antiarrhythmika, Atomoxetin, MDMA. CYP2C19: Clopidogrel, Citalopram/Escitalopram, Sertralin, PPI. CYP2C9: Siponimod, Warfarin/Phenprocoumon, Sulfonylharnstoffe.",
+"src": "PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-7dc974c7",
+"part": "praxis",
+"topic": "strat",
+"q": "Clopidogrel und CYP2C19 – was ist das Problem?",
+"a": "Clopidogrel ist ein Prodrug und wird über CYP2C19 aktiviert. Langsame (PM) und intermediäre (IM) Metabolisierer bilden weniger aktiven Metaboliten (−72 % bzw. −28 %) → mehr Stentthrombosen und MACCE. Empfehlung bei PM/IM: auf Prasugrel oder Ticagrelor wechseln. CYP2C19*2 bei ca. 15 % der Kaukasier, 30 % der Asiaten. Evidenz für ein Screening aller Patienten noch unklar.",
+"src": "CPIC · PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-8a274478",
+"part": "praxis",
+"topic": "strat",
+"q": "Tamoxifen und CYP2D6?",
+"a": "Tamoxifen ist ein Prodrug → Endoxifen über CYP2D6. PM (ca. 7 % der Kaukasier) haben ca. 75 % niedrigere Endoxifen-Spiegel. Prospektive Belege für den Nutzen eines Gentests fehlen. Wichtig in der Beratung: starke CYP2D6-Hemmer meiden (Paroxetin, Fluoxetin, Bupropion).",
+"src": "PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-061838c4",
+"part": "praxis",
+"topic": "strat",
+"q": "Wann ist vor Siponimod (Mayzent) ein Gentest Pflicht?",
+"a": "Immer – CYP2C9-Genotypisierung vor Therapiebeginn. Kontraindiziert bei CYP2C9*3/*3; bei *1/*3 oder *2/*3 halbe Erhaltungsdosis (PM: Exposition +61–284 %, mehr Kopfschmerz und Hypertonie).",
+"src": "Fachinfo · PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-28309a42",
+"part": "praxis",
+"topic": "strat",
+"q": "Was sind Companion Diagnostics? Nenne Beispiele.",
+"a": "Begleitdiagnostika, die vor Therapiebeginn ein Merkmal nachweisen, das für Wirksamkeit oder Verträglichkeit entscheidend ist (in Deutschland Pflicht bei über 130 Wirkstoffen). Wirksamkeit: Cetuximab/Panitumumab nur bei RAS-Wildtyp (kolorektales Karzinom); Trastuzumab bei HER2+; EGFR-TKI bei EGFR-Mutation. Verträglichkeit: Abacavir nur bei HLA-B*5701-negativem Befund. Ivacaftor bei bestimmten CFTR-Mutationen.",
+"src": "PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-7227d04c",
+"part": "praxis",
+"topic": "strat",
+"q": "Abacavir und HLA-B*5701?",
+"a": "Vor Therapiebeginn ist ein Test Pflicht. Träger haben ein Risiko von 48–61 % für eine Überempfindlichkeitsreaktion (sonst 0–4 %). Diese tritt meist in den ersten 6 Wochen auf, mit unspezifischen Symptomen (Fieber, Ausschlag, Atemwegs- und GI-Beschwerden), die mit einem Infekt verwechselt werden können. Bei Verdacht absetzen und NIE wieder ansetzen (Re-Exposition kann tödlich sein).",
+"src": "Fachinfo · PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-5688e88e",
+"part": "praxis",
+"topic": "strat",
+"q": "Für welche Wirkstoffe wird ein Gentest empfohlen (nicht Pflicht)?",
+"a": "Azathioprin (TPMT/NUDT15), Carbamazepin und Oxcarbazepin (HLA-B*1502 bei asiatischer Herkunft → SJS/TEN), Irinotecan (UGT1A1), Tamoxifen, Brexpiprazol, Glibenclamid, Lomitapid, Natalizumab, Vandetanib. Fluoropyrimidine (5-FU, Capecitabin): DPD-Test vor Therapie ist Pflicht (DPYD).",
+"src": "vfa-Liste · PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-fec4019a",
+"part": "praxis",
+"topic": "strat",
+"q": "Was ist stratifizierte (statt personalisierte) Medizin?",
+"a": "Einteilung von Patienten anhand von Biomarkern in Subgruppen mit unterschiedlichem Ansprechen oder Risiko und gezielte Therapie bzw. Therapieausschluss. Der Begriff „personalisiert“ ist irreführend, weil nicht für eine Einzelperson behandelt wird. Gentests in der Apotheke: Einwilligung nach GenDG, Blutentnahme und Befundbesprechung durch den Arzt.",
+"src": "GenDG · PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-ed1af4c2",
+"part": "praxis",
+"topic": "strat",
+"q": "Antidepressiva und CYP-Status – welche Konsequenz?",
+"a": "UM (CYP2C19/2D6) brauchen ggf. die 2–3-fache Dosis (sonst Therapieversagen), PM nur 20–30 % der Dosis. Beispiel: Citalopram wirkt beim CYP2C19-UM nicht → Wechsel auf ein über CYP2D6 metabolisiertes AD wie Venlafaxin.",
+"src": "CPIC · PBU Stahl, Stratifizierte Pharmakotherapie 2026"
+},
+{
+"id": "p-1eae6d8a",
+"part": "praxis",
+"topic": "onko",
+"q": "Was ist beim Umgang mit oralen Zytostatika zu Hause zu beachten?",
+"a": "CMR-Substanzen: Angehörige mit Einmalhandschuhen entnehmen lassen, nicht teilen, öffnen oder mörsern, nicht ungeschützt in Dosetten stellen. Bruchstücke mit feuchtem Tuch aufnehmen. Schwangere sollen nicht hantieren. Einnahmepausen und Zyklen beachten (z. B. Capecitabin 14 Tage + 7 Tage Pause, Sunitinib 4/2, Palbociclib 3/1).",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-1c9d965e",
+"part": "praxis",
+"topic": "onko",
+"q": "Warum ist der Mahlzeitenbezug bei oralen Onkologika so wichtig? Beispiele.",
+"a": "Nahrung kann die AUC stark verändern. Afatinib 1 h vor oder 3 h nach dem Essen (fettreiche Mahlzeit: AUC −39 %); Dabrafenib/Trametinib nüchtern; Alectinib und Ceritinib MIT Nahrung (Ceritinib: Dosis seit 2018 450 mg mit Essen statt 750 mg nüchtern); Lapatinib nüchtern (mit Essen AUC stark ↑).",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-c91ef806",
+"part": "praxis",
+"topic": "onko",
+"q": "Wie werden UAW in der Onkologie eingeteilt?",
+"a": "CTCAE-Grade 1 (mild, beobachten), 2 (moderat, geringe Intervention), 3 (schwer, Hospitalisierung), 4 (lebensbedrohlich), 5 (Tod).",
+"src": "CTCAE · PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-fa568044",
+"part": "praxis",
+"topic": "onko",
+"q": "Hand-Fuß-Syndrom: Auslöser, Prophylaxe, Therapie?",
+"a": "Auslöser: Capecitabin/5-FU, Multikinase-Inhibitoren (Sorafenib, Sunitinib, Regorafenib, Cabozantinib, Lapatinib). Prophylaxe: vorher Fußpflege, 5–10 % Urea-Creme mindestens 2×/Tag, mechanische und thermische Belastung meiden, nicht barfuß gehen, weite Schuhe. Therapie: Prophylaxe fortführen, topische Kortikoide Klasse 2–3, ggf. Dosisreduktion nach Fachinfo.",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-409b0972",
+"part": "praxis",
+"topic": "onko",
+"q": "EGFR-Inhibitor-Rash: Beratung und Therapie?",
+"a": "Akneiformes Exanthem bei bis zu 90 % (Erlotinib, Gefitinib, Afatinib, Osimertinib, Cetuximab) – keine echte Akne! Prophylaxe: rückfettende Pflege, Sonnenschutz LSF ≥ 30 und Kleidung, milde Waschprodukte. Therapie: Doxycyclin 2×100 mg oder Minocyclin (off-label), topisch Metronidazol oder Erythromycin, Kortikoid in nicht fettender Grundlage. KEINE Aknemittel (Benzoylperoxid, Salicylsäure, Retinoide)! Xerotische Phase: reichhaltige Pflege, Antihistaminika.",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-6e198db1",
+"part": "praxis",
+"topic": "onko",
+"q": "Chemotherapie-induzierte Übelkeit: Arten und Therapie?",
+"a": "Antizipatorisch (Verhaltenstherapie, Benzodiazepine), akut < 24 h (Serotonin: 5-HT3-Antagonisten + Dexamethason, ggf. NK1-Antagonist, Olanzapin), verzögert (Substanz P: NK1-Antagonisten). Risikofaktoren: Frauen, junge Patienten, Reisekrankheit, Angst, wenig Alkoholkonsum. Beratung: feste Prophylaxe vs. Bedarf, kleine Mahlzeiten, Lieblingsspeisen meiden, Ingwer.",
+"src": "S3 Supportivtherapie · PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-1b114571",
+"part": "praxis",
+"topic": "onko",
+"q": "Diarrhö unter Tumortherapie – was rät man?",
+"a": "CTCAE-Grad einschätzen (Grad 3: ≥ 7 Stühle über Normal → Klinik). Viel trinken, Elektrolyte; Loperamid nach Schema (Arzt); Bananen, Reis, Zwieback, geriebener Apfel; Fett, Scharfes, Alkohol, Koffein, Milchprodukte, Ballaststoffe meiden. Warnzeichen: Fieber, Blut, Schwindel → Arzt.",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-87ff0461",
+"part": "praxis",
+"topic": "onko",
+"q": "Darf eine Patientin unter Capecitabin Folsäure gegen Müdigkeit nehmen?",
+"a": "Nein. Folsäure verstärkt die Wirkung und Toxizität von 5-FU/Capecitabin (Folinsäure ist ein Modulator). Vorsicht auch bei Multivitaminpräparaten und generell bei Nahrungsergänzungsmitteln unter Chemotherapie (z. B. Johanniskraut, hochdosierte Antioxidanzien).",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-bebb266e",
+"part": "praxis",
+"topic": "onko",
+"q": "PPI und Tyrosinkinaseinhibitoren – welches Problem?",
+"a": "Viele TKI sind schwache Basen, deren Löslichkeit bei höherem Magen-pH sinkt: Dasatinib (AUC −43 %), Bosutinib (−74 %), Erlotinib, Gefitinib, Pazopanib, Nilotinib. PPI möglichst meiden; Antazida mit ≥ 2 h Abstand vor oder nach dem TKI; H2-Blocker nur zeitversetzt (z. B. 2 h nach dem TKI).",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-a0588863",
+"part": "praxis",
+"topic": "onko",
+"q": "CYP3A4-Interaktionen bei TKI – Beispiel?",
+"a": "Sunitinib + Rifampicin (starker Induktor): AUC des TKI sinkt deutlich → Wirkverlust; Ketoconazol oder Clarithromycin (Hemmer) → Toxizität. Grapefruit und Johanniskraut meiden. Datenbanken: Medscape, drugs.com, crediblemeds (QT), kokon.de (Phyto).",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-62dc4a16",
+"part": "praxis",
+"topic": "onko",
+"q": "QT-Verlängerung – Risikobewertung und Management?",
+"a": "Tisdale-Score: Alter ≥ 68, weiblich, Schleifendiuretikum, Hypokaliämie, QTc ≥ 450 ms, Herzinfarkt, Sepsis, Herzinsuffizienz, QT-verlängernde AM (≥ 11 Punkte = hohes Risiko). TKI wie Vandetanib, Nilotinib, Crizotinib, Osimertinib; daneben Makrolide, Azole, Antipsychotika, Antiarrhythmika. Management: Ausgangs-EKG, regelmäßige Kontrollen, K/Mg/Ca und TSH einstellen.",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-3aab5590",
+"part": "praxis",
+"topic": "onko",
+"q": "Welche Informationsquellen gibt es für die Beratung onkologischer Patienten?",
+"a": "Oralia-Datenbank der DGOP (Einnahmepläne), AMBORA (Merkblätter), Onkopedia-Leitlinien, S3-Leitlinien Supportivtherapie und Komplementärmedizin, Blaue Ratgeber und Patientenleitlinien der Deutschen Krebshilfe.",
+"src": "PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-5e0498bf",
+"part": "praxis",
+"topic": "onko",
+"q": "Fatigue bei Krebspatienten – was hilft?",
+"a": "Anhaltende Erschöpfung, die durch Schlaf nicht besser wird (für viele Patienten die belastendste UAW). Ursachen abklären (Anämie, Schilddrüse, Mangel, Schlafstörung). Am besten belegt: moderate Bewegung und psychosoziale Interventionen.",
+"src": "S3 Komplementärmedizin · PBU Künne, Krebspatient 2026"
+},
+{
+"id": "p-80cb1fcc",
+"part": "praxis",
+"topic": "sm",
+"q": "Sodbrennen: Wann ist die Grenze der Selbstmedikation erreicht?",
+"a": "Dauer > 14 Tage oder häufig wiederkehrend, Gewichtsverlust > 3 kg, Schluckbeschwerden, Bluterbrechen oder Teerstuhl, Anämie, Brustschmerz mit Ausstrahlung (Herzinfarkt ausschließen!), Alter > 50 mit neuen Beschwerden. Auslösende AM erfragen: Anticholinergika, Theophyllin, Nitrate, Ca-Antagonisten, Opioide, Betablocker, NSAR.",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-a0648163",
+"part": "praxis",
+"topic": "sm",
+"q": "Welche OTC-Optionen gibt es bei Sodbrennen?",
+"a": "PPI (Pantoprazol, Omeprazol, Esomeprazol 20 mg) max. 14 Tage, für häufige Beschwerden; in Schwangerschaft/Stillzeit nur nach Rücksprache. Antazida (Magaldrat, Hydrotalcit, Ca/Mg-Carbonat) für schnelle, kurze Linderung bei gelegentlichen Beschwerden, auch in der Schwangerschaft; 2 h Abstand zu anderen AM. Alginate (Gaviscon) bilden eine Barriere auf dem Mageninhalt. Allgemein: Gewicht reduzieren, auf der linken Seite schlafen, keine späten Mahlzeiten, Rauchen, Kaffee und Alkohol reduzieren.",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-f81467b7",
+"part": "praxis",
+"topic": "sm",
+"q": "Übelkeit und Erbrechen in der Selbstmedikation – Optionen? Schwangerschaftsübelkeit?",
+"a": "H1-Antihistaminikum Dimenhydrinat (Vomex; Reisekrankheit vorbeugend), Ingwer (Zintona), Vitamin B6, Prokinetika und Phytotherapie (Iberogast). Bei Erbrechen orale Rehydratationslösung. Schwangere: zuerst nicht-medikamentös (kleine Mahlzeiten, morgens Zwieback), Ingwer, Vitamin B6; Mittel der Wahl laut Embryotox: Doxylamin + Pyridoxin (Rx, Cariban) bzw. Meclozin. Quelle: embryotox.de.",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-6349fcc0",
+"part": "praxis",
+"topic": "sm",
+"q": "Obstipation: Stufentherapie und was man meiden sollte?",
+"a": "Basis: Flüssigkeit, Bewegung, Ballaststoffe > 30 g/Tag, Flohsamenschalen. 1. Wahl: Macrogol, Bisacodyl, Natriumpicosulfat. 2. Wahl: Zucker und Zuckeralkohole (Lactulose), Glycerin-Suppositorien, Anthrachinone (Senna). NICHT: salinische Laxanzien (Bitter-/Glaubersalz – Elektrolytstörung), Paraffinöl (Aspirationspneumonie), Rizinusöl. Red Flags: Blut im Stuhl, Gewichtsverlust, plötzliche Änderung der Stuhlgewohnheiten ab 50 → Arzt.",
+"src": "S2k chronische Obstipation · PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-6da20ec9",
+"part": "praxis",
+"topic": "sm",
+"q": "Welche Arzneimittel verursachen häufig Obstipation? (Fall Herr G.)",
+"a": "Opioide (Hydromorphon → Macrogol prophylaktisch, ggf. PAMORA wie Naloxegol), Anticholinergika (Oxybutynin – auch trockener Mund), Ca-Antagonisten (Amlodipin, v. a. Verapamil), Eisen, Antazida mit Al/Ca, trizyklische Antidepressiva, Diuretika (über Dehydratation). Medikationsanalyse: Oxybutynin bei 78-Jährigen ist PRISCUS-relevant.",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-981718e7",
+"part": "praxis",
+"topic": "sm",
+"q": "Diarrhö in der Selbstmedikation: Therapie und Grenzen?",
+"a": "Wichtigste Maßnahme: orale Rehydratation (WHO-Lösung; Cola und Salzstangen NICHT). Loperamid (ab 12 Jahren OTC, max. 2 Tage; nicht bei Fieber, Blut im Stuhl oder antibiotikaassoziierter Diarrhö), Racecadotril, S. boulardii (auch bei AAD), Tannin, Uzara (Kinder), Apfelpektin. Arzt bei: Säuglingen, Älteren, Fieber, Blut, > 2–3 Tagen, nach Tropenreise, Immunsuppression, kürzlicher Antibiotikatherapie (C. difficile!).",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-86037034",
+"part": "praxis",
+"topic": "sm",
+"q": "Welche Arzneimittel verursachen Diarrhö bzw. Blähungen?",
+"a": "Diarrhö: Antibiotika, Zytostatika, Metformin, SSRI, Lithium, Colchicin, Magnesium, Acarbose, Laxanzienabusus. Blähungen: Acarbose, Lactulose, Metformin, Antibiotika, Ballaststoffe (langsam steigern).",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-906232ca",
+"part": "praxis",
+"topic": "sm",
+"q": "Blähungen: Optionen in der Selbstmedikation?",
+"a": "Entschäumer Simeticon/Dimeticon (Lefax, Sab simplex – auch für Säuglinge); Karminativa (Fenchel-Anis-Kümmel-Tee, Pfefferminzöl, Kümmelöl). Blähende Speisen und Zuckeraustauschstoffe meiden, langsam essen, Bewegung, Wärme. Red Flags: kolikartige Schmerzen, harter, aufgetriebener Bauch, Stuhlverhalt.",
+"src": "PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-e8e6d199",
+"part": "praxis",
+"topic": "sm",
+"q": "Reizdarmsyndrom: Kriterien und Selbstmedikation?",
+"a": "> 3 Monate Bauchschmerz, Blähungen und Stuhlveränderung, starker Leidensdruck, andere Ursachen ausgeschlossen (Erstdiagnose immer beim Arzt!). Symptomorientiert: lösliche Ballaststoffe (Flohsamen), Pfefferminzöl und Spasmolytika (Buscopan), Loperamid bei Diarrhö, Macrogol bei Obstipation, ausgewählte Probiotika (z. B. L. plantarum 299v, B. bifidum MIMBb75 – stammspezifisch). Simeticon nicht empfohlen. Symptomtagebuch, Stressreduktion.",
+"src": "S3 RDS · PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-4797682b",
+"part": "praxis",
+"topic": "sm",
+"q": "Funktionelle Dyspepsie (Reizmagen): Symptome und Therapie?",
+"a": "Belästigende postprandiale Völle, frühe Sättigung, epigastrische Schmerzen oder Brennen ohne organischen Befund; Beginn ≥ 6 Monate vor Diagnose, aktiv in den letzten 3 Monaten. Erste Wahl in Deutschland: Phytotherapie (Iberogast, Pfefferminz-/Kümmelöl); PPI nur bei säurebedingten Beschwerden. Kleine Mahlzeiten, wenig Fett, Stressreduktion.",
+"src": "S1 FD 2025 · PBU Lücht, Selbstmedikation Magen-Darm 2026"
+},
+{
+"id": "p-17c5c423",
+"part": "praxis",
+"topic": "sm",
+"q": "Grenzen der Selbstmedikation bei Erkältung?",
+"a": "Fieber > 38 °C über 48 h (bzw. > 38,5 °C bei Husten), Ohrenschmerzen, sehr starke Kopf- und Gliederschmerzen, Schmerzen beim Atmen, Atemnot, blutiger oder eitriger Auswurf, Dauer > 10 Tage oder keine Besserung unter OTC-Mitteln; Verdacht auf Pneumonie, Pseudokrupp oder Keuchhusten.",
+"src": "PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-3684ef6d",
+"part": "praxis",
+"topic": "sm",
+"q": "Husten nach Dauer – akut, subakut, chronisch?",
+"a": "Akut ≤ 2 (bis 3) Wochen: meist viral, Selbstmedikation möglich. Subakut 3–8 Wochen: z. B. postinfektiös oder Sinusitis; an Keuchhusten denken. Chronisch > 8 Wochen: ärztliche Abklärung (Asthma, COPD, GERD, Herzinsuffizienz, AM wie ACE-Hemmer, Gliptine, Betablocker, MTX).",
+"src": "S2k Husten DGP · PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-488bcab7",
+"part": "praxis",
+"topic": "sm",
+"q": "Welche Hustenmittel sind evidenzbasiert?",
+"a": "Expektoranzien/Sekretolytika: Ambroxol, ACC, Phytopharmaka mit Studien (Efeu, Efeu+Thymian, Thymian+Primel, Myrtol/Eukalyptus-Destillat, Pelargonium). Antitussiva nur bei quälendem, v. a. nächtlichem Reizhusten: Dextromethorphan, Pentoxyverin, Levodropropizin. Codein und Dihydrocodein bei Erkältungshusten nicht besser als Placebo. Dampfinhalation (43 °C) lindert.",
+"src": "DEGAM S3 · PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-d6625010",
+"part": "praxis",
+"topic": "sm",
+"q": "Warum gilt die Wirksamkeit eines Phytopharmakons nur für das geprüfte Präparat? Was bedeutet WEU vs. TU?",
+"a": "Extrakte unterscheiden sich in DEV und Auszugsmittel; Studien gelten daher präparatespezifisch. Well-established Use (HMPC) = belegte Wirksamkeit, Zulassungsnummer (z. B. Efeu-Extrakte in Prospan, Hedelix). Traditional Use = traditionelles pflanzliches AM mit Registrierungsnummer und Hinweis „traditionell angewendet“ (z. B. Pelargonium).",
+"src": "§ 39a AMG · PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-a74fa8ea",
+"part": "praxis",
+"topic": "sm",
+"q": "Halsschmerzen: Optionen und Grenzen der Selbstmedikation?",
+"a": "Lokalanästhetika (Benzocain, Lidocain, Ambroxol-Lutschtabletten), Flurbiprofen-Lutschtabletten, systemisch Ibuprofen (Paracetamol schwächer). Befeuchtende Mittel (Isländisch Moos, Eibisch, Hyaluronsäure). Lokale Antiseptika ohne Empfehlung der DEGAM. Zum Arzt bei sehr starken Schmerzen, Fieber > 39 °C, belegten/geschwollenen Mandeln, Scharlachverdacht, Lymphknotenschwellung, Ohrenschmerzen oder Dauer > 7 Tage.",
+"src": "DEGAM S3 Halsschmerz · PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-2c5bd564",
+"part": "praxis",
+"topic": "sm",
+"q": "Akute Rhinosinusitis: Selbstmedikation?",
+"a": "Alpha-Sympathomimetika lokal (Xylometazolin, Oxymetazolin) max. 7–10 Tage, ohne Benzalkoniumchlorid. Analgetika und Antipyretika (Ibuprofen, Paracetamol). Pflanzlich: 5er-Kombination (Sinupret: Primel, Enzian, Ampfer, Eisenkraut, Holunder), Myrtol, Cineol. Iso- oder hypertone Spülungen, Inhalation. Arzt bei > 7–10 Tagen ohne Besserung, starken einseitigen Schmerzen, hohem Fieber, ≥ 4 Episoden pro Jahr oder chronischem Verlauf > 12 Wochen.",
+"src": "S2k Rhinosinusitis · PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-225663a2",
+"part": "praxis",
+"topic": "sm",
+"q": "Fieber bei Kindern: Wann zum Arzt?",
+"a": "Säuglinge < 3 Monate ab 38 °C sofort; Kinder < 2 Jahre bei Fieber > 1 Tag, ältere > 3 Tage. Außerdem bei schlechtem Allgemeinzustand, Trinkverweigerung oder Austrocknung, Nackensteife, nicht wegdrückbarem Ausschlag (Petechien), schnellem Atmen, Rekapillarisierungszeit > 3 s, Fieberkrampf, Bewusstseinsstörung, schrillem Schreien oder nach einer Tropenreise.",
+"src": "S3 Fiebermanagement Kinder · PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-941c99fb",
+"part": "praxis",
+"topic": "sm",
+"q": "Fiebersenkung bei Kindern – Dosierung Ibuprofen und Paracetamol?",
+"a": "Nicht pauschal senken – nur bei Beeinträchtigung. Ibuprofen ab 3 Monaten bzw. 6 kg: 7–10 mg/kg pro Einzelgabe (max. ca. 30 mg/kg/Tag), Abstand 6–8 h. Paracetamol ab 3 kg: 10–15 mg/kg pro Einzelgabe (max. 60 mg/kg/Tag), Abstand 6 h. Wadenwickel nur körperwarm und nur bei warmen Extremitäten. Viel trinken.",
+"src": "PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-06c9bf92",
+"part": "praxis",
+"topic": "sm",
+"q": "Wie wird Fieber bei Kindern definiert (rektal)?",
+"a": "Normal 36,5–37,5 °C; erhöhte Temperatur ab 37,6 °C; Fieber ab 38,5 °C (Säuglinge ab 38,0 °C); hohes Fieber ab 39,0 °C. Die Körpertemperatur schwankt im Tagesverlauf um etwa 1 °C (am höchsten gegen 18 Uhr).",
+"src": "PBU Finke, Erkältung 2026"
+},
+{
+"id": "p-ee39affa",
+"part": "praxis",
+"topic": "sm",
+"q": "Wie lange dürfen Schmerzmittel in der Selbstmedikation genommen werden?",
+"a": "Nicht länger als 3 Tage am Stück und höchstens an 10 Tagen pro Monat, sonst droht ein Kopfschmerz durch Medikamentenübergebrauch. Fieberhafte Schmerzen gehören zum Arzt. Monopräparate sind Kombinationen vorzuziehen; die nüchterne Einnahme beschleunigt den Wirkeintritt.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-48bf9d4c",
+"part": "praxis",
+"topic": "sm",
+"q": "ASS in der Selbstmedikation – wichtige Hinweise?",
+"a": "500–1000 mg bis 3×/Tag ab 16 Jahren (laut Folie). Kinder < 12 nur ärztlich und nie bei Fieber (Reye-Syndrom). Vorsicht bei Asthma, Ulkus, Leber- oder Niereninsuffizienz, erhöhte Blutungsneigung (5 Tage vor einer Zahn-OP absetzen). Kontraindiziert ab dem 6. Schwangerschaftsmonat (außer 100 mg zur Präeklampsie-Prophylaxe) und in der Stillzeit. KI: MTX > 20 mg/Woche.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-1174721c",
+"part": "praxis",
+"topic": "sm",
+"q": "Ibuprofen und niedrig dosiertes ASS – was ist das Problem?",
+"a": "Ibuprofen (auch Naproxen, Metamizol) blockiert die Bindungsstelle an COX-1 → ASS wirkt weniger thrombozytenhemmend. Bei gelegentlicher Einnahme meist irrelevant; bei kurzfristiger Kombination Ibuprofen ≥ 30 min nach oder ≥ 8 h vor ASS; bei Dauertherapie Paracetamol, Diclofenac oder ein Coxib.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-64dea874",
+"part": "praxis",
+"topic": "sm",
+"q": "Was ist die „Triple Whammy“?",
+"a": "Die Kombination aus RAS-Hemmer (ACE-Hemmer/Sartan), Diuretikum und NSAR → Risiko eines akuten Nierenversagens. Dauerhaft vermeiden; besser Paracetamol, topische NSAR oder Metamizol. Wenn nötig, Kreatinin kontrollieren und auf ausreichende Trinkmenge achten.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-48afc22e",
+"part": "praxis",
+"topic": "sm",
+"q": "Wichtige Interaktionen der NSAR?",
+"a": "Weitere NSAR, Glukokortikoide, SSRI, Antikoagulanzien und Thrombozytenhemmer → GI-Blutung. Lithium, Digoxin, Phenytoin → Spiegel ↑. MTX → Toxizität ↑. Antihypertensiva/Diuretika → Wirkung ↓. Kaliumsparende Diuretika → Hyperkaliämie. Ciclosporin/Tacrolimus → Nephrotoxizität. Chinolone → Krampfanfälle.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-a61ba96f",
+"part": "praxis",
+"topic": "sm",
+"q": "Paracetamol – Dosierung und Risiken?",
+"a": "Erwachsene 500–1000 mg bis 4×/Tag (max. 4 g, bei Leberrisiko weniger), Kinder 10–15 mg/kg pro Einzelgabe, Abstand ≥ 6 h. Lebertoxisch bei Überdosierung oder Alkoholabusus. Nur schwach entzündungshemmend. Gut einsetzbar in Schwangerschaft und Stillzeit. Paracetamol-Packungen > 10 g sind verschreibungspflichtig; mehrere Packungen nur mit plausiblem Grund und ohne Missbrauchsverdacht.",
+"src": "AMVV · PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-b2b806e3",
+"part": "praxis",
+"topic": "sm",
+"q": "Darf die Apotheke einem Kunden drei Packungen Paracetamol 500 mg (je 20 Stück) verkaufen?",
+"a": "Die AMVV regelt nur die Rx-Packungsgröße (> 10 g pro Packung), nicht die Zahl der Packungen. Mehrere Packungen sind also möglich, aber nur bei plausiblem Grund und ohne Hinweis auf Missbrauch oder Gefährdung. Sonst Abgabe verweigern (§ 17 Abs. 8 ApBetrO: Missbrauch).",
+"src": "§ 17 Abs. 8 ApBetrO · PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-1a9a82dd",
+"part": "praxis",
+"topic": "sm",
+"q": "Kombinationsanalgetika (ASS + Paracetamol + Coffein) – pro und contra?",
+"a": "Pro: Wirksamkeit gesteigert (Coffein ab ca. 100 mg), Leitlinie Migräne/Kopfschmerz nennt sie als Option, einzelne Komponenten niedriger dosiert. Contra: Schlafstörungen, Entzugskopfschmerz durch Coffein, Interaktionen und KI schwerer zu überblicken, umstrittenes Nephropathie-Risiko.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-e967996a",
+"part": "praxis",
+"topic": "sm",
+"q": "Wie unterscheiden sich Migräne, Spannungskopfschmerz und Clusterkopfschmerz?",
+"a": "Migräne: 4–72 h, meist einseitig, pulsierend, Übelkeit, Licht- und Lärmscheu, ggf. Aura; überwiegend Frauen. Spannungskopfschmerz: beidseitig, dumpf drückend, ohne Begleitsymptome. Cluster: streng einseitig hinter dem Auge, plötzlich, sehr stark, 15–180 min, Tränenfluss und Rhinorrhö; überwiegend Männer.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-e21d42ec",
+"part": "praxis",
+"topic": "sm",
+"q": "Wann muss ein Kopfschmerzpatient zum Arzt?",
+"a": "Kopfschmerz > 10 Tage pro Monat, Migräne > 15 Tage; Migräne nicht ärztlich diagnostiziert; plötzlicher, ungewohnt starker Schmerz; nach Kopfverletzung; mit Fieber, Nackensteife oder neurologischen Ausfällen; Kinder < 7 Jahre; erstmaliges Auftreten nach dem 40. Lebensjahr.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-a5eb2e2c",
+"part": "praxis",
+"topic": "sm",
+"q": "Triptane in der Selbstmedikation – Voraussetzungen und Unterschiede?",
+"a": "Nur für 18–65-Jährige mit ärztlich diagnostizierter Migräne, nur als Tabletten, nicht in Schwangerschaft/Stillzeit, nicht bei KHK, Hypertonie oder pAVK, nicht mit anderen Triptanen, Ergotaminen oder (Vorsicht) SSRI/SNRI. Nicht während der Aura und nie prophylaktisch einnehmen. OTC-Triptane: Sumatriptan 50 mg (schnell, HWZ 2 h), Almotriptan 12,5 mg, Naratriptan 2,5 mg (langsamer, lang wirksam, seltener Wiederkehrkopfschmerz).",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-8cf96d62",
+"part": "praxis",
+"topic": "sm",
+"q": "Was ist ein Kopfschmerz durch Medikamentenübergebrauch (MÜK)?",
+"a": "Kopfschmerz an ≥ 15 Tagen pro Monat über > 3 Monate bei Übergebrauch von Analgetika (≥ 15 Tage) oder Triptanen, Kombinationsanalgetika oder Opioiden (≥ 10 Tage). Vorbeugung durch Aufklärung (10-20-Regel), Kopfschmerztagebuch; Therapie: Entzug unter ärztlicher Begleitung.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-5cc1ef94",
+"part": "praxis",
+"topic": "sm",
+"q": "Was empfiehlt man bei Menstruationsbeschwerden?",
+"a": "NSAR (Ibuprofen, Naproxen – hemmen die Prostaglandine), ggf. Butylscopolamin (KI: Glaukom, Harnverhalt, Tachyarrhythmie). Mönchspfeffer für PMS (≥ 3 Monate), Wärme, Magnesium. Bei sehr starken Beschwerden: Endometriose abklären lassen.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-21fada22",
+"part": "praxis",
+"topic": "sm",
+"q": "Zahn-, Ohren- und Gelenkschmerzen – was ist das Mittel der Wahl, und wann geht es zum Arzt?",
+"a": "Zahnschmerz: Ibuprofen 1. Wahl; zum Arzt bei > 48 h oder Fieber. Ohrenschmerz: Arzt bei Fieber > 39 °C, > 24 h, Kindern < 2 Jahren oder Ohrfluss; Phenazon/Procain-Ohrentropfen nur bei intaktem Trommelfell. Gelenk/Muskel: topische NSAR (systemisch kaum NW), Kälte oder Wärme; Arzt bei Ruheschmerz, Fieber, Morgensteifigkeit oder Zeckenbiss. Kreuzschmerz laut NVL: keine topischen NSAR, kein B12/Folsäure/UMP.",
+"src": "NVL Kreuzschmerz · PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-4966cdca",
+"part": "praxis",
+"topic": "sm",
+"q": "Diclofenac-Gel – Umwelthinweis und Verwechslungsgefahr?",
+"a": "Diclofenac ist ökotoxisch: Hände zuerst mit einem Tuch abwischen (Restmüll), erst nach dem Einwirken waschen, Reste über den Restmüll entsorgen (AMK). Verwechslung: Diclofenac 30 mg/g (Solaraze) ist für aktinische Keratosen zugelassen, nicht als Schmerzgel (11,6 bzw. 23,2 mg/g)!",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-21a35fcb",
+"part": "praxis",
+"topic": "sm",
+"q": "Welche Analgetika und Darreichungsformen passen zu welchem Kindesalter?",
+"a": "0–3 Monate (< 5 kg): Paracetamol 75-mg-Zäpfchen. Ab 3 Monaten/5 kg: Ibuprofen-Saft 2 %, Paracetamol-Saft oder 75/125-mg-Zäpfchen. 1–6 Jahre: Ibuprofen-Saft 4 %, Ibuprofen-Zäpfchen 125 mg, Paracetamol-Zäpfchen 125/250 mg. 6–12 Jahre: Ibuprofen-Schmelztabletten oder Saft. Verwechslungsgefahr ähnlich aussehender Zäpfchen beachten.",
+"src": "PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-fd34e7e1",
+"part": "praxis",
+"topic": "sm",
+"q": "Was empfiehlt man einer Schwangeren im 2. Trimenon bei einem akuten Migräneanfall?",
+"a": "Paracetamol (Mittel der Wahl während der gesamten Schwangerschaft), ergänzend Pfefferminzöl äußerlich und nicht-medikamentöse Maßnahmen. Ibuprofen/ASS nur bis zur 28. SSW und nicht als Dauertherapie; ab dem 3. Trimenon kontraindiziert. Sumatriptan nur nach ärztlicher Rücksprache (Datenlage gut, aber nicht OTC in der Schwangerschaft).",
+"src": "embryotox · PBU Lahn, Schmerzen Selbstmedikation 2026"
+},
+{
+"id": "p-7823dc11",
+"part": "recht",
+"topic": "sgb",
+"q": "Was ist der G-BA und unter wessen Aufsicht steht er?",
+"a": "Gemeinsamer Bundesausschuss, seit 1.1.2004 (GMG). Juristische Person des öffentlichen Rechts, oberstes Beschlussgremium der Selbstverwaltung (Krankenkassen + Ärzte, Zahnärzte, Psychotherapeuten, Krankenhäuser). Steht unter Rechtsaufsicht des BMG, ist aber keine nachgeordnete Behörde. Beschlüsse gehen zur Prüfung ans BMG und werden erst bei Nichtbeanstandung im BAnz veröffentlicht. Sie binden alle GKV-Akteure („kleiner Gesetzgeber“).",
+"src": "§§ 91 ff. SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-8119a1a1",
+"part": "recht",
+"topic": "sgb",
+"q": "Wirtschaftlichkeitsgebot – Wortlaut der Kernforderung?",
+"a": "Leistungen müssen „ausreichend, zweckmäßig und wirtschaftlich“ sein und „dürfen das Maß des Notwendigen nicht überschreiten“.",
+"src": "§ 12 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-f8dea819",
+"part": "recht",
+"topic": "sgb",
+"q": "Wie ist der Unterausschuss Arzneimittel des G-BA besetzt?",
+"a": "3 Mitglieder der KBV, 3 der DKG und 6 des GKV-Spitzenverbands, dazu Patientenvertreter (nur mit Mitberatungsrecht). Sachverständige der AkdÄ kommen auf Einladung.",
+"src": "Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-c0d16008",
+"part": "recht",
+"topic": "sgb",
+"q": "Nenne wichtige Anlagen der Arzneimittel-Richtlinie (AM-RL).",
+"a": "I OTC-Übersicht · II Lifestyle-AM · III Verordnungseinschränkungen/-ausschlüsse · IV Therapiehinweise · V verordnungsfähige Medizinprodukte · Va Verbandmittel/Wundbehandlung · VI Off-Label-Use · VII Aut idem (A: austauschbare DAR, B: Substitutionsausschlussliste) · VIIa Biologika/Biosimilars · IX Festbetragsgruppen · XII frühe Nutzenbewertung",
+"src": "Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-92c630d1",
+"part": "recht",
+"topic": "sgb",
+"q": "OTC-Ausschluss in der GKV: Grundsatz und Ausnahmen?",
+"a": "Nicht verschreibungspflichtige AM sind von der GKV-Versorgung ausgeschlossen. Ausnahmen: Kinder bis 12 Jahre, Jugendliche mit Entwicklungsstörungen bis 18 Jahre, und die OTC-Übersicht (Anlage I AM-RL) für Therapiestandards bei schwerwiegenden Erkrankungen.",
+"src": "§ 34 Abs. 1 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-dfe71dcd",
+"part": "recht",
+"topic": "sgb",
+"q": "Nenne Beispiele aus der OTC-Ausnahmeliste (Anlage I).",
+"a": "• Antimykotika nur bei Pilzinfektionen im Mund-/Rachenraum\n• Calcium (≥ 300 mg Ca²⁺/Dosiereinheit) + Vitamin D nur bei manifester Osteoporose, bei Steroidtherapie (≥ 6 Monate, ≥ 7,5 mg Prednisolonäquivalent) oder als Begleitmedikation zu Bisphosphonaten, Denosumab u. a.\n• Eisen(II) nur bei gesicherter Eisenmangelanämie\n• weitere: z. B. ASS bis 300 mg zur Thrombozytenaggregationshemmung, Laxanzien nur in bestimmten Indikationen",
+"src": "Anlage I AM-RL · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-15f8e762",
+"part": "recht",
+"topic": "sgb",
+"q": "Was sind Lifestyle-Arzneimittel und gibt es Ausnahmen?",
+"a": "AM, bei denen die Steigerung der Lebensqualität im Vordergrund steht. Sie sind gesetzlich ausgeschlossen (Anlage II), z. B. bei erektiler Dysfunktion, für die Potenz, zur Raucherentwöhnung, zur Abmagerung oder Appetitzügelung, zur Gewichtsregulierung und für den Haarwuchs. Neu: AM zur Tabakentwöhnung sind in bestimmten Konstellationen verordnungsfähig (G-BA-Beschluss vom 15.05.2025). Tirzepatid bei Adipositas ist nicht verordnungsfähig (Lifestyle), bei Diabetes Typ 2 schon.",
+"src": "§ 34 Abs. 1 S. 7 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-5deb6ba6",
+"part": "recht",
+"topic": "sgb",
+"q": "Wann ist Off-Label-Use zu Lasten der GKV zulässig (AM-RL)?",
+"a": "Nach AM-RL, wenn:\n1. die Expertengruppe die Anwendung positiv bewertet hat (mit Zustimmung des pU),\n2. der G-BA sie in Anlage VI Teil A übernommen hat und\n3. der pU den bestimmungsgemäßen Gebrauch anerkannt hat.\nNegativ bewertete Anwendungen stehen in Teil B. Außerhalb der Richtlinie gilt die BSG-Rechtsprechung zum Einzelfall: schwerwiegende Erkrankung, keine Alternative, begründete Aussicht auf Erfolg.",
+"src": "§ 30 AM-RL · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-5e49fb70",
+"part": "recht",
+"topic": "sgb",
+"q": "Festbeträge: Was sind sie und welche 3 Stufen gibt es?",
+"a": "Erstattungsobergrenzen der GKV. Der G-BA bildet die Gruppen, der GKV-Spitzenverband setzt die Beträge fest.\n• Stufe 1: derselbe Wirkstoff (z. B. Amoxicillin)\n• Stufe 2: pharmakologisch-therapeutisch vergleichbare, v. a. chemisch verwandte Wirkstoffe (z. B. Sartane, Triptane)\n• Stufe 3: therapeutisch vergleichbare Wirkung, v. a. Kombinationen (z. B. Cholinesterasehemmer)\nEingeführt 1989 (GRG).",
+"src": "§ 35 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-f03c4aa6",
+"part": "recht",
+"topic": "sgb",
+"q": "Sind Medizinprodukte zu Lasten der GKV verordnungsfähig?",
+"a": "Grundsätzlich nein. Ausnahmen stehen in Anlage V der AM-RL (rund 100 Produkte, v. a. Spüllösungen, Laxanzien wie Macrogol, Mittel gegen Kopfläuse, Inhalationslösungen). Verbandmittel fallen nicht darunter, sie sind über § 31 SGB V und Anlage Va geregelt.",
+"src": "§ 31 Abs. 1 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-fd611d67",
+"part": "recht",
+"topic": "sgb",
+"q": "Was muss ein aut-idem-Austauschpräparat erfüllen?",
+"a": "• identische Wirkstärke und Packungsgröße\n• Zulassung für ein gleiches Anwendungsgebiet\n• gleiche oder austauschbare Darreichungsform (austauschbar laut Anlage VII Teil A AM-RL)\nEin Austausch scheidet aus, wenn das aut-idem-Kreuz gesetzt ist oder der Wirkstoff auf der Substitutionsausschlussliste steht.",
+"src": "§ 129 Abs. 1 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-0945127e",
+"part": "recht",
+"topic": "sgb",
+"q": "Welche Wirkstoffe stehen auf der Substitutionsausschlussliste (Anlage VII Teil B)?",
+"a": "• Betaacetyldigoxin, Digitoxin, Digoxin (Tabletten)\n• Buprenorphin-TTS, Hydromorphon-Retardtabletten, Oxycodon-Retardtabletten (jeweils mit unterschiedlicher Applikationshäufigkeit)\n• Carbamazepin retard\n• Ciclosporin (Lösung, Weichkapseln)\n• Levothyroxin (auch + KI)\n• Phenobarbital, Phenprocoumon, Phenytoin, Primidon\n• Tacrolimus (Hartkapseln, auch retardiert)\n• Valproinsäure retard\nKriterien: enge therapeutische Breite, klinisch relevante Beeinträchtigung bei Austausch, TDM vorgesehen.",
+"src": "§ 129 Abs. 1a SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-4be89c2c",
+"part": "recht",
+"topic": "sgb",
+"q": "Biosimilar-Austausch in der Apotheke: was gilt nach §§ 40b/40c AM-RL?",
+"a": "• § 40b (Beschluss 2023): Austausch bei parenteralen Zubereitungen aus FAM zur unmittelbaren ärztlichen Anwendung. Zulassung mindestens für dieselben Applikationsarten und Anwendungsgebiete.\n• § 40c (Beschluss 04.12.2025): Austausch auch bei FAM zur Anwendung durch Patienten. Gleiche Applikationsart, mindestens ein gemeinsames Anwendungsgebiet.\n• Beide: kein Austausch bei aut-idem-Kreuz. Austausch Referenz-AM ↔ Biosimilar und Biosimilars untereinander.\n⚠ Inkrafttreten von § 40c prüfen.",
+"src": "AM-RL · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-d14a4830",
+"part": "recht",
+"topic": "sgb",
+"q": "Voraussetzungen für Cannabis zu Lasten der GKV?",
+"a": "1. schwerwiegende Erkrankung\n2. keine allgemein anerkannte Standardtherapie verfügbar bzw. nicht anwendbar\n3. nicht ganz entfernt liegende Aussicht auf spürbare positive Einwirkung\nBei der Erstverordnung ist die Genehmigung der Krankenkasse nötig, mit Ausnahmen (Beschluss 2024: bestimmte Facharztgruppen ohne Genehmigungsvorbehalt).",
+"src": "§ 31 Abs. 6 SGB V; §§ 44–46 AM-RL · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-09625920",
+"part": "recht",
+"topic": "sgb",
+"q": "Frühe Nutzenbewertung (AMNOG): Ablauf und Fristen?",
+"a": "Gilt seit 1.1.2011 für neue Wirkstoffe.\n1. Dossier des pU bei Markteintritt\n2. Nutzenbewertung durch IQWiG (3 Monate)\n3. Stellungnahmeverfahren und G-BA-Beschluss (weitere 3 Monate, insgesamt ~6 Monate)\n4. Preisverhandlung (Erstattungsbetrag) mit dem GKV-SV auf Basis des Zusatznutzens\nOhne Zusatznutzen soll der Preis nicht über den Kosten der zweckmäßigen Vergleichstherapie liegen.",
+"src": "§ 35a SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-d080a354",
+"part": "recht",
+"topic": "sgb",
+"q": "Kategorien für Ausmaß und Wahrscheinlichkeit des Zusatznutzens?",
+"a": "• Ausmaß: erheblich · beträchtlich · gering · nicht quantifizierbar · kein Zusatznutzen · geringerer Nutzen\n• Wahrscheinlichkeit: Beleg (in der Regel 2 Studien mit hoher Ergebnissicherheit) > Hinweis > Anhaltspunkt\n• Patientenrelevante Endpunkte: Mortalität, Morbidität, Lebensqualität, Nebenwirkungen",
+"src": "AM-NutzenV · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-1f4bc615",
+"part": "recht",
+"topic": "sgb",
+"q": "Sonderregel Orphan Drugs in der Nutzenbewertung?",
+"a": "Der Zusatznutzen gilt mit der Zulassung als belegt. Ab 30 Mio. € GKV-Umsatz in 12 Monaten muss ein volles Dossier vorgelegt werden. Freistellung wegen Geringfügigkeit: bei erwartetem Umsatz bis 1 Mio. € auf Antrag.",
+"src": "§ 35a Abs. 1 SGB V · Mohn, G-BA/AM-RL (PBU)"
+},
+{
+"id": "p-8bbd716b",
+"part": "praxis",
+"topic": "komm",
+"q": "Die 8 Schritte der Arzneimittelabgabe (BAK-Leitlinie)?",
+"a": "1. Begrüßung\n2. Fragen und entscheiden (Bedarfsanalyse)\n3. Auswahl des AM\n4. Information über das AM\n5. Information über unterstützende Maßnahmen\n6. Null-Euro-Empfehlungen\n7. Abgabe\n8. Verabschiedung",
+"src": "BAK-Leitlinien OTC/Rx, Stand 07.11.2025 · PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-a54f2f66",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Informationen gehören laut BAK-Leitlinie zum Arzneimittel?",
+"a": "• Dosierung, Art und Dauer der Anwendung\n• Wirkung und Nutzen\n• häufige und relevante UAW\n• weitere wichtige Hinweise und Warnhinweise\n• Grenzen des AM (bei OTC: Grenzen der Selbstmedikation)\n• sachgerechte Aufbewahrung und Entsorgung",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-64b72b8b",
+"part": "praxis",
+"topic": "komm",
+"q": "Hilfreiche Fragen bei der Rx-Abgabe?",
+"a": "• Für wen ist das AM?\n• Erfahrung mit dem AM? (Erst- oder Folgeverordnung)\n• Wofür oder wogegen wenden Sie es an?\n• Wie sollen Sie es anwenden?\n• Kundenkarte vorhanden? (Interaktionscheck)\nDanach entscheiden: Rücksprache mit dem Arzt nötig? Welche Infos braucht der Patient?",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-2295605a",
+"part": "praxis",
+"topic": "sm",
+"q": "Typische W-Fragen bei der Selbstmedikation?",
+"a": "• Für wen ist das AM?\n• Welche Beschwerden? Seit wann? Wie oft? Wann?\n• Begleitsymptome?\n• Schon ärztlich abgeklärt?\n• Erfahrungen mit dem AM?\n• Andere Erkrankungen?\n• Weitere AM (Rx und Selbstmedikation)?\n• Kundenkarte?",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-df780f2a",
+"part": "praxis",
+"topic": "komm",
+"q": "Was bedeutet „nüchtern“ einnehmen?",
+"a": "Mindestens 30, besser 60 Minuten vor dem Essen, oder frühestens 2, besser 3 Stunden danach.",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-ff1ee59d",
+"part": "praxis",
+"topic": "komm",
+"q": "Was ist die Fingertip-Unit (FTU)?",
+"a": "Ein Salbenstrang von der Fingerspitze bis zum ersten Fingerglied (ca. 0,5 g). Reicht für eine Fläche von ca. 2 Handflächen. Hilft bei der Dosisfindung halbfester Dermatika, besonders bei Corticoiden.",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-e004b9fd",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Arzneiformen werden vor Gebrauch angewärmt?",
+"a": "• auf Raumtemperatur: Augentropfen, Injektabilia (z. B. Insulin aus dem Kühlschrank)\n• auf Körpertemperatur: Ohrentropfen, Rektalia",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-167c6be0",
+"part": "praxis",
+"topic": "komm",
+"q": "Wie berät man zum Teilen von Tabletten?",
+"a": "Erst kurz vor der Einnahme teilen und einen Tablettenteiler benutzen. Den Patienten in der Technik schulen. Prüfen, ob die Tablette teilbar ist (Bruchkerbe ≠ Teilbarkeit, keine magensaftresistenten oder Retardformen, keine CMR-Stoffe wie MTX), ggf. eine Alternativstärke suchen.",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-3aedd693",
+"part": "praxis",
+"topic": "komm",
+"q": "Spürbarer Wirkeintritt – Richtwerte (Teil 1)?",
+"a": "• Ibuprofen ~30 min\n• Fentanyl buccal 10–15 min, nasal 10–60 min, transdermal ~12 h\n• Almotriptan 30–60 min, Naratriptan 1–4 h\n• Antacida ~10 min\n• PPI 1,5–10 h\n• Scopolamin-TTS 5–6 h\n• Antidepressiva 1–4 Wochen\n• Methylphenidat 30–60 min",
+"src": "Schmidt PBU · PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-96c63944",
+"part": "praxis",
+"topic": "komm",
+"q": "Spürbarer Wirkeintritt – Richtwerte (Teil 2)?",
+"a": "• Corticoide inhalativ 2–10 Tage, nasal ~12 h\n• Antihistaminika nasal 10–15 min, okulär 3–5 min\n• Dekongestiva nasal 0,5–5 min, systemisch ~30 min\n• Diuretika 0,5–2 h\n• Statine Tage bis Wochen\n• Phenprocoumon 1,5–3 Tage\n• DOAK 1–4 h\n• Finasterid 3–6 Monate, Minoxidil 2–4 Monate\n• PDE-5-Hemmer 30–60 min",
+"src": "Schmidt PBU · PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-a9d49c2a",
+"part": "praxis",
+"topic": "chron",
+"q": "Metformin: Dosierung bei eingeschränkter Nierenfunktion?",
+"a": "• max. 3000 mg/d in 3 Gaben\n• eGFR < 60: max. 2000 mg\n• eGFR < 45: max. 1000 mg\n• eGFR < 30: kontraindiziert\nEinnahme während oder nach den Mahlzeiten. Nierenfunktion mindestens jährlich kontrollieren.",
+"src": "Fachinfo · PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-b7f93783",
+"part": "praxis",
+"topic": "chron",
+"q": "Metformin: Wann pausieren und was sind Warnzeichen einer Lactatazidose?",
+"a": "• Pausieren bei Dehydratation (Erbrechen, Diarrhö), bei iodhaltigem Kontrastmittel (bis 48 h danach, Nierenwert prüfen) und vor OPs.\n• Risiko steigt durch Alkohol, Fasten, NSAR, Diuretika.\n• Warnzeichen: Kurzatmigkeit, Bauchschmerzen, Muskelkrämpfe, Schwäche. Dann sofort absetzen und zum Arzt.\nMetformin allein macht keine Hypoglykämie.",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-cc66b2df",
+"part": "praxis",
+"topic": "inter",
+"q": "Ibuprofen + ASS 100: was beachten?",
+"a": "Ibuprofen kann bei längerer, regelmäßiger Einnahme die kardioprotektive Thrombozytenhemmung von low-dose-ASS aufheben. Deshalb ASS (nicht magensaftresistent) mindestens 30 min vor Ibuprofen bzw. Ibuprofen ≥ 8 h vor ASS einnehmen. Bei gelegentlicher Einnahme ist das nicht relevant.\n⚠ Abstände nach Fachinfo/ABDA-DB",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-75095f78",
+"part": "praxis",
+"topic": "chron",
+"q": "Ramipril: wichtigste Beratungspunkte?",
+"a": "• 1× täglich, unabhängig vom Essen\n• Reizhusten (bis 20 %, Bradykinin) → ggf. Wechsel auf Sartan\n• Schwindel zu Beginn → Fahrtüchtigkeit\n• Hyperkaliämie (mit K-sparenden Diuretika, Niereninsuffizienz)\n• NSAR schwächen die Wirkung (Triple Whammy mit Diuretikum)\n• KI: Angioödem in der Anamnese, Schwangerschaft, Kombination mit Sartan/Aliskiren\n• Nierenwerte und Elektrolyte kontrollieren",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-3b31ca35",
+"part": "praxis",
+"topic": "chron",
+"q": "Pantoprazol: Einnahme, Wirkeintritt und Langzeitrisiken?",
+"a": "• Einnahme: unzerkaut ca. 1 h vor einer Mahlzeit (magensaftresistent)\n• Wirkung erst im Laufe des Tages (~8 h), da nur die Neubildung von Säure gehemmt wird\n• Langzeit (> 1 Jahr): Vitamin-B12-Mangel, Hypomagnesiämie (v. a. mit Diuretika), Frakturen, GI-Infektionen\n• Absetzen ausschleichen (Rebound)\n• IA: Resorption von Azolen, HIV-PI und Levothyroxin vermindert",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-fadd1e9d",
+"part": "praxis",
+"topic": "chron",
+"q": "Levothyroxin/Thyronajod: Einnahme und Resorptionsinteraktionen?",
+"a": "• morgens nüchtern, ≥ 30 min vor dem Frühstück\n• Abstand ≥ 2 h zu Antacida, Eisen, Calcium; 4–5 h zu Colestyramin\n• PPI können die Resorption senken\n• Biotin verfälscht Laborwerte\n• verstärkt Cumarine, schwächt Antidiabetika\n• Thyronajod (mit Iodid) bei Struma nur 1–2 Jahre, KI bei Hyperthyreose\n• Levothyroxin steht auf der Substitutionsausschlussliste",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-9ee774c2",
+"part": "praxis",
+"topic": "sm",
+"q": "Clotrimazol bei Fußpilz: Anwendung und Grenzen der Selbstmedikation?",
+"a": "• Anwendung: 2–3× täglich dünn auftragen, 3–4 Wochen, dann noch ~2 Wochen über das Abklingen der Symptome hinaus\n• Grenzen: Schwangerschaft, ausgedehnter Befall, Nagelbefall, Rezidive, Diabetes/HIV/Immunsuppression, Verdacht auf bakterielle Superinfektion oder andere Dermatose, starke Schmerzen\n• Tipps: Zehenzwischenräume trocknen, Socken/Handtücher bei 60 °C waschen, Schuhe desinfizieren",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-ff1423c2",
+"part": "praxis",
+"topic": "sm",
+"q": "Doxylamin: Dosierung, Dauer und Kontraindikationen?",
+"a": "• 25 mg (max. 50 mg) ½–1 h vor dem Schlafen, ausreichend Schlafdauer einplanen\n• max. 14 Tage, ausschleichen (Rebound)\n• KI: Engwinkelglaukom, Prostatahyperplasie, Epilepsie, akuter Asthmaanfall, MAO-Hemmer, Phäochromozytom\n• PRISCUS: ungeeignet für Ältere (anticholinerg, Sturzgefahr)\n• Erst Schlafhygiene empfehlen",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-e373b431",
+"part": "praxis",
+"topic": "schwanger",
+"q": "Levonorgestrel-Notfallkontrazeption: Einnahme und Besonderheiten?",
+"a": "• 1,5 mg so früh wie möglich, spätestens 72 h nach dem GV (nach 12 h bis 95 % wirksam, nach 72 h ~58 %)\n• Erbrechen innerhalb 3 h → neue Tablette\n• Enzyminduktoren in den letzten 4 Wochen → doppelte Dosis (3 mg)\n• Wirkt über Ovulationshemmung, unwirksam nach Implantation\n• Abgabe nach BAK-Handlungsempfehlung, idealerweise persönlich an die Betroffene\n• Kein Schutz vor STI",
+"src": "BAK-Handlungsempfehlung · PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-961b1767",
+"part": "praxis",
+"topic": "chron",
+"q": "Methotrexat oral bei RA: kritische Beratungspunkte?",
+"a": "• NUR 1× WÖCHENTLICH! Einnahmetag auf der Packung notieren. Tägliche Einnahme kann tödlich sein.\n• 7,5–20 (25) mg/Woche\n• Folsäure 5 mg ~24 h nach MTX\n• Warnzeichen: Fieber, Halsschmerzen, Mundulzera, Nasenbluten (Blutbild!)\n• IA: NSAR, PPI (Toxizität ↑), Valproat-Spiegel ↓\n• Kein Alkohol\n• Tabletten nicht teilen (CMR)\n• KI: Schwangerschaft und Stillzeit, GFR < 30\n• Ggf. s.c.-Gabe, wenn die Einnahme unsicher ist",
+"src": "PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-a54f3344",
+"part": "praxis",
+"topic": "komm",
+"q": "Magenverweildauer von Nahrungsmitteln (relevant für Einnahmeabstände)?",
+"a": "• Reis, gekochter Fisch: 1–2 h\n• Brot, Kartoffeln: 2–3 h\n• gekochtes Geflügel: 3–4 h\n• Schweinebraten: bis 8 h\nRelevant für magensaftresistente Einzeleinheiten, die bei fettreichem Essen lange im Magen bleiben.",
+"src": "Weitschies PZ 2001 · PBU Rollenspiele / Schmidt Info+Beratung"
+},
+{
+"id": "p-d1b114a4",
+"part": "recht",
+"topic": "apbetro",
+"q": "Was verlangt § 20 Abs. 2 ApBetrO inhaltlich von der Beratung?",
+"a": "• Aspekte der AM-Sicherheit berücksichtigen\n• Inhalt: sachgerechte Anwendung, soweit erforderlich UAW und Wechselwirkungen (aus Verschreibung und Angaben des Patienten), sachgerechte Aufbewahrung und Entsorgung\n• Durch Nachfrage den weiteren Beratungsbedarf feststellen und Beratung anbieten\n• Bei Selbstmedikation zusätzlich prüfen, ob das AM für die vorgesehene Person geeignet ist bzw. wann ein Arztbesuch anzuraten ist",
+"src": "§ 20 Abs. 2 ApBetrO · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-8ed0778b",
+"part": "recht",
+"topic": "apbetro",
+"q": "Wie muss die Apotheke auf erkennbaren Arzneimittelmissbrauch reagieren?",
+"a": "Das pharmazeutische Personal muss einem erkennbaren Missbrauch in geeigneter Weise entgegentreten. Bei begründetem Verdacht ist die Abgabe zu verweigern.",
+"src": "§ 17 Abs. 8 ApBetrO · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-b63d1a7f",
+"part": "praxis",
+"topic": "komm",
+"q": "Was ist die wichtigste Frage bei der Rx-Abgabe, und welche Klarstellungen gehören vor jede Abgabe?",
+"a": "„Kennen Sie das Arzneimittel?“ (Erst- oder Folgeverordnung). Weitere Fragen: Ist es für Sie? Wie kommen Sie zurecht? Noch Fragen?\nVor der Abgabe klären: richtige Person, richtiges AM, richtige Dosis, richtige Anwendung, (Diagnose), Interaktionen und Kontraindikationen.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-3dfd137e",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche AM nimmt man nüchtern bzw. vor dem Essen ein?",
+"a": "• Bisphosphonate, Levothyroxin (Kationen)\n• Levodopa (Proteine)\n• Furosemid\n• Penicillin V\n• Lercanidipin, Roxithromycin (15 min vorher)\n• Eisen(II)\n• ätherische Öle (z. B. Myrtol)\n• Saccharomyces boulardii\n• magensaftresistente monolithische Formen (Diclofenac, ASS protect)\n• Antiemetika (MCP, Domperidon)\n„Nüchtern“ = ≥ 30–60 min vor oder ≥ 2–3 h nach dem Essen.",
+"src": "ABDA „Sicher is(s)t sicher“ · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-adbf6210",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche AM nimmt man zu oder während einer Mahlzeit ein?",
+"a": "• nicht magensaftresistente NSAR\n• Amoxicillin/Clavulansäure, Cefuroximaxetil\n• Doxycyclin (aber ohne Milch)\n• Glucocorticoide\n• Metformin\n• Rivaroxaban ≥ 15 mg\n• Simeticon\n• fettlösliche Vitamine A, D, E, K",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-6cbe36e6",
+"part": "praxis",
+"topic": "komm",
+"q": "Ausnahmen für die Einnahme „nach dem Essen“?",
+"a": "• Antacida ca. 1 h nach dem Essen\n• lokal im Mund-Rachen-Raum wirkende AM (Lutschtabletten wie Ampho-Moronal, Chlorhexidin-Spülung, Rachensprays) nach dem Essen, damit sie einwirken können\n• lokalanästhetische Mucositis-Lösungen VOR dem Essen\n• „unabhängig vom Essen“ heißt: einen festen Zeitpunkt wählen und beibehalten",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-ee08db90",
+"part": "praxis",
+"topic": "sm",
+"q": "PPI nüchtern einnehmen – zwingend?",
+"a": "Laut Fachinfo meist „1 h vor einer Mahlzeit“. Für Pantoprazol beeinflusst Nahrung AUC und Cmax nicht, nur die Lag-Time variiert stärker. Bei Esomeprazol ist die Resorption verzögert, aber ohne Einfluss auf die Säurehemmung. Praktisch: Konsequent vor dem Frühstück einnehmen ist sinnvoll, aber eine Beratung entgegen der Packungsbeilage nur mit Bedacht.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-9fa01833",
+"part": "praxis",
+"topic": "sm",
+"q": "Pylera® zur H.-pylori-Eradikation: Dosierung und Beratung?",
+"a": "• Bismut + Metronidazol + Tetracyclin, zusätzlich Omeprazol 20 mg 1-0-1-0\n• Pylera 3-3-3-3 (nach Frühstück, Mittag- und Abendessen, vor dem Schlafen), mindestens 10 Tage\n• Tetracyclin: mit 250 ml Wasser, aufrecht bleiben (Ösophagus-Ulzera)\n• Kein Alkohol (Metronidazol)\n• Schwarzer Stuhl durch Bismut",
+"src": "S2k-LL H. pylori · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-042f0c14",
+"part": "praxis",
+"topic": "komm",
+"q": "Was muss der Patient bei Bedarfsmedikation wissen?",
+"a": "Einzeldosis, Tagesmaximaldosis, Mindestabstand (Anwendungsintervall), Grenzen der Bedarfsmedikation (wann zum Arzt) und ggf. die maximale Anwendungsdauer.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-80fa2e13",
+"part": "praxis",
+"topic": "komm",
+"q": "Wie viele FTU braucht man für welche Körperregion?",
+"a": "• Hand, Fuß, Ellenbogen oder Knie: 1 FTU\n• Kopf und Nacken: 2,5 FTU\n• Arm: 4 FTU\n• Bein: 6 FTU\n• Oberkörper vorne oder hinten: 7 FTU\n1 FTU ≈ 0,5 g ≈ 2 Handflächen",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-a1ce72a8",
+"part": "praxis",
+"topic": "komm",
+"q": "Was muss vor Gebrauch geschüttelt, was geschwenkt werden?",
+"a": "• Schütteln: Suspensionen, Dosieraerosole als Suspension (z. B. Salbutamol; nicht nötig bei Lösungen wie Foster), corticoidhaltige Nasensprays, Augentropfen-Suspensionen, Antibiotika- und andere Säfte, flüssige Phytopharmaka (Iberogast, Prospan)\n• Schwenken: Insulin-Suspensionen (NPH) ca. 20× langsam um 180° kippen, nicht schütteln",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-f0925e72",
+"part": "praxis",
+"topic": "komm",
+"q": "Trockensaft zubereiten – richtige Technik (AMK 2026 zu Cefaclor)?",
+"a": "Pulver aufschütteln, mit kaltem Wasser bis zur Markierung auffüllen, sofort kräftig schütteln, nochmals bis zur Markierung auffüllen und erneut schütteln. Kein Aufklopfen und keine Wartezeit vor dem Schütteln (Agglomerate). Ggf. die Zubereitung in der Apotheke anbieten. Im Anbruch meist im Kühlschrank lagern (Ausnahme: Azithromycin, Clarithromycin, da sie sonst bitter werden).",
+"src": "AMK 26.05.2026 · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-f669466c",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Dosierhilfen müssen vor der ersten Anwendung (mehrfach) betätigt werden?",
+"a": "Inhalativa (Dosieraerosole, Respimat), Pumpsysteme bei Augentropfen (COMOD), Nasensprays, Pumpsysteme bei flüssigen Oralia (Lefax Pump, Tramadol-Tropfen). Cave: 1 Hub ≠ 1 Tropfen, Überdosierungsgefahr. Pumpe immer ganz herunterdrücken.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-298750be",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Arzneiformen sollen grundsätzlich nicht geteilt werden?",
+"a": "CMR-Stoffe (MTX), funktionell überzogene Formen (magensaftresistent; Retard nur nach Fachinfo), niedrig dosierte Wirkstoffe oder solche mit geringer therapeutischer Breite, Schmelztabletten, Kapseln, TTS. Eine Bruchrille kann nur der Schlucherleichterung dienen und bedeutet nicht unbedingt dosisgleiche Teilbarkeit.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-295fef39",
+"part": "praxis",
+"topic": "komm",
+"q": "Zentraltropfer vs. Randtropfer?",
+"a": "• Zentraltropfer: senkrecht halten, genauer, tropft schneller (z. B. Novaminsulfon-Tropfen)\n• Randtropfer: schräg halten, etwas ungenauer, tropft langsamer (z. B. Iberogast)\nBei Dosierlöffeln und Messbechern ggf. eine Oralspritze empfehlen (in die Wangentasche träufeln, nicht in den Rachen spritzen).",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-d478ddf2",
+"part": "praxis",
+"topic": "komm",
+"q": "Techniken bei Schluckproblemen?",
+"a": "• Pop-Bottle-Technik (Tabletten): auf die Zunge legen, Flaschenhals mit den Lippen fest umschließen, kräftig trinken\n• Vorwärts-Neige-Technik (nur Kapseln): mittlerer Schluck Wasser, Kopf nach vorne neigen und dabei schlucken\n• Hilfsmittel: Schluckgel (gloup), Überzugsspray (Medcoat)\n• Kapseln öffnen oder Tabletten mörsern nur nach Prüfung (Fachinfo, pharmatrix)",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-c7b9bd0d",
+"part": "praxis",
+"topic": "komm",
+"q": "Fluorid-Vitamin-D-Tabletten bei Säuglingen: worauf achten (BfArM 2026)?",
+"a": "Vor jeder Gabe prüfen, ob die Tablette vollständig zerfallen ist (Aspirationsgefahr, Verdachtstodesfall). Nur in Wasser auflösen, nicht in Milch oder Muttermilch, da sie den Zerfall verzögern. Eltern aktiv informieren.",
+"src": "BfArM 18.03.2026 · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-b696064d",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche AM nicht im Liegen einnehmen bzw. mit viel Wasser (Ösophagusreizung)?",
+"a": "Mit ≥ 200 ml Wasser, nicht hinlegen: Bisphosphonate (≥ 30 min aufrecht bleiben, KI bei Unfähigkeit dazu), Doxycyclin, Kaliumchlorid, Clindamycin, NSAR.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-4e1a0311",
+"part": "praxis",
+"topic": "komm",
+"q": "Lagerungshinweise: welche Temperaturen entsprechen welcher Angabe?",
+"a": "• kein Hinweis: stabil bei 40 °C/75 % rF\n• „nicht über 30 °C“\n• „nicht über 25 °C“\n• „im Kühlschrank“: 2–8 °C (5 ± 3 °C), nicht einfrieren, im Gemüsefach statt in der Tür\nRGT-Regel: +10 K verdoppelt die Reaktionsgeschwindigkeit. Mindestgehalt am Laufzeitende 90 %.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-8c418ce8",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Arzneiformen sind besonders temperatur-, feuchte- bzw. lichtempfindlich?",
+"a": "• Wärme: halbfeste Formen, Weichgelatinekapseln, Dosieraerosole, Zäpfchen, TTS. Unterwegs in der Jackentasche (Salbutamol, Adrenalin-Pen, Nitro-Spray), im Auto nicht im Handschuhfach.\n• Feuchte: Pulverinhalatoren, Teegranulate, Schmelz- und Brausetabletten, Teststreifen\n• Licht: Dihydropyridine, L-Thyroxin, Clopidogrel, Enalapril, Verapamil → im Blister und Umkarton\n• Metronidazol-Creme: nicht über 30 °C und nicht im Kühlschrank (Kristallwachstum)",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-3c2dc884",
+"part": "praxis",
+"topic": "komm",
+"q": "Risiken beim Stellen in Dosetten bzw. Verblistern?",
+"a": "Ohne Blister fehlt der Schutz vor Licht, Feuchte und Wärme. Beispiel: Tilidin-Retardtabletten quellen und „deckeln“ (AMK 2023). Nicht jedes AM ist zum Stellen geeignet. Im Blister gestellte Einzeltabletten werden teils samt Blister geschluckt (GI-Perforation bis zum Tod), besonders bei Demenz, Sehbehinderung oder Sedierung. Dann erst kurz vor der Gabe im Beisein der Person entblistern.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-0b4eb88f",
+"part": "praxis",
+"topic": "komm",
+"q": "Woran erkennt man den Verfall eines Arzneimittels?",
+"a": "Verflüssigung oder Verfärbung halbfester Formen und Zäpfchen, Verfärbung oder Risse bei Tabletten, Essiggeruch bei ASS, aufgeblähte Verpackung, Ausflockung oder Trübung bei Liquida (Cave: bei pflanzlichen Liquida teils normal).",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-8386b458",
+"part": "praxis",
+"topic": "komm",
+"q": "Wie entsorgt man Arzneimittel und TTS richtig?",
+"a": "• Allgemein: je nach Kommune, meist im Restmüll (Verbrennung), sonst Schadstoffsammelstelle. Nicht in Toilette oder Ausguss, Verpackung nicht ausspülen. Keine Rücknahmepflicht der Apotheke. Info: arzneimittelentsorgung.de\n• TTS: Klebeflächen nach innen falten und kindersicher entsorgen (enthalten noch > 50 % Wirkstoff). Opioid-TTS möglichst in die Apotheke bringen.\n• Diclofenac-Gel: Hände erst mit Tuch abwischen (Restmüll), dann waschen (Ökotoxizität)",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-c333de16",
+"part": "praxis",
+"topic": "sm",
+"q": "Kopfschmerz durch Medikamentenübergebrauch – Grenzen?",
+"a": "NSAR/PCM an > 15 Tagen pro Monat bzw. Triptane, Opioide oder Kombinationsanalgetika an > 10 Tagen pro Monat. Faustregel Selbstmedikation: max. 3 Tage in Folge und max. 10 Tage pro Monat.",
+"src": "DMKG · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-b91e32b4",
+"part": "praxis",
+"topic": "sm",
+"q": "Privinismus: Ursache und Entwöhnungsstrategien?",
+"a": "Rebound durch reaktive Hyperämie bei Dauergebrauch von Xylo- oder Oxymetazolin → Rhinitis medicamentosa, Atrophie (Rhinitis atrophicans), Anosmie.\nEntwöhnung:\n• Ein-Loch-Methode: ein Nasenloch absetzen, später das zweite\n• kontinuierliche Verdünnung mit isotoner NaCl-Lösung\n• ggf. nasales Corticoid\nAnwendung max. 7 Tage. Überdosierung kann kardial gefährlich sein (Herzinfarkt-Fallbericht 2026).",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-746ecc90",
+"part": "praxis",
+"topic": "sm",
+"q": "Die 5-K-Regel für Benzodiazepine?",
+"a": "• Klare Indikation\n• Kleinste nötige Dosis\n• Kurze Anwendung (max. ~2 Wochen, dann Auslassversuch)\n• Kein abruptes Absetzen (ausschleichen)\n• Kontraindikationen beachten (Abhängigkeitsanamnese, Myasthenie, Schlafapnoe …)",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-d2215067",
+"part": "praxis",
+"topic": "sm",
+"q": "Laxanzienmissbrauch: Pathomechanismus des Teufelskreises?",
+"a": "Zu weicher Stuhl → Elektrolytverlust, v. a. Kalium → Hypokaliämie → verlangsamte Peristaltik → Obstipation → erneute Laxanzien-Einnahme. Missbrauch v. a. bei Essstörungen (Anorexie, Bulimie). Normale Stuhlfrequenz: 3× pro Tag bis 3× pro Woche.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-1a183999",
+"part": "praxis",
+"topic": "komm",
+"q": "Wie spricht man Arzneimittelmissbrauch im HV an?",
+"a": "Mit Fingerspitzengefühl und Fokus auf das Problem statt auf den Missbrauch. Verständnis zeigen, Ziele vereinbaren, Alternativen aufzeigen statt moralisieren. Über Risiken aufklären, in Absprache den Arzt kontaktieren, an Beratungsstellen verweisen und die eigenen Grenzen kennen. Bei begründetem Verdacht die Abgabe verweigern (§ 17 Abs. 8 ApBetrO).",
+"src": "BAK-Leitfaden Missbrauch 2018 · Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-6fdcc08e",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Arzneistoffe verfärben bzw. bleichen Kleidung?",
+"a": "• Verfärben: Dithranol, Povidon-Iod, Ethacridin (Rivanol), Kaliumpermanganat; Aluminiumchlorid-Deos (Flecken)\n• Bleichen: Benzoylperoxid\nAuch Vaginalia und Rektalia (Ausfluss) → Slipeinlage empfehlen.",
+"src": "Schmidt, Information & Beratung II (PBU)"
+},
+{
+"id": "p-365a7e73",
+"part": "praxis",
+"topic": "komm",
+"q": "Was sind die 4 Seiten einer Nachricht (Schulz von Thun)? Gib ein Beispiel.",
+"a": "Sachinhalt, Selbstoffenbarung, Beziehung, Appell (Kommunikationsquadrat, „4 Ohren“).\nBeispiel „Es ist kalt bei Ihnen in der Apotheke“:\n• Sache: Es ist kalt.\n• Appell: Tun Sie etwas.\n• Selbstoffenbarung: Ich friere und bin empfindlich.\n• Beziehung: Sie lassen Kunden frieren.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-aca2b701",
+"part": "praxis",
+"topic": "komm",
+"q": "Was besagt Watzlawicks bekanntes Axiom und was folgt daraus?",
+"a": "„Man kann nicht nicht kommunizieren.“ Auch nonverbale Signale (Mimik, Gestik, Haltung, Stimme) senden Botschaften. Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-98bf4848",
+"part": "praxis",
+"topic": "komm",
+"q": "Die 5 Aspekte eines guten Kundengesprächs (Schulz)?",
+"a": "1. aktives Zuhören\n2. geschlossene Fragen\n3. offene Fragen\n4. strukturierende Zusammenfassung\n5. Würdigung des Patienten und seiner Situation",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-a0aca971",
+"part": "praxis",
+"topic": "komm",
+"q": "Was kennzeichnet aktives Zuhören?",
+"a": "Klientenzentriert, die Welt mit den Augen des anderen sehen. Sachlich und emotional mit eigenen Worten zurückmelden, was verstanden wurde (paraphrasieren, verbalisieren). Empathisch Gefühle ansprechen, eigene Meinung zurückhalten, klärende Fragen stellen. Ergebnis: Vertrauen, weniger Missverständnisse.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-4e3dd0ed",
+"part": "praxis",
+"topic": "komm",
+"q": "Offene vs. geschlossene Fragen: Vor- und Nachteile, Einsatz?",
+"a": "• Offen (W-Fragen, z. B. „Wie vertragen Sie das AM?“): breites Antwortspektrum, Beziehungspflege, gut am Gesprächsbeginn. Bei Vielrednern vorsichtig einsetzen.\n• Geschlossen (ja/nein, Alternativfrage „trocken oder schleimig?“): schneller Faktencheck, gut steuerbar, kann ein Gespräch verkürzen. Zu viele davon hemmen den Gesprächsfluss.\nIn Eile oder Stress (z. B. Mutter mit krankem Kind) gezielt geschlossene Fragen nutzen und eine spätere telefonische Vertiefung anbieten.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-bffc23e8",
+"part": "praxis",
+"topic": "komm",
+"q": "Konrad Lorenz: „Gedacht heißt nicht gesagt …“ – wie geht das Zitat weiter (Bezug Adhärenz)?",
+"a": "Gedacht ≠ gesagt, gesagt ≠ richtig gehört, gehört ≠ verstanden, verstanden ≠ einverstanden, einverstanden ≠ angewendet, angewendet ≠ beibehalten. Jede Stufe ist eine Verluststelle für die Therapietreue.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-6dff3663",
+"part": "praxis",
+"topic": "komm",
+"q": "Abwendungs- vs. Zuwendungsmotivation – was fördert die Adhärenz nachhaltig?",
+"a": "• Abwendung (Angst vor Schaden oder Tod, „Sie müssen sonst …“): Strohfeuer, nicht dauerhaft\n• Zuwendung (eigene Ziele, Lebensqualität, Autonomie: „Was möchten Sie wieder können?“): nachhaltig\nPositives Framing: „entlastet Ihr Herz“ statt „blockt den Betarezeptor“. Den Nutzen an ein individuelles Ziel koppeln. Fortschritte anerkennen.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-f18efc8d",
+"part": "praxis",
+"topic": "komm",
+"q": "Was bedeutet das RULE-Prinzip mit DARN (Motivational Interviewing)?",
+"a": "• Resist: dem Korrekturreflex widerstehen\n• Understand: die Motive des Patienten verstehen (offene Fragen)\n• Listen: zuhören, nicht unterbrechen\n• Empower: Selbstwirksamkeit stärken\nChange Talk herauslocken mit DARN: Desire (Wunsch), Ability (Fähigkeit), Reason (Grund), Need (Notwendigkeit).\nBeispiel: Arthrose-Patientin will wieder schmerzarm Rad fahren.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-5ff07f74",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Wörter sollte man im HV meiden, welche bevorzugen?",
+"a": "• Meiden: müssen, aber, immer, nie, vielleicht, Konjunktive („käme“), Fachsprache, negatives Priming (Nebenwirkung, Problem, schädlich)\n• Bevorzugen: wollen, gerne, hilft, unterstützt, Nutzen, Ziel, Lösung\nBeispiel: „Gerne bestellen wir das Mittel, um 16:30 liegt es für Sie bereit.“",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-b2de1bc9",
+"part": "praxis",
+"topic": "komm",
+"q": "Kunde fordert: „Geben Sie mir das Rx-Mittel vorab, ich bringe das Rezept nach.“ Wie reagieren?",
+"a": "Nicht auf die Beziehungsebene einlassen, das führt zur Eskalation. Zuerst klar auf der Sachebene erklären, warum das nicht geht (Verschreibungspflicht). Dann konstruktiv helfen: in der Praxis anrufen, Rezept bzw. E-Rezept anfordern, auf Notdienst oder Bereitschaftspraxis verweisen. Ausnahme ist nur ein dringender Fall nach § 4 AMVV (Arzt informiert die Apotheke fernmündlich).",
+"src": "§ 4 AMVV · Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-51539afb",
+"part": "praxis",
+"topic": "komm",
+"q": "Welche Kommunikationsebene in welcher Situation?",
+"a": "• Sach- und Appellebene: bevorzugen für Fakten und Bürokratie (z. B. Rabattvertragsaustausch) und für Konflikte\n• Beziehungsebene: Stammkundenbindung und Zuversicht fördern. Ungeeignet für Konfliktlösung und Laufkunden.\n• Selbstoffenbarung: macht angreifbar; passend beim Eingestehen eigener Fehler\nVor der Reaktion einen Atemzug Pause machen („21 … 22“): zwischen Reiz und Reaktion liegt Raum.",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-e6fe8d10",
+"part": "praxis",
+"topic": "komm",
+"q": "Was ist eine strukturierende Zusammenfassung und wozu dient sie?",
+"a": "Am Gesprächsende die wichtigsten Punkte zusammenfassen („Ich fasse zusammen, wo wir heute stehen …“) und bei Folgeterminen daran anknüpfen. Sichert das Verständnis, schafft Kontinuität und stabilisiert Verhaltensänderungen (z. B. in der Medikationsanalyse).",
+"src": "Schulz, Kommunikation (PBU)"
+},
+{
+"id": "p-7bb853f0",
+"part": "praxis",
+"topic": "bwl",
+"q": "Interner vs. externer Betriebsvergleich – Unterschied?",
+"a": "• IBV: vergleicht die eigene Apotheke mit sich selbst über die Zeit (Monat, kumuliert, Vorjahreszeitraum), Entwicklung von Umsatz, Rohgewinn, Kosten und Betriebsergebnis\n• EBV: vergleicht mit einer Referenzgruppe ähnlicher Apotheken (z. B. vom Steuerberater, > 1000 Betriebe), mit Häufigkeitsverteilungen der Kennzahlen\nBeide werden aus der Buchführung (BWA) erstellt.",
+"src": "Wiesner, Muster EBV/IBV (PBU BWL)"
+},
+{
+"id": "p-f26b2ca6",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie berechnet sich das Betriebsergebnis der Apotheke – und das betriebswirtschaftliche Ergebnis?",
+"a": "• Umsatz − Wareneinsatz = Rohgewinn\n• Rohgewinn − Betriebskosten = Betriebsergebnis\n• + sonstige Erträge (z. B. Notdienstzuschuss, pDL-Vergütung, Botendienst) = Gewinn\n• Gewinn − kalkulatorischer Unternehmerlohn (u. a.) = betriebswirtschaftliches Ergebnis\nMuster-EBV: Rohgewinn ~18,6 % (Referenz ~20,5 %), Betriebsergebnis ~6 %.",
+"src": "Wiesner, Muster EBV/IBV (PBU BWL)"
+},
+{
+"id": "p-909c413a",
+"part": "praxis",
+"topic": "bwl",
+"q": "Was ist ein kalkulatorischer Unternehmerlohn?",
+"a": "Ein fiktives Gehalt für die Arbeit des Inhabers, der als Einzelkaufmann kein Gehalt bucht (z. B. angelehnt an ein Filialleitergehalt). Wird im betriebswirtschaftlichen Ergebnis abgezogen, um die Apotheke mit einer angestellten Leitung vergleichbar zu machen. Nicht steuerlich wirksam.",
+"src": "Wiesner, Muster EBV/IBV (PBU BWL)"
+},
+{
+"id": "p-7073ebdd",
+"part": "praxis",
+"topic": "bwl",
+"q": "Was ist der Deckungsbeitrag (im EBV) und welches Segment liefert typischerweise den größten?",
+"a": "Hier: Rohgewinn − anteilige (errechnete) Personalkosten je Segment. Der größte DB kommt typischerweise aus GKV-Rx-FAM (~70 %), obwohl dieses Segment nur ~40 % der Packungen ausmacht. OTC und Freiwahl (übriger Umsatz) haben eine hohe prozentuale Spanne, aber einen kleinen absoluten DB je Packung (~1 €), weil Personalkosten je Packung anfallen.",
+"src": "Wiesner, Muster EBV/IBV (PBU BWL)"
+},
+{
+"id": "p-5c6fe2cd",
+"part": "praxis",
+"topic": "bwl",
+"q": "Typische Kennzahlen einer durchschnittlichen Apotheke (Größenordnung)?",
+"a": "• Rohgewinn ~20 % vom Umsatz\n• Personalkosten ~10 % vom Umsatz bzw. ~40–50 % vom Rohgewinn\n• übrige Betriebskosten ohne Personal ~6 %\n• Betriebsergebnis ~4–6 %\n• GKV-Anteil am Umsatz ~75–80 %\n• Umsatz je Kunde ~65 €, ~1,8–2 Packungen je Kunde\n• Lagerumschlag ~9–10× pro Jahr (Lagerdauer ~35–40 Tage)\n⚠ Richtwerte aus Muster-EBV 2025",
+"src": "Wiesner, Muster EBV/IBV (PBU BWL)"
+},
+{
+"id": "p-c9ac5738",
+"part": "praxis",
+"topic": "bwl",
+"q": "Wie berechnet man die durchschnittliche Lagerdauer aus der Umschlaghäufigkeit?",
+"a": "Lagerumschlag = Wareneinsatz ÷ durchschnittlicher Lagerbestand (Ø = (Anfang + Ende) ÷ 2). Lagerdauer = 360 (bzw. Tage des Zeitraums) ÷ Umschlaghäufigkeit. Hoher Umschlag bedeutet wenig gebundenes Kapital. Im Muster: Bestand ~2 % vom Umsatz, Umschlag (aufs Jahr gerechnet) sehr hoch.",
+"src": "Wiesner, Muster EBV/IBV (PBU BWL)"
+}
+]
