@@ -48,6 +48,7 @@ nav .sync{margin-left:auto;align-self:center;font-size:13px;color:var(--mut)}
 .ph.r{background:var(--rt)}
 .ph.p{background:var(--pt)}
 .ph.m{background:light-dark(#efe9fb,#251f37)}
+.ph.b{background:light-dark(#d9ccf6,#3a2d5c)}
 .ph.s{background:light-dark(#e6f3ec,#15291f)}
 .ph.e{background:light-dark(#fff1dc,#33260f)}
 .ph.cur{outline:3px solid var(--ink);outline-offset:-3px}
@@ -355,6 +356,7 @@ const COLS=["cards","srs","protos","sims"];
 const allCards=()=>{const m={};for(const c of B)m[c.id]=c;for(const id in S.cards){const c=S.cards[id];if(c.deleted)delete m[id];else m[id]=Object.assign({},m[id]||{},c,{id})}return Object.values(m)};
 
 /* ---------- spaced repetition ---------- */
+function newLimit(){const t=today(),ph=phases().find(f=>t>=f.a&&t<=f.b);return ph&&ph.pbu?Math.min(5,S.settings.newPerDay):S.settings.newPerDay}
 function daysLeft(){return diff(today(),S.settings.exam)}
 function grade(id,g){const t=today();const r=Object.assign({ivl:0,ease:2.5,reps:0,lapses:0},S.srs[id]);const isNew=!S.srs[id];
  if(g===0){r.reps=0;r.lapses++;r.ivl=0;r.ease=Math.max(1.3,r.ease-.2)}
@@ -373,7 +375,8 @@ function phases(){const ex=S.settings.exam,p5=addD(ex,-14);return[
  {k:"v",n:"Vorlauf",a:"2026-12-08",b:"2026-12-31",d:"Lernstart ist der 1. Januar. Bis dahin ist nichts Pflicht – wer mag, richtet schon ein.",t:[["","Optional: PBU-1-Unterlagen schon einlesen, damit am 1.1. Karten bereitliegen"],["","Optional: Themen im Katalog grob einschätzen"],["","Gesetzestexte besorgen (ApoG, ApBetrO, AMG, AMVV, BtMG/BtMVV, SGB V-Auszüge)"]]},
  {k:"r",n:"Fundament Recht",a:"2027-01-01",b:"2027-01-24",d:"Lernstart. Systematik der Gesetze aufbauen und PBU-1-Unterlagen einpflegen.",t:[["recht","Je Lerntag ein Gesetz: ApoG, ApBetrO, AMG, AMVV, BtMG/BtMVV – Aufbau, Zweck, Kernparagrafen"],["","PBU-1-Unterlagen unter „Unterlagen“ einlesen und Karten übernehmen"],["recht","Themen im Katalog ehrlich einschätzen, damit die Schwächen sichtbar werden"],["praxis","Nebenbei 10 Praxis-Karten am Tag, damit nichts kalt wird"]]},
  {k:"p",n:"Praxis aufbauen",a:"2027-01-25",b:"2027-02-28",d:"Beratung, Rezeptur, Rezeptbelieferung und pDL systematisch durchgehen.",t:[["praxis","Selbstmedikation nach Indikationen: Erkältung, Schmerz, Magen-Darm, Haut, Allergie"],["praxis","Rezeptur: Plausibilitätsprüfung an 5 echten Beispielen üben"],["","Altprotokolle einlesen, sobald du sie hast – die Häufigkeiten steuern die Prioritäten"],["recht","Recht wöchentlich wiederholen: fällige Karten nie liegen lassen"]]},
- {k:"m",n:"PBU 2",a:"2027-03-01",b:"2027-03-31",d:"Zweiten Begleitunterricht direkt einarbeiten und Lücken schließen.",t:[["","Nach jedem PBU-Tag die Unterlagen einlesen und Karten übernehmen"],["","Erste Prüfungssimulation je Teil – als Standortbestimmung"],["","Themen mit „unsicher“ gezielt nacharbeiten"]]},
+ {k:"b",n:"PBU 2",a:"2027-03-01",b:"2027-03-12",pbu:1,d:"Begleitunterricht bis ca. 16 Uhr. Abends nur kurz: Tagesstoff sichern und fällige Karten – neue Karten sind auf 5 pro Tag gedrosselt.",t:[["","Nach jedem PBU-Tag 30–45 Minuten: Mitschrift einlesen und Karten übernehmen"],["","Fällige Karten erledigen, damit der Stapel nicht aufläuft"],["","Fragen, die im PBU offen bleiben, direkt dort klären und notieren"],["","Wochenende 6./7. März: Woche 1 nacharbeiten, Lücken als Karten anlegen"]]},
+ {k:"m",n:"Nacharbeiten",a:"2027-03-13",b:"2027-03-31",d:"PBU-2-Stoff festigen und erste Standortbestimmung.",t:[["","Restliche PBU-2-Unterlagen vollständig einlesen"],["","Erste Prüfungssimulation je Teil – als Standortbestimmung"],["","Themen mit „unsicher“ gezielt nacharbeiten"],["","Themen-Selbsteinschätzung nach dem PBU aktualisieren"]]},
  {k:"s",n:"Protokolle & Simulation",a:"2027-04-01",b:p5,d:"Prüfungsformat trainieren, schwächeren Teil priorisieren.",t:[["","Drei Simulationen pro Woche, abwechselnd Recht und Praxis"],["","Altprotokolle themenweise durcharbeiten: meistgefragte Themen zuerst"],["","Lücken aus jeder Simulation sofort als Karten übernehmen"]]},
  {k:"e",n:"Endspurt",a:addD(p5,1),b:ex,d:"Nur noch Wiederholen und Prüfen. Den Termin bekommst du 1–2 Wochen vorher – dann Datum oben eintragen.",t:[["","Täglich alle fälligen Karten, keine neuen Themen mehr"],["","Täglich eine kurze Simulation im schwächeren Teil"],["","Gesetzestexte griffbereit, Kernparagrafen laut erklären"]]}]}
 
@@ -381,7 +384,7 @@ function renderTL(){const a="2026-12-01",win=["2027-05-15","2027-06-30"];const e
  $("#track").innerHTML=phases().map(f=>`<div class="ph ${f.k}${t>=f.a&&t<=f.b?" cur":""}" style="left:${pos(f.a)}%;width:${pos(addD(f.b,1))-pos(f.a)}%" title="${esc(f.n)}">${esc(f.n)}<small>${fmt(f.a)} – ${fmt(f.b)}</small></div>`).join("")+`<div class="win" style="left:${pos(addD(S.settings.exam,1))}%;width:${Math.max(0,pos(win[1])-pos(addD(S.settings.exam,1)))}%"></div><div class="now" style="left:${pos(t)}%"></div>`;
  let ms="";for(let d=pD(a);dstr(d)<end;d.setMonth(d.getMonth()+1)){const s=dstr(d);ms+=`<span style="left:${pos(addD(s,14))}%">${["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"][d.getMonth()]}</span>`}
  $("#months").innerHTML=ms;
- const p=pos(t);$("#marks").innerHTML=`<span class="${p<12?"st":""}" style="left:${p}%"><b>Heute</b></span><span class="mid" style="left:${pos("2027-03-15")}%">PBU 2</span><span class="mid" style="left:${pos(addD(S.settings.exam,-14))}%">Termin kommt</span><span class="end" style="left:${pos(win[1])}%">Prüfungsfenster bis 30. Jun</span>`}
+ const p=pos(t);$("#marks").innerHTML=`<span class="${p<12?"st":""}" style="left:${p}%"><b>Heute</b></span><span class="mid" style="left:${pos("2027-03-06")}%">PBU 1.–12. Mär</span><span class="mid" style="left:${pos(addD(S.settings.exam,-14))}%">Termin kommt</span><span class="end" style="left:${pos(win[1])}%">Prüfungsfenster bis 30. Jun</span>`}
 
 function vessel(p,v){const h=150,y=10+h*(1-v/100);return`<svg viewBox="0 0 72 170" aria-hidden="true"><defs><clipPath id="cl${p}"><path d="M14 8h44v150a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z"/></clipPath></defs>
  <rect class="fill" clip-path="url(#cl${p})" x="0" y="${y}" width="72" height="170" fill="var(--${p[0]})" opacity=".9" style="transition:y .6s"/>
@@ -393,7 +396,7 @@ function renderHeute(){renderTL();const R=stats("recht"),P=stats("praxis");
  $("#vessels").innerHTML=[["recht",R],["praxis",P]].map(([p,s])=>`<div class="vs ${p[0]}">${vessel(p,s.ready)}<div><h3>${PN[p]}</h3><div class="big">${s.ready} %</div><dl><dt>Fällig</dt><dd>${s.due}</dd><dt>Neu</dt><dd>${s.nw} von ${s.n}</dd><dt>Simulationen</dt><dd>${s.simN?`Ø ${s.simAvg.toFixed(1).replace(".",",")} (${s.simN})`:"–"}</dd></dl></div></div>`).join("");
  const t=today(),ph=phases().find(f=>t>=f.a&&t<=f.b)||phases()[0];
  $("#phT").textContent=`Phase: ${ph.n}`;$("#phD").textContent=`${fmt(ph.a)} – ${fmt(ph.b)}. ${ph.d}`;
- const weak=R.ready<=P.ready?"recht":"praxis";const L=S.log[t]||{r:0,n:0};const newLeft=Math.max(0,S.settings.newPerDay-L.n);
+ const weak=R.ready<=P.ready?"recht":"praxis";const L=S.log[t]||{r:0,n:0};const newLeft=Math.max(0,newLimit()-L.n);
  const items=[[weak,`Schwächerer Teil ist ${PN[weak]} (${Math.min(R.ready,P.ready)} %). Plane heute dort den größeren Block ein – durchfallen kann man in jedem Teil einzeln.`,""],
   ["",`${R.due+P.due} Karten fällig, bis zu ${newLeft} neue`,`<a class="btn" href="#karten" data-act="golearn" style="text-decoration:none;display:inline-flex;align-items:center">Lernen</a>`],
   ...ph.t.map(([p,x])=>[p,x,""]),
@@ -408,7 +411,7 @@ let queue=[],cur=null,shown=false;
 function topicOpts(sel,part,all){const ps=part?[part]:["recht","praxis"];sel.innerHTML=(all?`<option value="">${esc(all)}</option>`:"")+ps.map(p=>`<optgroup label="${PN[p]}">${TOPICS[p].map(([id,n])=>`<option value="${id}">${esc(n)}</option>`).join("")}</optgroup>`).join("")}
 function filtered(){const p=$("#kPart").value,t=$("#kTopic").value;return allCards().filter(c=>(!p||c.part===p)&&(!t||c.topic===t))}
 function buildQueue(){const t=today(),cs=filtered();const due=cs.filter(c=>S.srs[c.id]&&S.srs[c.id].due<=t).sort((a,b)=>S.srs[a.id].due<S.srs[b.id].due?-1:1);
- const L=S.log[t]||{n:0};const nl=Math.max(0,S.settings.newPerDay-L.n);const R=stats("recht").ready,P=stats("praxis").ready;const weak=R<=P?"recht":"praxis";
+ const L=S.log[t]||{n:0};const nl=Math.max(0,newLimit()-L.n);const R=stats("recht").ready,P=stats("praxis").ready;const weak=R<=P?"recht":"praxis";
  const nw=cs.filter(c=>!S.srs[c.id]).sort((a,b)=>(b.part===weak)-(a.part===weak)).slice(0,nl);queue=[...due,...nw];next()}
 function next(){cur=queue.shift()||null;shown=false;renderLearn()}
 function renderLearn(){const el=$("#learn");if(!cur){el.innerHTML=queue===null?"":`<div class="empty">Keine fälligen Karten in dieser Auswahl. Morgen geht es weiter – oder wähle ein anderes Thema.</div>`;return}
