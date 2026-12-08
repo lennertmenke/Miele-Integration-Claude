@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>StEx 3 Lernplattform</title>
-<meta name="claude:search" content="Lernplattform für das 3. Staatsexamen Pharmazie mit den Teilen Rechtskunde und Apothekenpraxis. Man lernt mit Karteikarten nach Wiederholungsplan, simuliert mündliche Prüfungen mit Claude als Prüfer, wertet Begleitunterricht-Unterlagen und Altprotokolle aus und verfolgt den Lernstand pro Prüfungsteil. Weiße Seite mit Zeitleiste bis zum Prüfungstermin, zwei Messzylindern für den Lernstand und Karten in Blau und Apothekenrot.">
+<meta name="claude:search" content="Lernplattform für das 3. Staatsexamen Pharmazie mit den Teilen Rechtskunde und Apothekenpraxis. Ein Wochenplan verteilt die Lernzeit nach Arbeitstagen und freien Tagen. Man lernt mit Karteikarten nach Wiederholungsplan, simuliert mündliche Prüfungen mit Claude als Prüfer, wertet Begleitunterricht-Unterlagen und Altprotokolle aus und verfolgt den Lernstand pro Prüfungsteil. Weiße Seite mit Zeitleiste bis zum Prüfungstermin, zwei Messzylindern für den Lernstand und Karten in Blau und Apothekenrot.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -76,6 +76,15 @@ nav .sync{margin-left:auto;align-self:center;font-size:13px;color:var(--mut)}
 .dot{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--mut)}
 .dot.r{background:var(--r)}
 .dot.p{background:var(--p)}
+.wk{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.wk button{position:relative;overflow:hidden;min-height:92px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:1px;font-size:13px;font-weight:600;line-height:1.2}
+.wk button>*{position:relative}
+.wk .lv{position:absolute;left:0;right:0;bottom:0;background:var(--rt)}
+.wk .lv.w{background:var(--tint)}
+.wk button.td{border:2px solid var(--ink)}
+.wk b{font:800 clamp(14px,3.6vw,17px) Archivo,sans-serif;white-space:nowrap}
+.wk small{font-weight:400;color:var(--mut);white-space:nowrap}
+.wk button.ov small{color:var(--p)}
 .hm{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,14px);gap:3px;overflow-x:auto;padding-bottom:4px}
 .hm i{width:14px;height:14px;border-radius:3px;background:var(--line)}
 .hm i.l1{background:color-mix(in srgb,var(--ok) 35%,var(--line))}
@@ -147,7 +156,7 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
 .spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:sp 1s linear infinite;vertical-align:-2px}
 @keyframes sp{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.spin{animation:none}.fill{transition:none!important}}
-@media(max-width:900px){.grid2,.topics{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid2,.topics{grid-template-columns:minmax(0,1fr)}#v-heute .grid2>div:last-child{order:-1}}
 @media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.count{text-align:left}.vessels{grid-template-columns:minmax(0,1fr)}.ph{font-size:12px;padding:6px}.ph small{display:none}.grades{grid-template-columns:1fr 1fr}.freq{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.5em}.marks span.mid{display:none}}
 </style>
 </head>
@@ -183,7 +192,10 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
    <p class="note" id="hmN"></p>
   </div>
   <div>
-   <h2 id="phT">Diese Phase</h2>
+   <h2>Diese Woche</h2>
+   <div class="wk" id="wk"></div>
+   <p class="note" id="wkN"></p>
+   <h2 id="phT" style="margin-top:24px">Diese Phase</h2>
    <p class="mut" id="phD" style="margin-top:-4px"></p>
    <ul class="todo" id="todo"></ul>
   </div>
@@ -344,7 +356,7 @@ const $=s=>document.querySelector(s);
 const uidGen=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 
 const LS="stex3-v1";
-let S={settings:{exam:"2027-05-15",wR:1,wP:2,newPerDay:12},cards:{},srs:{},topics:{},protos:{},sims:{},log:{}};
+let S={settings:{exam:"2027-05-15",wR:1,wP:2,newPerDay:12},cards:{},srs:{},topics:{},protos:{},sims:{},log:{},days:{}};
 try{const v=JSON.parse(localStorage.getItem(LS)||"null");if(v)for(const k in S)if(v[k])S[k]=v[k]}catch(e){}
 const lsSave=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
 let db=null,base="";const chain={};
@@ -356,7 +368,30 @@ const COLS=["cards","srs","protos","sims"];
 const allCards=()=>{const m={};for(const c of B)m[c.id]=c;for(const id in S.cards){const c=S.cards[id];if(c.deleted)delete m[id];else m[id]=Object.assign({},m[id]||{},c,{id})}return Object.values(m)};
 
 /* ---------- spaced repetition ---------- */
-function newLimit(){const t=today(),ph=phases().find(f=>t>=f.a&&t<=f.b);return ph&&ph.pbu?Math.min(5,S.settings.newPerDay):S.settings.newPerDay}
+const JOB_END="2027-04-30",SAT0="2027-01-09",START="2027-01-01";
+function dayInfo(d){const o=(S.days||{})[d],wd=pD(d).getDay(),job=d<=JOB_END,ex=S.settings.exam;
+ if(d===ex)return{k:"exam",s:"Prüfung",l:"Prüfungstag",m:0,n:0,t:"Viel Erfolg!"};
+ if(d>ex)return{k:"post",s:"–",l:"Nach der Prüfung",m:0,n:0,t:""};
+ if(o==="free"&&d<START)return{k:"pre",s:"frei",l:"Frei",m:0,n:0,t:"Kein Lernen geplant"};
+ if(d<START)return{k:"pre",s:"Vorlauf",l:"Vor dem Lernstart",m:0,n:5,t:"Optional: einrichten und Unterlagen einlesen"};
+ const ph=phases().find(f=>d>=f.a&&d<=f.b);
+ if(ph&&ph.pbu&&wd>=1&&wd<=5&&!o)return{k:"pbu",s:"PBU",l:"PBU bis ca. 16 Uhr",m:45,n:5,t:"Mitschrift einlesen, fällige Karten"};
+ let work=false,until="";
+ if(o==="work")work=true;else if(o==="free"||o==="off")work=false;
+ else if(job){if(wd>=1&&wd<=3){work=true;until="19"}else if(wd===5){work=true;until="17"}else if(wd===6&&d>=SAT0&&diff(SAT0,d)%14===0)work=true}
+ if(o==="off")return{k:"off",s:"Pause",l:"Freier Tag ohne Lernen",m:0,n:0,t:"Erholung – fällige Karten warten bis morgen"};
+ if(work){if(wd===6||wd===0)return{k:"sat",s:"Arbeit",l:"Arbeitssamstag",m:60,n:8,t:"Fällige Karten und ein Thema wiederholen"};
+  if(until==="19")return{k:"late",s:"bis 19",l:"Arbeit bis 19 Uhr",m:30,n:5,t:"Nur fällige Karten, gern in der Pause oder unterwegs"};
+  return{k:"work",s:until?"bis "+until:"Arbeit",l:until?"Arbeit bis "+until+" Uhr":"Arbeitstag",m:90,n:10,t:"Fällige Karten und ein Thema nacharbeiten"}}
+ if(wd===0)return{k:"sun",s:"So",l:"Sonntag",m:180,n:15,t:"Vormittag lernen, Nachmittag frei"};
+ if(!job)return{k:"full",s:"Lerntag",l:"Voller Lerntag",m:360,n:30,t:"Neues Thema, Karten und eine Simulation"};
+ return{k:"free",s:"frei",l:wd===4?"Freier Donnerstag":"Freier Tag",m:270,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"}}
+const fmtM=m=>m>=60?String(Math.round(m/30)/2).replace(".",",")+" h":m?m+" Min":"–";
+function newLimit(){return dayInfo(today()).n}
+function renderWeek(){const t=today();let h="";for(let i=0;i<7;i++){const d=addD(t,i),x=dayInfo(d),dt=pD(d);const w=x.k==="late"||x.k==="work"||x.k==="sat"||x.k==="pbu";
+  h+=`<button data-act="day" data-d="${d}" class="${i?"":"td"}${S.days[d]?" ov":""}" title="${esc(x.l)} – ${esc(fmtM(x.m))}. Tippen ändert den Tag."><span class="lv ${w?"w":""}" style="height:${Math.min(100,x.m/360*100)}%"></span><span>${["So","Mo","Di","Mi","Do","Fr","Sa"][dt.getDay()]} ${dt.getDate()}.</span><b>${x.m&&x.m<60?x.m+"m":fmtM(x.m)}</b><small>${esc(x.s)}${S.days[d]?" *":""}</small></button>`}
+ $("#wk").innerHTML=h;let wsum=0,tot=0;for(let i=0;i<7;i++)wsum+=dayInfo(addD(t,i)).m;for(let d=t;d<=S.settings.exam;d=addD(d,1))tot+=dayInfo(d).m;
+ $("#wkN").textContent=`${fmtM(wsum)} in den nächsten 7 Tagen, rund ${Math.round(tot/60)} Lernstunden bis zur Prüfung. Tippe auf einen Tag, um ihn als frei, Arbeitstag oder Pause zu markieren (*).`}
 function daysLeft(){return diff(today(),S.settings.exam)}
 function grade(id,g){const t=today();const r=Object.assign({ivl:0,ease:2.5,reps:0,lapses:0},S.srs[id]);const isNew=!S.srs[id];
  if(g===0){r.reps=0;r.lapses++;r.ivl=0;r.ease=Math.max(1.3,r.ease-.2)}
@@ -373,11 +408,11 @@ function stats(p){const cs=allCards().filter(c=>c.part===p),t=today();let m=0,se
 /* ---------- plan ---------- */
 function phases(){const ex=S.settings.exam,p5=addD(ex,-14);return[
  {k:"v",n:"Vorlauf",a:"2026-12-08",b:"2026-12-31",d:"Lernstart ist der 1. Januar. Bis dahin ist nichts Pflicht – wer mag, richtet schon ein.",t:[["","Optional: PBU-1-Unterlagen schon einlesen, damit am 1.1. Karten bereitliegen"],["","Optional: Themen im Katalog grob einschätzen"],["","Gesetzestexte besorgen (ApoG, ApBetrO, AMG, AMVV, BtMG/BtMVV, SGB V-Auszüge)"]]},
- {k:"r",n:"Fundament Recht",a:"2027-01-01",b:"2027-01-24",d:"Lernstart. Systematik der Gesetze aufbauen und PBU-1-Unterlagen einpflegen.",t:[["recht","Je Lerntag ein Gesetz: ApoG, ApBetrO, AMG, AMVV, BtMG/BtMVV – Aufbau, Zweck, Kernparagrafen"],["","PBU-1-Unterlagen unter „Unterlagen“ einlesen und Karten übernehmen"],["recht","Themen im Katalog ehrlich einschätzen, damit die Schwächen sichtbar werden"],["praxis","Nebenbei 10 Praxis-Karten am Tag, damit nichts kalt wird"]]},
- {k:"p",n:"Praxis aufbauen",a:"2027-01-25",b:"2027-02-28",d:"Beratung, Rezeptur, Rezeptbelieferung und pDL systematisch durchgehen.",t:[["praxis","Selbstmedikation nach Indikationen: Erkältung, Schmerz, Magen-Darm, Haut, Allergie"],["praxis","Rezeptur: Plausibilitätsprüfung an 5 echten Beispielen üben"],["","Altprotokolle einlesen, sobald du sie hast – die Häufigkeiten steuern die Prioritäten"],["recht","Recht wöchentlich wiederholen: fällige Karten nie liegen lassen"]]},
+ {k:"r",n:"Fundament Recht",a:"2027-01-01",b:"2027-01-24",d:"Lernstart. Systematik der Gesetze aufbauen und PBU-1-Unterlagen einpflegen.",t:[["recht","An jedem freien Tag ein Gesetz: ApoG, ApBetrO, AMG, AMVV, BtMG/BtMVV – Aufbau, Zweck, Kernparagrafen"],["","PBU-1-Unterlagen unter „Unterlagen“ einlesen und Karten übernehmen"],["recht","Themen im Katalog ehrlich einschätzen, damit die Schwächen sichtbar werden"],["praxis","Praxis-Karten an freien Tagen mitnehmen, damit nichts kalt wird"]]},
+ {k:"p",n:"Praxis aufbauen",a:"2027-01-25",b:"2027-02-28",d:"Beratung, Rezeptur, Rezeptbelieferung und pDL systematisch durchgehen.",t:[["praxis","Selbstmedikation nach Indikationen: Erkältung, Schmerz, Magen-Darm, Haut, Allergie"],["praxis","Rezeptur: Plausibilitätsprüfung an 5 echten Beispielen üben"],["","Altprotokolle einlesen, sobald du sie hast – die Häufigkeiten steuern die Prioritäten"],["recht","Recht weiter wiederholen: die kurzen Arbeitstage gehören den fälligen Karten"]]},
  {k:"b",n:"PBU 2",a:"2027-03-01",b:"2027-03-12",pbu:1,d:"Begleitunterricht bis ca. 16 Uhr. Abends nur kurz: Tagesstoff sichern und fällige Karten – neue Karten sind auf 5 pro Tag gedrosselt.",t:[["","Nach jedem PBU-Tag 30–45 Minuten: Mitschrift einlesen und Karten übernehmen"],["","Fällige Karten erledigen, damit der Stapel nicht aufläuft"],["","Fragen, die im PBU offen bleiben, direkt dort klären und notieren"],["","Wochenende 6./7. März: Woche 1 nacharbeiten, Lücken als Karten anlegen"]]},
  {k:"m",n:"Nacharbeiten",a:"2027-03-13",b:"2027-03-31",d:"PBU-2-Stoff festigen und erste Standortbestimmung.",t:[["","Restliche PBU-2-Unterlagen vollständig einlesen"],["","Erste Prüfungssimulation je Teil – als Standortbestimmung"],["","Themen mit „unsicher“ gezielt nacharbeiten"],["","Themen-Selbsteinschätzung nach dem PBU aktualisieren"]]},
- {k:"s",n:"Protokolle & Simulation",a:"2027-04-01",b:p5,d:"Prüfungsformat trainieren, schwächeren Teil priorisieren.",t:[["","Drei Simulationen pro Woche, abwechselnd Recht und Praxis"],["","Altprotokolle themenweise durcharbeiten: meistgefragte Themen zuerst"],["","Lücken aus jeder Simulation sofort als Karten übernehmen"]]},
+ {k:"s",n:"Protokolle & Simulation",a:"2027-04-01",b:p5,d:"Prüfungsformat trainieren, schwächeren Teil priorisieren.",t:[["","Simulationen an freien Tagen und Sonntagen, abwechselnd Recht und Praxis"],["","Altprotokolle themenweise durcharbeiten: meistgefragte Themen zuerst"],["","Lücken aus jeder Simulation sofort als Karten übernehmen"]]},
  {k:"e",n:"Endspurt",a:addD(p5,1),b:ex,d:"Nur noch Wiederholen und Prüfen. Den Termin bekommst du 1–2 Wochen vorher – dann Datum oben eintragen.",t:[["","Täglich alle fälligen Karten, keine neuen Themen mehr"],["","Täglich eine kurze Simulation im schwächeren Teil"],["","Gesetzestexte griffbereit, Kernparagrafen laut erklären"]]}]}
 
 function renderTL(){const a="2026-12-01",win=["2027-05-15","2027-06-30"];const end=S.settings.exam>win[1]?addD(S.settings.exam,7):"2027-07-01";const tot=diff(a,end);const pos=s=>Math.max(0,Math.min(100,diff(a,s)/tot*100));const t=today();
@@ -392,12 +427,12 @@ function vessel(p,v){const h=150,y=10+h*(1-v/100);return`<svg viewBox="0 0 72 17
  ${[1,2,3,4,5,6,7,8,9].map(i=>`<path d="M14 ${10+i*15}h${i%5?8:14}" stroke="var(--ink)" stroke-width="1.2"/>`).join("")}
  <path d="M10 ${10+h*.3}h52" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 3"/></svg>`}
 
-function renderHeute(){renderTL();const R=stats("recht"),P=stats("praxis");
+function renderHeute(){renderTL();renderWeek();const R=stats("recht"),P=stats("praxis");
  $("#vessels").innerHTML=[["recht",R],["praxis",P]].map(([p,s])=>`<div class="vs ${p[0]}">${vessel(p,s.ready)}<div><h3>${PN[p]}</h3><div class="big">${s.ready} %</div><dl><dt>Fällig</dt><dd>${s.due}</dd><dt>Neu</dt><dd>${s.nw} von ${s.n}</dd><dt>Simulationen</dt><dd>${s.simN?`Ø ${s.simAvg.toFixed(1).replace(".",",")} (${s.simN})`:"–"}</dd></dl></div></div>`).join("");
  const t=today(),ph=phases().find(f=>t>=f.a&&t<=f.b)||phases()[0];
  $("#phT").textContent=`Phase: ${ph.n}`;$("#phD").textContent=`${fmt(ph.a)} – ${fmt(ph.b)}. ${ph.d}`;
  const weak=R.ready<=P.ready?"recht":"praxis";const L=S.log[t]||{r:0,n:0};const newLeft=Math.max(0,newLimit()-L.n);
- const items=[[weak,`Schwächerer Teil ist ${PN[weak]} (${Math.min(R.ready,P.ready)} %). Plane heute dort den größeren Block ein – durchfallen kann man in jedem Teil einzeln.`,""],
+ const di=dayInfo(t);const items=[["",`Heute: ${di.l}${di.m?" – "+fmtM(di.m):""}. ${di.t}`,""],[weak,`Schwächerer Teil ist ${PN[weak]} (${Math.min(R.ready,P.ready)} %). Plane heute dort den größeren Block ein – durchfallen kann man in jedem Teil einzeln.`,""],
   ["",`${R.due+P.due} Karten fällig, bis zu ${newLeft} neue`,`<a class="btn" href="#karten" data-act="golearn" style="text-decoration:none;display:inline-flex;align-items:center">Lernen</a>`],
   ...ph.t.map(([p,x])=>[p,x,""]),
   ["",`Heute schon ${L.r} Wiederholungen`,""]];
@@ -545,6 +580,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(
  else if(a==="newcard")cardDialog(null);
  else if(a==="edit")cardDialog(allCards().find(c=>c.id===b.dataset.id));
  else if(a==="ktopic"){const t=b.dataset.t;$("#kPart").value=TN[t].p;topicOpts($("#kTopic"),TN[t].p,"Alle Themen");$("#kTopic").value=t;queue=null;cur=null;setTimeout(buildQueue,0)}
+ else if(a==="day"){const d=b.dataset.d,o=S.days[d],nx={undefined:"free",free:"work",work:"off",off:undefined}[o];if(nx)S.days[d]=nx;else delete S.days[d];putMeta("days");renderHeute()}
  else if(a==="rate"){S.topics[b.dataset.t]=+b.dataset.v;putMeta("topics");renderThemen()}
  else if(a==="simstart"){if(!sample||busy)return;if(ctrl)ctrl.abort();chat=[];$("#eval").innerHTML="";ask()}
  else if(a==="send")send();
@@ -557,7 +593,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(
  else if(a==="mdel"){const id=b.dataset.id;if(b.dataset.confirm!=="1"){b.dataset.confirm="1";b.textContent="Wirklich? Karten bleiben";return}delete S.protos[id];put("protos",id,null);render()}
  else if(a==="exp"){const t=JSON.stringify(S);navigator.clipboard.writeText(t).then(()=>{b.textContent="Kopiert ✓"},()=>{b.textContent="Kopieren nicht erlaubt"})}
  else if(a==="imp"){const f=$("#dlgF");f.innerHTML=`<h2>Sicherung einspielen</h2><p class="mut small">Füge den kopierten Sicherungstext ein. Vorhandene Einträge mit gleicher ID werden überschrieben, andere bleiben.</p><textarea id="impT" style="min-height:200px"></textarea><div class="row"><button class="pri" value="ok">Einspielen</button><button value="cancel">Abbrechen</button></div>`;
-  const d=$("#dlg");d.onclose=()=>{if(d.returnValue!=="ok")return;try{const v=JSON.parse($("#impT").value);for(const c of COLS)for(const id in v[c]||{}){S[c][id]=v[c][id];put(c,id,v[c][id])}for(const k of["settings","topics","log"])if(v[k]){S[k]=Object.assign(S[k],v[k]);putMeta(k)}render()}catch(err){setSync("Sicherung ungültig")}};d.returnValue="";d.showModal()}
+  const d=$("#dlg");d.onclose=()=>{if(d.returnValue!=="ok")return;try{const v=JSON.parse($("#impT").value);for(const c of COLS)for(const id in v[c]||{}){S[c][id]=v[c][id];put(c,id,v[c][id])}for(const k of["settings","topics","log","days"])if(v[k]){S[k]=Object.assign(S[k],v[k]);putMeta(k)}render()}catch(err){setSync("Sicherung ungültig")}};d.returnValue="";d.showModal()}
 });
 
 topicOpts($("#kTopic"),"","Alle Themen");topicOpts($("#sTopic"),"recht","Gemischt / schwächste Themen");queue=null;
@@ -575,7 +611,7 @@ if(cl){
   const to=new Promise((_,no)=>setTimeout(()=>no("timeout"),10000));
   try{const res=await Promise.race([Promise.all([...COLS,"meta"].map(c=>d.collection(base+c).get())),to]);
    const empty=res.every(r=>!r.docs.length),cached=res.some(r=>r.metadata&&r.metadata.fromCache);db=d;
-   if(empty){if(!cached){for(const c of COLS)for(const k in S[c])put(c,k,S[c][k]);for(const k of["settings","topics","log"])putMeta(k)}setSync("In deinem Konto gespeichert")}
+   if(empty){if(!cached){for(const c of COLS)for(const k in S[c])put(c,k,S[c][k]);for(const k of["settings","topics","log","days"])putMeta(k)}setSync("In deinem Konto gespeichert")}
    else{COLS.forEach((c,i)=>{const m={};for(const doc of res[i].docs)m[doc.id]=doc.data();S[c]=m});for(const doc of res[4].docs){const v=doc.data();if(v&&v.v&&S[doc.id]!==undefined)S[doc.id]=JSON.parse(JSON.stringify(v.v))}lsSave();setSync("In deinem Konto gespeichert");render()}}
   catch(e){setSync("Cloud nicht erreichbar – lokal gespeichert")}}).catch(()=>setSync("Nur in diesem Browser gespeichert"));
 }else{sample=null;aiState();setSync("Nur in diesem Browser gespeichert")}
