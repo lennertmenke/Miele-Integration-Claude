@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StEx 3 Lernplattform</title>
+<meta name="claude:search" content="Lernplattform für das 3. Staatsexamen Pharmazie mit den Teilen Rechtskunde und Apothekenpraxis. Man lernt mit Karteikarten nach Wiederholungsplan, simuliert mündliche Prüfungen mit Claude als Prüfer, wertet Begleitunterricht-Unterlagen und Altprotokolle aus und verfolgt den Lernstand pro Prüfungsteil. Weiße Seite mit Zeitleiste bis zum Prüfungstermin, zwei Messzylindern für den Lernstand und Karten in Blau und Apothekenrot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, calm and exact, like a well-run pharmacy back office
+   IDEA graduated measuring cylinders and a Rezeptblatt: each exam part is measured separately, both must reach the line
+   PICTURE a true-scale timeline to the exam window plus two cylinders filling toward "ausreichend"
+   COLOUR white ground, ink, Recht = paragraph blue, Praxis = Apothekenrot, pale tints as fields
+   TYPE Archivo 800 for titles and figures + Source Sans 3 for text
+   LAYOUT title + countdown across the top, timeline band full width, then cylinders beside today's tasks; phones stack */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#15171c,#eceef3);--mut:light-dark(#5b606b,#a3a8b4);--line:light-dark(#e2e4ea,#2a2e37);--tint:light-dark(#f3f4f7,#171a21);--panel:light-dark(#ffffff,#14171d);--r:light-dark(#2741d8,#8090ff);--rt:light-dark(#e8ebfd,#1c2140);--p:light-dark(#d41c27,#ff6870);--pt:light-dark(#fde9ea,#3a1a1d);--ok:light-dark(#127a46,#4fd08b);--warn:light-dark(#b45f00,#ffb257)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:800;text-wrap:balance}
+h2{font-size:24px;font-weight:800;margin-bottom:12px}
+h3{font-size:18px;font-weight:700}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end;padding-bottom:12px}
+.count{text-align:right;font-family:Archivo,sans-serif}
+.count b{display:block;font-size:clamp(44px,7vw,76px);line-height:.95;font-weight:800;color:var(--p);white-space:nowrap}
+.count span{font-size:15px;color:var(--mut)}
+.count input{width:auto;font:inherit;font-size:15px;border:1px solid var(--line);border-radius:6px;padding:2px 6px;background:var(--panel);color:var(--ink);min-height:32px}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:8px max(5vw,16px);border-block:1px solid var(--line);background:var(--bg);z-index:5}
+@media(min-width:900px){nav{position:sticky;top:0}}
+nav a{padding:10px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;min-height:44px;display:flex;align-items:center;gap:6px}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+nav .sync{margin-left:auto;align-self:center;font-size:13px;color:var(--mut)}
+.view{display:none}
+.view.on{display:block}
+.tl{background:var(--tint)}
+.track{position:relative;height:64px;border-radius:10px;overflow:hidden;background:var(--panel);border:1px solid var(--line)}
+.ph{position:absolute;top:0;bottom:0;border-right:2px solid var(--bg);padding:8px 10px;font-size:13px;font-weight:700;line-height:1.2;overflow:hidden}
+.ph small{display:block;font-weight:400;color:var(--mut)}
+.ph.r{background:var(--rt)}
+.ph.p{background:var(--pt)}
+.ph.m{background:light-dark(#efe9fb,#251f37)}
+.ph.s{background:light-dark(#e6f3ec,#15291f)}
+.ph.e{background:light-dark(#fff1dc,#33260f)}
+.ph.cur{outline:3px solid var(--ink);outline-offset:-3px}
+.win{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(135deg,transparent 0 6px,color-mix(in srgb,var(--p) 22%,transparent) 6px 8px)}
+.now{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--ink);border-radius:2px}
+.months{position:relative;height:22px;font-size:13px;color:var(--mut)}
+.months span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.marks{position:relative;height:40px;font-size:13px}
+.marks span{position:absolute;white-space:nowrap;transform:translateX(-50%);padding-top:4px}
+.marks span.end{transform:translateX(-100%)}
+.marks span.st{transform:none}
+.grid2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px}
+.vessels{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vs{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--panel);display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:end}
+.vs svg{width:72px;height:170px}
+.vs .big{font:800 40px/1 Archivo,sans-serif}
+.vs.r .big{color:var(--r)}
+.vs.p .big{color:var(--p)}
+.vs dl{margin:8px 0 0;display:grid;grid-template-columns:auto auto;gap:2px 10px;font-size:14px}
+.vs dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.panel{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--panel)}
+.todo{list-style:none;margin:0;padding:0}
+.todo li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+.todo li:last-child{border:0}
+.dot{width:12px;height:12px;border-radius:50%;margin-top:6px;background:var(--mut)}
+.dot.r{background:var(--r)}
+.dot.p{background:var(--p)}
+.hm{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,14px);gap:3px;overflow-x:auto;padding-bottom:4px}
+.hm i{width:14px;height:14px;border-radius:3px;background:var(--line)}
+.hm i.l1{background:color-mix(in srgb,var(--ok) 35%,var(--line))}
+.hm i.l2{background:color-mix(in srgb,var(--ok) 65%,var(--line))}
+.hm i.l3{background:var(--ok)}
+button,.btn{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--mut)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.rb{background:var(--r);color:#fff;border-color:var(--r)}
+button.pb{background:var(--p);color:#fff;border-color:var(--p)}
+button:disabled{opacity:.5;cursor:default}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:10px 12px;border:1px solid color-mix(in srgb,var(--mut) 50%,var(--line));border-radius:8px;background:var(--panel);color:var(--ink);min-height:44px;width:100%}
+textarea{min-height:120px;resize:vertical}
+label{font-weight:600;font-size:14px;display:block;margin-bottom:4px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.row>*{flex:1 1 160px}
+.row>button{flex:0 0 auto}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg button{border:0;border-radius:0;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.card{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden}
+.card .hd{display:flex;justify-content:space-between;gap:10px;padding:12px 20px;font-size:14px;font-weight:700;color:#fff;flex-wrap:wrap}
+.card.r .hd{background:var(--r)}
+.card.p .hd{background:var(--p)}
+.card .q{padding:28px 24px 8px;font:700 clamp(21px,2.6vw,27px)/1.25 Archivo,sans-serif;letter-spacing:-.01em}
+.card .a{padding:8px 24px 24px;font-size:17px;white-space:pre-wrap;border-top:1px dashed var(--line);margin-top:16px}
+.card .src{padding:0 24px 20px;font-size:14px;color:var(--mut)}
+.grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 20px 20px}
+.grades button small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+.reveal{padding:0 20px 20px}
+.reveal button{width:100%}
+.clist{list-style:none;padding:0;margin:0}
+.clist li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.clist .bar{width:4px;align-self:stretch;border-radius:2px;background:var(--r)}
+.clist .bar.p{background:var(--p)}
+.chat{display:flex;flex-direction:column;gap:10px;max-height:min(60vh,560px);overflow-y:auto;padding:4px}
+.msg{max-width:85%;padding:12px 16px;border-radius:14px;white-space:pre-wrap}
+.msg.as{background:var(--tint);border:1px solid var(--line);align-self:flex-start}
+.msg.us{background:var(--ink);color:var(--bg);align-self:flex-end}
+.compose{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:12px;align-items:end}
+.compose .btns{display:flex;flex-direction:column;gap:6px}
+.mic[aria-pressed=true]{background:var(--p);color:#fff;border-color:var(--p)}
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.tp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.tp .meta{grid-column:1/-1;font-size:13px;color:var(--mut);margin-top:-4px}
+.rate{display:flex;gap:4px}
+.rate button{min-height:36px;min-width:36px;padding:4px 8px;font-size:13px}
+.rate button[aria-pressed=true].v0{background:var(--mut);color:var(--bg)}
+.rate button[aria-pressed=true].v1{background:var(--p);color:#fff}
+.rate button[aria-pressed=true].v2{background:var(--warn);color:#fff}
+.rate button[aria-pressed=true].v3{background:var(--ok);color:#fff}
+.freq{display:grid;grid-template-columns:minmax(8em,14em) minmax(0,1fr) 3em;gap:6px 10px;align-items:center;font-size:15px}
+.freq .b{height:14px;border-radius:3px;background:var(--r)}
+.freq .b.p{background:var(--p)}
+.freq .n{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font-size:13px;padding:1px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--line);white-space:nowrap}
+.pill.r{background:var(--rt);border-color:transparent}
+.pill.p{background:var(--pt);border-color:transparent}
+.note{font-size:14px;color:var(--mut);margin:8px 0 0}
+.empty{padding:28px;text-align:center;color:var(--mut);border:1px dashed var(--line);border-radius:12px}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);width:min(640px,94vw);padding:20px}
+dialog::backdrop{background:rgb(0 0 0/.45)}
+.stack2{display:grid;gap:12px}
+.gc{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px}
+.res{font:800 40px/1 Archivo,sans-serif}
+.res.ok{color:var(--ok)}
+.res.bad{color:var(--p)}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:sp 1s linear infinite;vertical-align:-2px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}.fill{transition:none!important}}
+@media(max-width:900px){.grid2,.topics{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.count{text-align:left}.vessels{grid-template-columns:minmax(0,1fr)}.ph{font-size:12px;padding:6px}.ph small{display:none}.grades{grid-template-columns:1fr 1fr}.freq{grid-template-columns:minmax(0,8em) minmax(0,1fr) 2.5em}.marks span.mid{display:none}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-bottom:8px">
+ <div class="wrap top">
+  <div>
+   <h1>3. Staatsexamen Pharmazie</h1>
+   <p class="mut" style="margin:8px 0 0">Rechtskunde und Apothekenpraxis werden getrennt bewertet. Beide müssen mindestens „ausreichend“ sein.</p>
+  </div>
+  <div class="count"><b id="cdN">–</b><span>Tage bis <input type="date" id="exam" aria-label="Prüfungsdatum"></span></div>
+ </div>
+</header>
+<nav id="nav">
+ <a href="#heute">Heute</a><a href="#karten">Karten</a><a href="#pruefung">Prüfungssimulation</a><a href="#material">Unterlagen &amp; Protokolle</a><a href="#themen">Themen &amp; Noten</a>
+ <span class="sync" id="sync">Lokal gespeichert</span>
+</nav>
+
+<main>
+<section class="view" id="v-heute">
+ <div class="band tl"><div class="wrap">
+  <div class="months" id="months"></div>
+  <div class="track" id="track"></div>
+  <div class="marks" id="marks"></div>
+ </div></div>
+ <div class="band"><div class="wrap grid2">
+  <div>
+   <h2>Lernstand pro Prüfungsteil</h2>
+   <div class="vessels" id="vessels"></div>
+   <p class="note">Geschätzt aus Kartenfestigkeit und deiner Themen-Selbsteinschätzung. Die gestrichelte Linie ist dein Ziel für „sicher bestehen“.</p>
+   <h3 style="margin-top:24px">Lerntage</h3>
+   <div class="hm" id="hm" aria-label="Wiederholungen der letzten 12 Wochen"></div>
+   <p class="note" id="hmN"></p>
+  </div>
+  <div>
+   <h2 id="phT">Diese Phase</h2>
+   <p class="mut" id="phD" style="margin-top:-4px"></p>
+   <ul class="todo" id="todo"></ul>
+  </div>
+ </div></div>
+</section>
+
+<section class="view" id="v-karten"><div class="band"><div class="wrap">
+ <div class="row" style="margin-bottom:18px">
+  <div><label for="kPart">Teil</label><select id="kPart"><option value="">Beide</option><option value="recht">Rechtskunde</option><option value="praxis">Apothekenpraxis</option></select></div>
+  <div><label for="kTopic">Thema</label><select id="kTopic"></select></div>
+  <button class="pri" data-act="learn">Fällige lernen</button>
+  <button data-act="newcard">+ Karte</button>
+ </div>
+ <div id="learn"></div>
+ <h2 style="margin-top:32px">Alle Karten <span class="mut small" id="kCount"></span></h2>
+ <input id="kSearch" type="search" placeholder="Suchen in Frage, Antwort, Quelle" aria-label="Karten durchsuchen" style="margin-bottom:8px">
+ <ul class="clist" id="clist"></ul>
+ <p class="note">Die Startkarten sind ein Gerüst. Gleiche Paragrafen und Zahlen mit dem aktuellen Gesetzestext und deinen PBU-Unterlagen ab und bearbeite sie bei Bedarf.</p>
+</div></div></section>
+
+<section class="view" id="v-pruefung"><div class="band"><div class="wrap grid2">
+ <div>
+  <h2>Mündliche Prüfung üben</h2>
+  <p class="mut" style="margin-top:-4px">Claude prüft dich wie die Kommission: eine Frage nach der anderen, mit Nachfragen. Am Ende bekommst du eine Note und deine Lücken als Karten.</p>
+  <div class="stack2">
+   <div><label>Prüfungsteil</label><div class="seg" id="sPart"><button data-v="recht" aria-pressed="true">Rechtskunde</button><button data-v="praxis" aria-pressed="false">Apothekenpraxis</button></div></div>
+   <div><label for="sTopic">Schwerpunkt</label><select id="sTopic"></select></div>
+   <div class="row">
+    <div><label for="sLen">Fragen</label><select id="sLen"><option>5</option><option selected>8</option><option>12</option></select></div>
+    <div><label for="sStyle">Prüfer:in</label><select id="sStyle"><option value="sachlich">sachlich</option><option value="freundlich">freundlich, hilft weiter</option><option value="streng">streng, bohrt nach</option></select></div>
+   </div>
+   <button class="pri" data-act="simstart" id="simBtn">Prüfung starten</button>
+   <p class="note" id="aiNote">KI-Funktionen werden geladen …</p>
+  </div>
+  <h3 style="margin-top:24px">Bisherige Simulationen</h3>
+  <ul class="clist" id="simlist"></ul>
+ </div>
+ <div class="panel">
+  <div class="chat" id="chat"><div class="empty">Wähle Teil und Schwerpunkt und starte. Antworte so, wie du in der Prüfung sprechen würdest, gern per Mikrofon.</div></div>
+  <div class="compose">
+   <textarea id="ans" placeholder="Deine Antwort …" aria-label="Antwort" style="min-height:90px"></textarea>
+   <div class="btns"><button class="mic" id="mic" hidden aria-pressed="false">Mikro</button><button class="pri" data-act="send" id="sendBtn" disabled>Senden</button></div>
+  </div>
+  <div class="row" style="margin-top:10px"><button data-act="simend" id="endBtn" disabled>Beenden &amp; bewerten</button></div>
+  <div id="eval"></div>
+ </div>
+</div></div></section>
+
+<section class="view" id="v-material"><div class="band"><div class="wrap grid2">
+ <div>
+  <h2>Unterlagen einlesen</h2>
+  <p class="mut" style="margin-top:-4px">PBU-Skripte, Altprotokolle oder eigene Notizen. Claude macht daraus Karteikarten; bei Altprotokollen zählt es zusätzlich, welche Themen gefragt werden.</p>
+  <div class="stack2">
+   <div class="row">
+    <div><label for="mType">Art</label><select id="mType"><option value="pbu">PBU-Unterlagen</option><option value="proto">Altprotokoll</option><option value="notiz">Eigene Notizen</option></select></div>
+    <div><label for="mPart">Teil</label><select id="mPart"><option value="beide">Beide / gemischt</option><option value="recht">Rechtskunde</option><option value="praxis">Apothekenpraxis</option></select></div>
+   </div>
+   <div><label for="mTitle">Titel</label><input id="mTitle" placeholder="z. B. PBU 1 – BtM-Recht"></div>
+   <div><label for="mFile">Datei (Text, PDF oder Foto eines Protokolls)</label><input id="mFile" type="file" accept=".txt,.md,.pdf,image/png,image/jpeg,image/webp"></div>
+   <div><label for="mText">Oder Text einfügen</label><textarea id="mText" style="min-height:180px" placeholder="Text aus dem Skript oder Protokoll hier einfügen …"></textarea></div>
+   <div class="row"><div><label for="mN">Karten pro Abschnitt</label><select id="mN"><option>8</option><option selected>12</option><option>20</option></select></div><button class="pri" data-act="mrun" id="mRun">Mit Claude auswerten</button></div>
+   <p class="note" id="mStat"></p>
+  </div>
+  <div id="mPrev"></div>
+ </div>
+ <div>
+  <h2>Was in Protokollen gefragt wird</h2>
+  <div id="freq"></div>
+  <h3 style="margin-top:24px">Eingelesene Unterlagen</h3>
+  <ul class="clist" id="mlist"></ul>
+  <h3 style="margin-top:24px">Sicherung</h3>
+  <p class="note" style="margin-top:0">Alles wird automatisch gespeichert. Zusätzlich kannst du eine Kopie als Text sichern oder zurückspielen.</p>
+  <div class="row" style="margin-top:8px"><button data-act="exp">Sicherung kopieren</button><button data-act="imp">Sicherung einspielen</button></div>
+ </div>
+</div></div></section>
+
+<section class="view" id="v-themen"><div class="band"><div class="wrap">
+ <div class="grid2" style="margin-bottom:32px">
+  <div>
+   <h2>Notenrechner</h2>
+   <p class="mut" style="margin-top:-4px">Trag die Gewichtung aus deiner Prüfungsordnung bzw. vom Landesprüfungsamt ein. Bestanden ist nur, wenn jeder Teil mindestens 4,0 hat.</p>
+   <div class="gc">
+    <div><label for="gR">Note Rechtskunde</label><input id="gR" type="number" step="0.1" min="1" max="5"></div>
+    <div><label for="gP">Note Praxis</label><input id="gP" type="number" step="0.1" min="1" max="5"></div>
+    <div><label for="wR">Gewicht Recht</label><input id="wR" type="number" step="1" min="1" max="9"></div>
+    <div><label for="wP">Gewicht Praxis</label><input id="wP" type="number" step="1" min="1" max="9"></div>
+   </div>
+   <p class="note">Leere Notenfelder werden mit dem Schnitt deiner Simulationen gefüllt.</p>
+  </div>
+  <div class="panel" id="gOut"></div>
+ </div>
+ <h2>Themenkatalog</h2>
+ <p class="mut" style="margin-top:-4px">Schätze jedes Thema ehrlich ein. Die Zahl hinter einem Thema zeigt, wie oft es in deinen Altprotokollen vorkam.</p>
+ <div class="topics" id="topics"></div>
+</div></div></section>
+</main>
+
+<dialog id="dlg"><form method="dialog" id="dlgF" class="stack2"></form></dialog>
+
+<script>
+{
+const TOPICS={recht:[
+["apog","ApoG & Betriebserlaubnis"],["apbetro","Apothekenbetriebsordnung"],["amg","AMG: Zulassung, Abgabe, Haftung"],["amvv","AMVV & Rezeptgültigkeit"],["btm","BtMG / BtMVV"],["tr","T-Rezept & Sonderrezepte"],["sgb","SGB V, Rahmenvertrag, Rabattverträge"],["preis","AMPreisV & Hilfstaxe"],["hwg","HWG & Wettbewerbsrecht"],["mp","Medizinprodukterecht"],["chem","Chemikalien & Gefahrstoffe"],["berufs","Berufsrecht & Kammer"],["tier","Tierarzneimittelrecht (TAMG)"],["ifsg","IfSG & Impfen in der Apotheke"],["arbeit","Arbeits-, Jugend- & Mutterschutz"],["daten","Datenschutz & Schweigepflicht"]],
+praxis:[["sm","Selbstmedikation & Beratung"],["inter","Interaktionen & AMTS"],["rez","Rezeptur & Plausibilität"],["defek","Defektur & Prüfpflichten"],["qms","QMS & Hygiene"],["beliefer","Rezeptbelieferung & Retaxation"],["pdl","Pharmazeutische Dienstleistungen"],["schwanger","Schwangerschaft, Stillzeit, Kinder"],["chron","Chronische Erkrankungen"],["hilfs","Hilfsmittel & Medizinprodukte"],["notfall","Notfälle & Erste Hilfe"],["kh","Krankenhaus- & Heimversorgung"],["onko","Zytostatika & Parenteralia"],["bwl","Betriebswirtschaft & Personal"],["komm","Kommunikation & Gesprächsführung"]]};
+const TN={};for(const p in TOPICS)for(const[t,n]of TOPICS[p])TN[t]={n,p};
+const PN={recht:"Rechtskunde",praxis:"Apothekenpraxis"};
+const B=[
+["b-r1","recht","btm","Wie lange ist ein BtM-Rezept gültig?","Bis zum Ablauf des 7. Tages nach dem Ausstellungsdatum. Danach darf es nicht mehr beliefert werden.","§ 12 BtMVV"],
+["b-r2","recht","btm","Welche Kennbuchstaben kann ein BtM-Rezept tragen?","A – Überschreitung der Höchstmenge oder der Zahl der Betäubungsmittel\nS – Substitution, ergänzt um Z (Überbrückung, z. B. Wochenende) oder T (Take-home)\nN – Notfall-Verschreibung, BtM-Rezept wird nachgereicht\nK – Ausrüstung von Kauffahrteischiffen","§§ 2–8 BtMVV"],
+["b-r3","recht","btm","Was gilt für die Menge pro BtM-Verschreibung (Patientenbedarf)?","Innerhalb von 30 Tagen bis zu zwei der in § 2 aufgeführten Betäubungsmittel, jeweils bis zur festgesetzten Höchstmenge. Abweichungen nur in begründeten Einzelfällen mit Kennzeichnung „A“.","§ 2 BtMVV"],
+["b-r4","recht","btm","Wie lange werden BtM-Rezeptteile und BtM-Bestandsnachweise aufbewahrt?","3 Jahre: Teil I der Verschreibung in der Apotheke; Karteikarten bzw. BtM-Bücher ab der letzten Eintragung.","§§ 12, 13 BtMVV"],
+["b-r5","recht","amvv","Wie lange ist ein Rezept über ein verschreibungspflichtiges AM gültig – privat und zulasten der GKV?","Abgabe bis 3 Monate nach Ausstellung zulässig. Zulasten der GKV nur innerhalb von 28 Tagen, danach höchstens noch als Privatrezept.","AMVV; Arzneimittel-Richtlinie"],
+["b-r6","recht","tr","Was gilt für das T-Rezept (Lenalidomid, Pomalidomid, Thalidomid)?","Gültig bis 6 Tage nach Ausstellung. Höchstens 4 Wochen Bedarf bei Frauen im gebärfähigen Alter, sonst 12 Wochen. Arzt bestätigt Einhaltung der Sicherheitsmaßnahmen und Aushändigung des Informationsmaterials. Apotheke sendet die Durchschriften wöchentlich an das BfArM.","§ 3a AMVV"],
+["b-r7","recht","sgb","Was gilt für ein Entlassrezept?","Belieferung innerhalb von 3 Werktagen (Ausstellungstag zählt mit). Abgabe der kleinsten Packung nach Packungsgrößenverordnung. Rezept trägt den Vermerk Entlassmanagement.","§ 39 Abs. 1a SGB V; Rahmenvertrag Entlassmanagement"],
+["b-r8","recht","apog","Wie groß darf ein Filialverbund sein?","Eine Hauptapotheke plus höchstens drei Filialapotheken, im selben oder in benachbarten Kreisen bzw. kreisfreien Städten. Für jede Filiale wird ein verantwortlicher Apotheker benannt.","§§ 1, 2 ApoG"],
+["b-r9","recht","apog","Was sind Voraussetzungen der Betriebserlaubnis?","Approbation als Apotheker, Zuverlässigkeit, gesundheitliche Eignung und Nachweis geeigneter Räume nach ApBetrO. Persönliche Leitung in eigener Verantwortung.","§ 2 ApoG"],
+["b-r10","recht","apbetro","Was umfasst die Plausibilitätsprüfung einer Rezeptur?","Vor der Herstellung durch einen Apotheker: Dosierung, Applikationsart, Art, Menge und Kompatibilität der Ausgangsstoffe untereinander sowie Haltbarkeit des Produkts. Das Ergebnis wird dokumentiert und vom Apotheker abgezeichnet.","§ 7 Abs. 1b ApBetrO"],
+["b-r11","recht","apbetro","Wie lange wird die Herstellungsdokumentation aufbewahrt?","Mindestens bis 1 Jahr nach Ablauf der Verwendbarkeitsfrist, jedoch nicht weniger als 5 Jahre.","§ 22 ApBetrO"],
+["b-r12","recht","apbetro","Wer darf den Apothekenleiter vertreten und wie lange?","Ein Apotheker; die Vertretung darf insgesamt 3 Monate im Jahr nicht überschreiten. Die Behörde kann Ausnahmen zulassen.","§ 2 Abs. 5 ApBetrO"],
+["b-r13","recht","apbetro","Was tust du bei begründetem Verdacht auf Arzneimittelmissbrauch?","Die Abgabe verweigern. Beratung bleibt möglich, Dokumentation empfehlenswert.","§ 17 Abs. 8 ApBetrO"],
+["b-r14","recht","apbetro","Was gehört auf das Etikett einer Rezeptur?","Name und Anschrift der Apotheke, Inhalt nach Gewicht/Volumen/Stückzahl, Art der Anwendung, Gebrauchsanweisung, Wirkstoffe nach Art und Menge und sonstige Bestandteile nach der Art, Herstellungsdatum, Verwendbarkeitsfrist („verwendbar bis“), ggf. Aufbrauchfrist, Lagerungshinweise, Name des Patienten.","§ 14 ApBetrO"],
+["b-r15","recht","amg","Wo sind Apothekenpflicht und Verschreibungspflicht geregelt?","Apothekenpflicht: §§ 43 ff. AMG (Ausnahmen über die AMVerkRV). Verschreibungspflicht: § 48 AMG in Verbindung mit der AMVV und ihrer Anlage 1.","AMG, AMVV, AMVerkRV"],
+["b-r16","recht","hwg","Darf für verschreibungspflichtige AM bei Laien geworben werden?","Nein. Publikumswerbung für verschreibungspflichtige AM ist verboten; erlaubt nur gegenüber Fachkreisen.","§ 10 HWG"],
+["b-r17","recht","sgb","Wann ist ein Austausch (aut idem) bzw. die Abgabe eines Rabattarzneimittels zulässig?","Gleicher Wirkstoff, identische Wirkstärke, gleiche Packungsgröße, gleiche oder austauschbare Darreichungsform, Zulassung für mindestens ein gleiches Anwendungsgebiet. Kein Austausch bei aut-idem-Kreuz; pharmazeutische Bedenken sind möglich und werden dokumentiert.","§ 129 SGB V; Rahmenvertrag"],
+["b-r18","recht","chem","Was gilt bei der Abgabe giftiger Chemikalien (Anlage 2 ChemVerbotsV)?","Nur durch eine sachkundige Person, kein Selbstbedienungsverkauf, Identität des Erwerbers feststellen, Verwendungszweck erfragen und dokumentieren, Belehrung über Gefahren; keine Abgabe an Personen unter 18 Jahren.","ChemVerbotsV"],
+["b-r19","recht","ifsg","Welche Impfungen dürfen Apotheker durchführen und was ist Voraussetzung?","Grippeschutzimpfungen und COVID-19-Impfungen bei Erwachsenen nach ärztlich durchgeführter Schulung; geeignete Räume. Aktuelle Erweiterungen durch die Apothekenreform prüfen.","§ 20b IfSG; § 132j SGB V"],
+["b-p1","praxis","sm","Paracetamol: Höchstdosis und Packungsgrößen in der Selbstmedikation?","Erwachsene: Einzeldosis 500–1000 mg, max. 4 g pro Tag. Packungen über 10 g Wirkstoff sind verschreibungspflichtig.","AMVV; Fachinformation"],
+["b-p2","praxis","sm","Ibuprofen in der Selbstmedikation – Dosierung?","Erwachsene: bis 400 mg Einzeldosis, maximal 1200 mg pro Tag ohne ärztliche Verordnung, nicht länger als 3–4 Tage ohne Arztrücksprache.","AMVV; Fachinformation"],
+["b-p3","praxis","sm","Grenzen der Selbstmedikation bei Erkältung?","Fieber über 39 °C oder länger als 3 Tage, Atemnot, Brustschmerz, eitriger oder blutiger Auswurf, Beschwerden über 1 Woche, Säuglinge, Immunsupprimierte, starke Ohren- oder Nebenhöhlenschmerzen → Arzt.","Leitlinien Selbstmedikation (BAK)"],
+["b-p4","praxis","schwanger","Analgetika in der Schwangerschaft?","Paracetamol ist Mittel der Wahl. Ibuprofen bis Woche 28 nach Rücksprache möglich, ab dem 3. Trimenon kontraindiziert (vorzeitiger Verschluss des Ductus arteriosus).","Embryotox"],
+["b-p5","praxis","schwanger","Loperamid bei Kindern?","Unter 2 Jahren kontraindiziert; von 2 bis 12 Jahren verschreibungspflichtig; Selbstmedikation ab 12 Jahren. Bei Kindern steht orale Rehydratation im Vordergrund.","AMVV; Fachinformation"],
+["b-p6","praxis","sm","Notfallkontrazeption: Optionen und Zeitfenster?","Levonorgestrel 1,5 mg bis 72 h, Ulipristalacetat 30 mg bis 120 h nach dem Verkehr; so früh wie möglich. Bei Enzyminduktoren: Kupferspirale oder doppelte LNG-Dosis (3 mg). Beide rezeptfrei.","BAK-Leitlinie Notfallkontrazeption"],
+["b-p7","praxis","inter","Simvastatin + Clarithromycin – was passiert?","Starke CYP3A4-Hemmung → stark erhöhte Statinspiegel → Myopathie bis Rhabdomyolyse. Kombination kontraindiziert; Statin pausieren oder Antibiotikum wechseln.","Fachinformation"],
+["b-p8","praxis","inter","Warum ist Johanniskraut interaktionsrelevant?","Induziert CYP3A4 und P-Glykoprotein → Wirkverlust u. a. von oralen Kontrazeptiva, Ciclosporin, Tacrolimus, DOAKs, HIV-Therapeutika.","Fachinformation"],
+["b-p9","praxis","inter","Worauf achtest du bei Methotrexat gegen rheumatoide Arthritis?","Einnahme einmal wöchentlich – Verwechslung mit täglicher Gabe kann tödlich sein. Wochentag festlegen, Folsäure 24–48 h nach MTX, Blutbildkontrollen.","AMK-Hinweise"],
+["b-p10","praxis","rez","Beispiel für eine typische Inkompatibilität in der Rezeptur?","Kationische Wirkstoffe (z. B. Chlorhexidin, Ethacridinlactat) mit anionischen Emulgatoren wie Natriumcetylstearylsulfat (z. B. Wasserhaltige hydrophile Salbe DAB) → Ausfällung, Wirkverlust. Ausweg: nichtionische Grundlage wie Basiscreme DAC.","NRF / DAC"],
+["b-p11","praxis","defek","Was ist Defektur und wo liegt die Grenze?","Herstellung im Voraus im Rahmen des üblichen Apothekenbetriebs, bis zu 100 abgabefertige Packungen pro Tag, ohne Zulassungspflicht. Herstellungsanweisung und -protokoll, Prüfung nach § 8 ApBetrO.","§ 21 Abs. 2 Nr. 1 AMG; § 8 ApBetrO"],
+["b-p12","praxis","defek","Was muss bei Ausgangsstoffen geprüft werden?","Mindestens die Identität. Liegt ein gültiges Prüfzertifikat vor, kann sich die Prüfung darauf stützen. Prüfung wird dokumentiert und abgezeichnet.","§ 11 ApBetrO"],
+["b-p13","praxis","defek","Wie werden Fertigarzneimittel in der Apotheke geprüft?","Stichprobenweise, mindestens Sinnesprüfung (Verpackung, Kennzeichnung, Packungsbeilage, Aussehen). Dokumentation.","§ 12 ApBetrO"],
+["b-p14","praxis","pdl","Welche pharmazeutischen Dienstleistungen gibt es?","Erweiterte Medikationsberatung bei Polymedikation (ab 5 systemischen Dauerarzneimitteln), Betreuung nach Organtransplantation, Betreuung bei oraler Antitumortherapie, standardisierte Risikoerfassung hoher Blutdruck, Inhalationstechnik-Schulung.","§ 129 Abs. 5e SGB V; Schiedsstellen-Vereinbarung"],
+["b-p15","praxis","chron","Inhalationstechnik: Pulverinhalator vs. Dosieraerosol?","Pulverinhalator: ausatmen (nicht ins Gerät), dann rasch und kräftig einatmen. Dosieraerosol: schütteln, langsam und tief einatmen, Auslösen synchron oder mit Spacer, Luft 5–10 s anhalten. Nach Kortikoid Mund spülen oder vor dem Essen inhalieren.","Leitfaden Inhalation (ABDA)"],
+["b-p16","praxis","chron","Wie wird Insulin gelagert?","Vorrat im Kühlschrank bei 2–8 °C, nicht einfrieren. Der angebrochene Pen bei Raumtemperatur bis etwa 4 Wochen (je nach Präparat).","Fachinformation"],
+["b-p17","praxis","notfall","Hypoglykämie – Zeichen und Sofortmaßnahme?","Zittern, Schwitzen, Heißhunger, Herzklopfen, Verwirrtheit. Bei Bewusstsein 15–20 g schnell wirksame Kohlenhydrate (Traubenzucker, Saft), nach 15 min erneut messen. Bewusstlos: keine orale Gabe, Notruf 112, Glucagon falls vorhanden.","DDG-Leitlinie"],
+["b-p18","praxis","hilfs","Brauchen Apotheken eine Präqualifizierung für Hilfsmittel?","Für apothekenübliche Hilfsmittel sind Apotheken seit dem ALBVVG von der Präqualifizierung befreit; für andere Hilfsmittel und Versorgungsbereiche bleibt sie nötig. Hilfsmittelverträge der Kassen beachten.","§ 126 SGB V"],
+["b-p19","praxis","beliefer","Typische Retaxgründe bei GKV-Rezepten?","Fehlende oder falsche Pflichtangaben (Arzt, Datum, Unterschrift, Dosierung bei Rx), Rabattvertrag nicht beachtet ohne Sonder-PZN, Überschreitung der Belieferungsfrist, falsche Packungsgröße, BtM-Formfehler.","Rahmenvertrag § 129 SGB V"],
+["b-p20","praxis","beliefer","Was muss bei Rx-Rezepten zur Dosierung stehen?","Eine Dosierungsangabe oder der Hinweis auf einen vorliegenden Medikationsplan bzw. eine schriftliche Dosierungsanweisung (z. B. „Dj“). Fehlt sie, kann die Apotheke nach Rücksprache ergänzen.","§ 2 Abs. 1 Nr. 4 AMVV"]
+].map(([id,part,topic,q,a,src])=>({id,part,topic,q,a,src,builtin:1}));
+
+const pad=n=>String(n).padStart(2,"0");
+const dstr=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const today=()=>dstr(new Date());
+const pD=s=>{const[a,b,c]=s.split("-").map(Number);return new Date(a,b-1,c)};
+const addD=(s,n)=>{const d=pD(s);d.setDate(d.getDate()+n);return dstr(d)};
+const diff=(a,b)=>Math.round((pD(b)-pD(a))/864e5);
+const fmt=s=>{const d=pD(s);return `${d.getDate()}. ${["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"][d.getMonth()]}`};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=s=>document.querySelector(s);
+const uidGen=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+
+const LS="stex3-v1";
+let S={settings:{exam:"2027-05-15",wR:1,wP:2,newPerDay:12},cards:{},srs:{},topics:{},protos:{},sims:{},log:{}};
+try{const v=JSON.parse(localStorage.getItem(LS)||"null");if(v)for(const k in S)if(v[k])S[k]=v[k]}catch(e){}
+const lsSave=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
+let db=null,base="";const chain={};
+const setSync=t=>{$("#sync").textContent=t};
+function put(col,id,val){lsSave();if(!db)return;const k=col+"/"+id;chain[k]=(chain[k]||Promise.resolve()).then(()=>{const r=db.collection(base+col).doc(id);return val==null?r.delete():r.set(JSON.parse(JSON.stringify(val)))}).then(()=>setSync("Gespeichert")).catch(()=>setSync("Speichern fehlgeschlagen – lokal gesichert"))}
+const putMeta=k=>put("meta",k,{v:S[k]});
+const COLS=["cards","srs","protos","sims"];
+
+const allCards=()=>{const m={};for(const c of B)m[c.id]=c;for(const id in S.cards){const c=S.cards[id];if(c.deleted)delete m[id];else m[id]=Object.assign({},m[id]||{},c,{id})}return Object.values(m)};
+
+/* ---------- spaced repetition ---------- */
+function daysLeft(){return diff(today(),S.settings.exam)}
+function grade(id,g){const t=today();const r=Object.assign({ivl:0,ease:2.5,reps:0,lapses:0},S.srs[id]);const isNew=!S.srs[id];
+ if(g===0){r.reps=0;r.lapses++;r.ivl=0;r.ease=Math.max(1.3,r.ease-.2)}
+ else{if(r.reps===0)r.ivl=[0,1,1,3][g];else if(r.reps===1)r.ivl=[0,3,4,6][g];else r.ivl=Math.round(r.ivl*[0,1.2,r.ease,r.ease*1.3][g]);r.ease=Math.max(1.3,r.ease+[0,-.15,0,.15][g]);r.reps++;
+  const cap=Math.max(1,daysLeft()-3);r.ivl=Math.min(Math.max(1,r.ivl),cap)}
+ r.due=addD(t,r.ivl);r.last=t;S.srs[id]=r;put("srs",id,r);
+ const L=S.log[t]||{r:0,n:0};L.r++;if(isNew)L.n++;S.log[t]=L;putMeta("log")}
+function stats(p){const cs=allCards().filter(c=>c.part===p),t=today();let m=0,seen=0,due=0;
+ for(const c of cs){const r=S.srs[c.id];if(!r)continue;seen++;m+=Math.min(1,r.ivl/21);if(r.due<=t)due++}
+ const tops=TOPICS[p];const ts=tops.reduce((a,[id])=>a+(S.topics[id]||0),0)/(tops.length*3);
+ const sims=Object.values(S.sims).filter(s=>s.part===p&&s.grade);const simAvg=sims.length?sims.reduce((a,s)=>a+s.grade,0)/sims.length:null;
+ return{n:cs.length,seen,due,nw:cs.length-seen,cardS:cs.length?m/cs.length:0,ts,ready:Math.round(100*(.5*(cs.length?m/cs.length:0)+.5*ts)),simAvg,simN:sims.length}}
+
+/* ---------- plan ---------- */
+function phases(){const ex=S.settings.exam,p5=addD(ex,-14);return[
+ {k:"r",n:"Fundament Recht",a:"2026-12-08",b:"2027-01-06",d:"Systematik der Gesetze aufbauen und PBU-1-Unterlagen einpflegen.",t:[["recht","Je Lerntag ein Gesetz: ApoG, ApBetrO, AMG, AMVV, BtMG/BtMVV – Aufbau, Zweck, Kernparagrafen"],["","PBU-1-Unterlagen unter „Unterlagen“ einlesen und Karten übernehmen"],["recht","Themen im Katalog ehrlich einschätzen, damit die Schwächen sichtbar werden"],["praxis","Nebenbei 10 Praxis-Karten am Tag, damit nichts kalt wird"]]},
+ {k:"p",n:"Praxis aufbauen",a:"2027-01-07",b:"2027-02-28",d:"Beratung, Rezeptur, Rezeptbelieferung und pDL systematisch durchgehen.",t:[["praxis","Selbstmedikation nach Indikationen: Erkältung, Schmerz, Magen-Darm, Haut, Allergie"],["praxis","Rezeptur: Plausibilitätsprüfung an 5 echten Beispielen üben"],["","Altprotokolle einlesen, sobald du sie hast – die Häufigkeiten steuern die Prioritäten"],["recht","Recht wöchentlich wiederholen: fällige Karten nie liegen lassen"]]},
+ {k:"m",n:"PBU 2",a:"2027-03-01",b:"2027-03-31",d:"Zweiten Begleitunterricht direkt einarbeiten und Lücken schließen.",t:[["","Nach jedem PBU-Tag die Unterlagen einlesen und Karten übernehmen"],["","Erste Prüfungssimulation je Teil – als Standortbestimmung"],["","Themen mit „unsicher“ gezielt nacharbeiten"]]},
+ {k:"s",n:"Protokolle & Simulation",a:"2027-04-01",b:p5,d:"Prüfungsformat trainieren, schwächeren Teil priorisieren.",t:[["","Drei Simulationen pro Woche, abwechselnd Recht und Praxis"],["","Altprotokolle themenweise durcharbeiten: meistgefragte Themen zuerst"],["","Lücken aus jeder Simulation sofort als Karten übernehmen"]]},
+ {k:"e",n:"Endspurt",a:addD(p5,1),b:ex,d:"Nur noch Wiederholen und Prüfen. Den Termin bekommst du 1–2 Wochen vorher – dann Datum oben eintragen.",t:[["","Täglich alle fälligen Karten, keine neuen Themen mehr"],["","Täglich eine kurze Simulation im schwächeren Teil"],["","Gesetzestexte griffbereit, Kernparagrafen laut erklären"]]}]}
+
+function renderTL(){const a="2026-12-01",win=["2027-05-15","2027-06-30"];const end=S.settings.exam>win[1]?addD(S.settings.exam,7):"2027-07-01";const tot=diff(a,end);const pos=s=>Math.max(0,Math.min(100,diff(a,s)/tot*100));const t=today();
+ $("#track").innerHTML=phases().map(f=>`<div class="ph ${f.k}${t>=f.a&&t<=f.b?" cur":""}" style="left:${pos(f.a)}%;width:${pos(addD(f.b,1))-pos(f.a)}%" title="${esc(f.n)}">${esc(f.n)}<small>${fmt(f.a)} – ${fmt(f.b)}</small></div>`).join("")+`<div class="win" style="left:${pos(addD(S.settings.exam,1))}%;width:${Math.max(0,pos(win[1])-pos(addD(S.settings.exam,1)))}%"></div><div class="now" style="left:${pos(t)}%"></div>`;
+ let ms="";for(let d=pD(a);dstr(d)<end;d.setMonth(d.getMonth()+1)){const s=dstr(d);ms+=`<span style="left:${pos(addD(s,14))}%">${["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"][d.getMonth()]}</span>`}
+ $("#months").innerHTML=ms;
+ const p=pos(t);$("#marks").innerHTML=`<span class="${p<12?"st":""}" style="left:${p}%"><b>Heute</b></span><span class="mid" style="left:${pos("2027-03-15")}%">PBU 2</span><span class="mid" style="left:${pos(addD(S.settings.exam,-14))}%">Termin kommt</span><span class="end" style="left:${pos(win[1])}%">Prüfungsfenster bis 30. Jun</span>`}
+
+function vessel(p,v){const h=150,y=10+h*(1-v/100);return`<svg viewBox="0 0 72 170" aria-hidden="true"><defs><clipPath id="cl${p}"><path d="M14 8h44v150a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z"/></clipPath></defs>
+ <rect class="fill" clip-path="url(#cl${p})" x="0" y="${y}" width="72" height="170" fill="var(--${p[0]})" opacity=".9" style="transition:y .6s"/>
+ <path d="M14 8h44v150a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z" fill="none" stroke="var(--ink)" stroke-width="2"/><path d="M8 8h56" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+ ${[1,2,3,4,5,6,7,8,9].map(i=>`<path d="M14 ${10+i*15}h${i%5?8:14}" stroke="var(--ink)" stroke-width="1.2"/>`).join("")}
+ <path d="M10 ${10+h*.3}h52" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 3"/></svg>`}
+
+function renderHeute(){renderTL();const R=stats("recht"),P=stats("praxis");
+ $("#vessels").innerHTML=[["recht",R],["praxis",P]].map(([p,s])=>`<div class="vs ${p[0]}">${vessel(p,s.ready)}<div><h3>${PN[p]}</h3><div class="big">${s.ready} %</div><dl><dt>Fällig</dt><dd>${s.due}</dd><dt>Neu</dt><dd>${s.nw} von ${s.n}</dd><dt>Simulationen</dt><dd>${s.simN?`Ø ${s.simAvg.toFixed(1).replace(".",",")} (${s.simN})`:"–"}</dd></dl></div></div>`).join("");
+ const t=today(),ph=phases().find(f=>t>=f.a&&t<=f.b)||phases()[0];
+ $("#phT").textContent=`Phase: ${ph.n}`;$("#phD").textContent=`${fmt(ph.a)} – ${fmt(ph.b)}. ${ph.d}`;
+ const weak=R.ready<=P.ready?"recht":"praxis";const L=S.log[t]||{r:0,n:0};const newLeft=Math.max(0,S.settings.newPerDay-L.n);
+ const items=[[weak,`Schwächerer Teil ist ${PN[weak]} (${Math.min(R.ready,P.ready)} %). Plane heute dort den größeren Block ein – durchfallen kann man in jedem Teil einzeln.`,""],
+  ["",`${R.due+P.due} Karten fällig, bis zu ${newLeft} neue`,`<a class="btn" href="#karten" data-act="golearn" style="text-decoration:none;display:inline-flex;align-items:center">Lernen</a>`],
+  ...ph.t.map(([p,x])=>[p,x,""]),
+  ["",`Heute schon ${L.r} Wiederholungen`,""]];
+ if(!Object.keys(S.protos).some(k=>S.protos[k].type==="proto"))items.splice(2,0,["","Noch keine Altprotokolle eingelesen",`<a class="btn" href="#material" style="text-decoration:none;display:inline-flex;align-items:center">Einlesen</a>`]);
+ $("#todo").innerHTML=items.map(([p,x,b])=>`<li><span class="dot ${p?p[0]:""}"></span><span>${esc(x)}</span><span>${b}</span></li>`).join("");
+ let hm="",tot=0,days=0;const start=addD(t,-83-((pD(t).getDay()+6)%7));for(let i=0;i<=diff(start,t);i++){const d=addD(start,i),n=(S.log[d]||{}).r||0;tot+=n;if(n)days++;hm+=`<i class="${n?n<15?"l1":n<40?"l2":"l3":""}" title="${fmt(d)}: ${n}"></i>`}
+ $("#hm").innerHTML=hm;$("#hmN").textContent=`${days} Lerntage, ${tot} Wiederholungen in den letzten 12 Wochen.`}
+
+/* ---------- cards ---------- */
+let queue=[],cur=null,shown=false;
+function topicOpts(sel,part,all){const ps=part?[part]:["recht","praxis"];sel.innerHTML=(all?`<option value="">${esc(all)}</option>`:"")+ps.map(p=>`<optgroup label="${PN[p]}">${TOPICS[p].map(([id,n])=>`<option value="${id}">${esc(n)}</option>`).join("")}</optgroup>`).join("")}
+function filtered(){const p=$("#kPart").value,t=$("#kTopic").value;return allCards().filter(c=>(!p||c.part===p)&&(!t||c.topic===t))}
+function buildQueue(){const t=today(),cs=filtered();const due=cs.filter(c=>S.srs[c.id]&&S.srs[c.id].due<=t).sort((a,b)=>S.srs[a.id].due<S.srs[b.id].due?-1:1);
+ const L=S.log[t]||{n:0};const nl=Math.max(0,S.settings.newPerDay-L.n);const R=stats("recht").ready,P=stats("praxis").ready;const weak=R<=P?"recht":"praxis";
+ const nw=cs.filter(c=>!S.srs[c.id]).sort((a,b)=>(b.part===weak)-(a.part===weak)).slice(0,nl);queue=[...due,...nw];next()}
+function next(){cur=queue.shift()||null;shown=false;renderLearn()}
+function renderLearn(){const el=$("#learn");if(!cur){el.innerHTML=queue===null?"":`<div class="empty">Keine fälligen Karten in dieser Auswahl. Morgen geht es weiter – oder wähle ein anderes Thema.</div>`;return}
+ const r=S.srs[cur.id];const iv=g=>{if(!r||r.reps===0)return[ "heute","1 T","1 T","3 T"][g];if(g===0)return"heute";const e=r.ease;return Math.round(r.reps===1?[0,3,4,6][g]:r.ivl*[0,1.2,e,e*1.3][g])+" T"};
+ el.innerHTML=`<div class="card ${cur.part[0]}"><div class="hd"><span>${PN[cur.part]} · ${esc((TN[cur.topic]||{}).n||"")}</span><span>${queue.length+1} übrig</span></div><div class="q" id="cq"></div>${shown?`<div class="a" id="ca"></div><div class="src" id="cs"></div><div class="grades">${["Nochmal","Schwer","Gut","Leicht"].map((n,i)=>`<button data-act="g" data-g="${i}">${n}<small>${iv(i)} · Taste ${i+1}</small></button>`).join("")}</div>`:`<div class="reveal"><button class="pri" data-act="show">Antwort zeigen (Leertaste)</button></div>`}</div>`;
+ $("#cq").textContent=cur.q;if(shown){$("#ca").textContent=cur.a;$("#cs").textContent=cur.src?"Quelle: "+cur.src:""}}
+function renderList(){const q=$("#kSearch").value.toLowerCase();const cs=filtered().filter(c=>!q||(c.q+c.a+(c.src||"")).toLowerCase().includes(q));$("#kCount").textContent=`(${cs.length})`;
+ $("#clist").innerHTML=cs.slice(0,200).map(c=>{const r=S.srs[c.id];return`<li><span class="bar ${c.part==="praxis"?"p":""}"></span><span><b>${esc(c.q)}</b><br><span class="small mut">${esc((TN[c.topic]||{}).n||"")} · ${r?`fällig ${fmt(r.due)}, Intervall ${r.ivl} T`:"neu"}${c.src?" · "+esc(c.src):""}</span></span><span class="row" style="gap:4px"><button data-act="edit" data-id="${esc(c.id)}">Bearbeiten</button></span></li>`}).join("")||`<li><span></span><span class="mut">Keine Karten gefunden.</span></li>`}
+function cardDialog(c){const f=$("#dlgF");const isNew=!c;c=c||{part:$("#kPart").value||"recht",topic:"",q:"",a:"",src:""};
+ f.innerHTML=`<h2>${isNew?"Neue Karte":"Karte bearbeiten"}</h2><div class="row"><div><label for="dP">Teil</label><select id="dP"><option value="recht">Rechtskunde</option><option value="praxis">Apothekenpraxis</option></select></div><div><label for="dT">Thema</label><select id="dT"></select></div></div><div><label for="dQ">Frage</label><textarea id="dQ" style="min-height:80px"></textarea></div><div><label for="dA">Antwort</label><textarea id="dA"></textarea></div><div><label for="dS">Quelle / Norm</label><input id="dS"></div><div class="row"><button class="pri" value="save">Speichern</button>${isNew?"":`<button value="del">Löschen</button><button value="reset">Lernstand zurücksetzen</button>`}<button value="cancel">Abbrechen</button></div>`;
+ $("#dP").value=c.part;topicOpts($("#dT"),c.part);if(c.topic)$("#dT").value=c.topic;$("#dQ").value=c.q;$("#dA").value=c.a;$("#dS").value=c.src||"";
+ $("#dP").onchange=()=>topicOpts($("#dT"),$("#dP").value);
+ const d=$("#dlg");d.onclose=()=>{const v=d.returnValue;if(v==="save"){const q=$("#dQ").value.trim();if(!q)return;const id=c.id||uidGen("u-");const nc={part:$("#dP").value,topic:$("#dT").value,q,a:$("#dA").value.trim(),src:$("#dS").value.trim()};S.cards[id]=nc;put("cards",id,nc)}
+  else if(v==="del"){if(c.builtin){S.cards[c.id]={deleted:true};put("cards",c.id,S.cards[c.id])}else{delete S.cards[c.id];put("cards",c.id,null)}delete S.srs[c.id];put("srs",c.id,null)}
+  else if(v==="reset"){delete S.srs[c.id];put("srs",c.id,null)}
+  render()};d.returnValue="";d.showModal()}
+
+/* ---------- AI ---------- */
+let sample,dict=null,simPart="recht",chat=[],busy=false,ctrl=null;
+const cl=window.claude&&window.claude.use?window.claude:null;
+function aiState(){const ok=!!sample;$("#simBtn").disabled=!ok||busy;$("#mRun").disabled=!ok||busy;$("#aiNote").textContent=sample===undefined?"KI-Funktionen werden geladen …":ok?"Claude ist bereit. Beim ersten Start wirst du einmal um Zustimmung gebeten.":"KI-Funktionen sind in dieser Ansicht nicht verfügbar. Karten, Plan und Themen funktionieren trotzdem."}
+const topicList=p=>TOPICS[p].map(([id,n])=>`${id} = ${n}`).join("; ");
+function protoHints(p){const qs=[];for(const k in S.protos)for(const q of S.protos[k].qs||[])if(q.teil===p)qs.push(q.frage);qs.sort(()=>Math.random()-.5);return qs.slice(0,14)}
+function simPrompt(){const t=$("#sTopic").value,n=+$("#sLen").value,st=$("#sStyle").value;const hints=protoHints(simPart);
+ return`Du bist Prüfer:in im mündlichen Dritten Abschnitt der Pharmazeutischen Prüfung in Deutschland. Prüfungsfach: ${PN[simPart]==="Rechtskunde"?"Spezielle Rechtsgebiete für Apotheker (Rechtskunde)":"Pharmazeutische Praxis"}.
+Schwerpunkt: ${t?TN[t].n:"gemischt, so breit wie in einer echten Prüfung"}. Stil: ${st}.
+Regeln:
+- Stelle immer genau EINE kurze Frage, wie mündlich gesprochen. Gern Fallbeispiele aus dem Apothekenalltag (Kunde am HV-Tisch, Rezept liegt vor, Rezeptur soll hergestellt werden).
+- Nach jeder Antwort: in 1–3 Sätzen sagen, was richtig war und was fehlte, ggf. die Rechtsgrundlage nennen – nur Paragrafen, bei denen du dir sicher bist. Dann die nächste Frage, oft als Nachfrage.
+- Nach insgesamt ${n} Fragen keine weitere Frage stellen, sondern nur „Ende der Prüfung.“ schreiben.
+- Deutsch, Sie-Form, keine Aufzählungszeichen, keine Überschriften.
+${hints.length?"So wurde in Altprotokollen gefragt (als Anregung, nicht wörtlich abarbeiten):\n- "+hints.join("\n- "):""}`}
+function renderChat(){const el=$("#chat");el.innerHTML=chat.length?chat.map((m,i)=>`<div class="msg ${m.role==="user"?"us":"as"}" data-i="${i}"></div>`).join(""):`<div class="empty">Wähle Teil und Schwerpunkt und starte.</div>`;
+ el.querySelectorAll(".msg").forEach(d=>{d.textContent=chat[+d.dataset.i].text||"…"});el.scrollTop=el.scrollHeight;
+ $("#sendBtn").disabled=busy||!chat.length;$("#endBtn").disabled=busy||chat.length<3}
+async function ask(){busy=true;aiState();chat.push({role:"assistant",text:""});renderChat();const msgs=[{role:"user",content:simPrompt()+"\n\nBeginne mit einer kurzen Begrüßung und der ersten Frage."},...chat.slice(0,-1).map(m=>({role:m.role,content:m.text}))];
+ const merged=[];for(const m of msgs){if(merged.length&&merged[merged.length-1].role===m.role)merged[merged.length-1].content+="\n\n"+m.content;else merged.push({...m})}
+ ctrl=new AbortController();const last=chat[chat.length-1];
+ try{const r=await sample(merged,{cache:false,signal:ctrl.signal,onText:({text})=>{last.text=text;const b=$("#chat").lastElementChild;if(b)b.textContent=text;$("#chat").scrollTop=1e9}});last.text=r.text}
+ catch(e){last.text=e&&e.code==="not_granted"?"Zugriff auf Claude wurde nicht erlaubt.":e&&e.code==="rate_limited"?"Gerade zu viele Anfragen – bitte in einer Minute erneut senden.":"Fehler bei der Anfrage. Bitte erneut senden.";if(e&&e.code==="not_granted"){sample=null}}
+ busy=false;aiState();renderChat();if(/Ende der Prüfung/i.test(last.text))evaluate()}
+async function evaluate(){if(busy||!sample)return;busy=true;aiState();renderChat();$("#eval").innerHTML=`<p class="note"><span class="spin"></span> Claude bewertet die Prüfung …</p>`;
+ const tr=chat.map(m=>(m.role==="user"?"Kandidat: ":"Prüfer: ")+m.text).join("\n\n");
+ try{const v=await sample.json(`Bewerte diese mündliche Prüfung im Fach ${PN[simPart]} (3. Abschnitt Pharmazie) nach deutschem Notensystem (1,0 sehr gut bis 5,0 nicht ausreichend; bestanden ab 4,0). Sei realistisch wie eine echte Kommission.
+Gib JSON zurück: {"note": Zahl (1.0,1.3,1.7,2.0,2.3,2.7,3.0,3.3,3.7,4.0 oder 5.0), "fazit": "2-3 Sätze", "staerken": ["..."], "luecken": [{"frage": "Karteikartenfrage", "antwort": "korrekte, knappe Antwort mit Rechtsgrundlage falls sicher", "thema": "eine ID aus: ${topicList(simPart)}"}]}
+Nimm 3-8 Lücken auf, nur echte Wissenslücken aus dem Gespräch.
+
+Gespräch:
+${tr}`,{modelTier:"default"});
+  const id=uidGen("s-");const s={part:simPart,date:today(),topic:$("#sTopic").value,grade:+v.note||null,fazit:String(v.fazit||""),staerken:(v.staerken||[]).map(String),luecken:(v.luecken||[]).map(l=>({frage:String(l.frage||""),antwort:String(l.antwort||""),thema:TN[l.thema]?l.thema:TOPICS[simPart][0][0]}))};
+  S.sims[id]=s;put("sims",id,s);showEval(id)}
+ catch(e){$("#eval").innerHTML=`<p class="note">Bewertung fehlgeschlagen. <button data-act="simend">Erneut versuchen</button></p>`}
+ busy=false;aiState();renderChat();renderSims()}
+function showEval(id){const s=S.sims[id];if(!s)return;const g=s.grade;$("#eval").innerHTML=`<div style="margin-top:16px;border-top:1px solid var(--line);padding-top:16px"><div class="res ${g&&g<=4?"ok":"bad"}">${g?g.toFixed(1).replace(".",","):"–"}</div><p id="eF"></p><p class="small"><b>Stärken:</b> <span id="eS"></span></p><h3>Lücken</h3><ul class="clist" id="eL"></ul><button class="pri" data-act="gaps" data-id="${esc(id)}">Lücken als Karten übernehmen</button></div>`;
+ $("#eF").textContent=s.fazit;$("#eS").textContent=s.staerken.join(" · ")||"–";$("#eL").innerHTML=s.luecken.map((l,i)=>`<li><span class="bar ${s.part==="praxis"?"p":""}"></span><span data-i="${i}"><b></b><br><span class="small"></span></span><span></span></li>`).join("");
+ $("#eL").querySelectorAll("[data-i]").forEach(el=>{const l=s.luecken[+el.dataset.i];el.querySelector("b").textContent=l.frage;el.querySelector(".small").textContent=l.antwort})}
+function renderSims(){const ss=Object.entries(S.sims).sort((a,b)=>a[1].date<b[1].date?1:-1);$("#simlist").innerHTML=ss.map(([id,s])=>`<li><span class="bar ${s.part==="praxis"?"p":""}"></span><span><b>${PN[s.part]}${s.topic&&TN[s.topic]?" · "+esc(TN[s.topic].n):""}</b><br><span class="small mut">${fmt(s.date)} · ${s.luecken.length} Lücken</span></span><span class="row" style="gap:6px"><b style="font-size:20px">${s.grade?s.grade.toFixed(1).replace(".",","):"–"}</b><button data-act="sview" data-id="${esc(id)}">Ansehen</button></span></li>`).join("")||`<li><span></span><span class="mut small">Noch keine Simulation.</span></li>`}
+
+/* ---------- material ---------- */
+let mImg=null,mPrev=null;
+async function readPdf(file){$("#mStat").innerHTML=`<span class="spin"></span> PDF wird gelesen …`;
+ if(!window.pdfjsLib){await new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";s.onload=ok;s.onerror=no;document.head.appendChild(s)});window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"}
+ const pdf=await window.pdfjsLib.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise;let out="";
+ for(let i=1;i<=pdf.numPages;i++){const c=await pdf.getPage(i).then(p=>p.getTextContent());out+=c.items.map(x=>x.str).join(" ")+"\n\n";$("#mStat").textContent=`PDF: Seite ${i} von ${pdf.numPages}`}
+ return out}
+async function onFile(){const f=$("#mFile").files[0];mImg=null;if(!f)return;if(!$("#mTitle").value)$("#mTitle").value=f.name.replace(/\.[^.]+$/,"");
+ try{if(f.type.startsWith("image/")){mImg=f;$("#mStat").textContent="Foto wird beim Auswerten von Claude gelesen.";return}
+  const t=f.type==="application/pdf"||/\.pdf$/i.test(f.name)?await readPdf(f):await f.text();$("#mText").value=t;$("#mStat").textContent=`${t.length.toLocaleString("de-DE")} Zeichen eingelesen.`+(t.trim().length<50?" Kaum Text gefunden – evtl. ein Scan: dann Seiten als Foto hochladen.":"")}
+ catch(e){$("#mStat").textContent="Datei konnte nicht gelesen werden. Kopiere den Text und füge ihn unten ein."}}
+function mPrompt(type,part,n){const parts=part==="beide"?"recht oder praxis":part;return`Du hilfst bei der Vorbereitung auf das mündliche 3. Staatsexamen Pharmazie (Teile: Rechtskunde = recht, Apothekenpraxis = praxis).
+Material-Art: ${type==="proto"?"Altprotokoll einer mündlichen Prüfung":type==="pbu"?"Unterlagen aus dem Pharmazeutischen Begleitunterricht":"eigene Notizen"}.
+Erzeuge bis zu ${n} Karteikarten aus dem Material: prüfungsrelevante Fragen, wie sie mündlich gestellt werden, mit knappen, korrekten Antworten. Nenne Rechtsgrundlagen nur, wenn sie im Material stehen oder du sicher bist.
+${type==="proto"?"Liste außerdem JEDE im Protokoll gestellte Prüfungsfrage einzeln unter \"fragen\" auf (sinngemäß, kurz).":"\"fragen\" bleibt leer."}
+Teil je Karte: ${parts}. Thema-IDs Recht: ${topicList("recht")}. Thema-IDs Praxis: ${topicList("praxis")}.
+Antworte nur mit JSON: {"karten":[{"frage":"","antwort":"","teil":"recht|praxis","thema":"id","quelle":""}],"fragen":[{"frage":"","teil":"recht|praxis","thema":"id"}]}`}
+function clean(x,part){const teil=x.teil==="praxis"||x.teil==="recht"?x.teil:part==="beide"?(TN[x.thema]||{}).p||"praxis":part;const thema=TN[x.thema]&&TN[x.thema].p===teil?x.thema:TOPICS[teil][0][0];return{teil,thema}}
+async function mRun(){if(busy||!sample)return;const type=$("#mType").value,part=$("#mPart").value,n=+$("#mN").value,title=$("#mTitle").value.trim()||"Ohne Titel",text=$("#mText").value.trim();
+ if(!text&&!mImg){$("#mStat").textContent="Bitte Text einfügen oder eine Datei wählen.";return}
+ busy=true;aiState();const chunks=[];for(let i=0;i<text.length&&chunks.length<8;i+=11000)chunks.push(text.slice(i,i+11000));const K=[],Q=[];
+ try{if(mImg){const lim=await sample.limits();if(!lim||!lim.images)throw{code:"noimg"};$("#mStat").innerHTML=`<span class="spin"></span> Claude liest das Foto …`;const v=await sample.json(mPrompt(type,part,n)+"\n\nDas Material ist das angehängte Foto.",{images:[mImg],modelTier:"default"});K.push(...(v.karten||[]));Q.push(...(v.fragen||[]))}
+  for(let i=0;i<chunks.length;i++){$("#mStat").innerHTML=`<span class="spin"></span> Abschnitt ${i+1} von ${chunks.length} …`;const v=await sample.json(mPrompt(type,part,n)+"\n\nMaterial:\n"+chunks[i],{modelTier:"default"});K.push(...(v.karten||[]));Q.push(...(v.fragen||[]))}
+  mPrev={type,part,title,text:text.slice(0,20000),karten:K.filter(k=>k&&k.frage).map(k=>({q:String(k.frage),a:String(k.antwort||""),src:String(k.quelle||title),...clean(k,part)})),fragen:Q.filter(q=>q&&q.frage).map(q=>({frage:String(q.frage),...clean(q,part)}))};
+  $("#mStat").textContent=`${mPrev.karten.length} Karten${type==="proto"?` und ${mPrev.fragen.length} Prüfungsfragen`:""} gefunden.`+(text.length>88000?" Nur die ersten 88.000 Zeichen wurden ausgewertet – den Rest separat einlesen.":"");renderPrev()}
+ catch(e){$("#mStat").textContent=e&&e.code==="noimg"?"Fotos werden hier nicht unterstützt – bitte Text abtippen oder als PDF mit Text hochladen.":e&&e.code==="rate_limited"?"Zu viele Anfragen – bitte kurz warten.":"Auswertung fehlgeschlagen. Bitte erneut versuchen."}
+ busy=false;aiState()}
+function renderPrev(){const el=$("#mPrev");if(!mPrev){el.innerHTML="";return}
+ el.innerHTML=`<h3 style="margin-top:20px">Vorschau – Karten auswählen</h3><ul class="clist">${mPrev.karten.map((k,i)=>`<li><input type="checkbox" checked data-k="${i}" aria-label="Karte übernehmen" style="width:20px;min-height:20px;margin-top:4px"><span data-t="${i}"><b></b><br><span class="small"></span><br><span class="pill ${k.teil[0]}">${esc(TN[k.thema].n)}</span></span><span></span></li>`).join("")}</ul><div class="row" style="margin-top:10px"><button class="pri" data-act="msave">Übernehmen &amp; speichern</button><button data-act="mdrop">Verwerfen</button></div>`;
+ el.querySelectorAll("[data-t]").forEach(s=>{const k=mPrev.karten[+s.dataset.t];s.querySelector("b").textContent=k.q;s.querySelectorAll(".small")[0].textContent=k.a})}
+function mSave(){const id=uidGen("m-");let n=0;document.querySelectorAll("#mPrev [data-k]").forEach(cb=>{if(!cb.checked)return;const k=mPrev.karten[+cb.dataset.k];const cid=uidGen("u-");S.cards[cid]={part:k.teil,topic:k.thema,q:k.q,a:k.a,src:k.src,from:id};put("cards",cid,S.cards[cid]);n++});
+ S.protos[id]={type:mPrev.type,part:mPrev.part,title:mPrev.title,date:today(),qs:mPrev.fragen.map(q=>({frage:q.frage,teil:q.teil,thema:q.thema})),nCards:n,text:mPrev.text};put("protos",id,S.protos[id]);
+ mPrev=null;$("#mText").value="";$("#mTitle").value="";$("#mFile").value="";mImg=null;$("#mStat").textContent=`${n} Karten übernommen.`;render()}
+function renderMat(){const cnt={};let tot=0;for(const k in S.protos)for(const q of S.protos[k].qs||[]){cnt[q.thema]=(cnt[q.thema]||0)+1;tot++}
+ const rows=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,14);const mx=rows.length?rows[0][1]:1;
+ $("#freq").innerHTML=rows.length?`<p class="note" style="margin-top:-6px">${tot} Fragen aus ${Object.values(S.protos).filter(p=>p.type==="proto").length} Protokollen</p><div class="freq">${rows.map(([t,n])=>`<span>${esc((TN[t]||{n:t}).n)}</span><span><div class="b ${(TN[t]||{}).p==="praxis"?"p":""}" style="width:${n/mx*100}%"></div></span><span class="n">${n}</span>`).join("")}</div>`:`<div class="empty">Sobald du Altprotokolle einliest, siehst du hier, welche Themen am häufigsten drankommen. Diese Häufigkeiten fließen auch in die Prüfungssimulation ein.</div>`;
+ const ms=Object.entries(S.protos).sort((a,b)=>a[1].date<b[1].date?1:-1);
+ $("#mlist").innerHTML=ms.map(([id,m])=>`<li><span class="bar ${m.part==="praxis"?"p":""}"></span><span><b>${esc(m.title)}</b><br><span class="small mut">${{pbu:"PBU",proto:"Altprotokoll",notiz:"Notizen"}[m.type]||""} · ${fmt(m.date)} · ${m.nCards} Karten${m.qs&&m.qs.length?` · ${m.qs.length} Fragen`:""}</span></span><span><button data-act="mdel" data-id="${esc(id)}">Entfernen</button></span></li>`).join("")||`<li><span></span><span class="mut small">Noch nichts eingelesen.</span></li>`}
+
+/* ---------- topics & grades ---------- */
+function renderThemen(){const cnt={},cc={};for(const k in S.protos)for(const q of S.protos[k].qs||[])cnt[q.thema]=(cnt[q.thema]||0)+1;for(const c of allCards())cc[c.topic]=(cc[c.topic]||0)+1;
+ $("#topics").innerHTML=["recht","praxis"].map(p=>`<div><h3 style="color:var(--${p[0]});margin-bottom:6px">${PN[p]} <span class="small mut">${Math.round(stats(p).ts*100)} %</span></h3>${TOPICS[p].map(([id,n])=>{const v=S.topics[id];return`<div class="tp"><span>${esc(n)}${cnt[id]?` <span class="pill ${p[0]}">${cnt[id]}× gefragt</span>`:""}</span><span class="rate">${["neu","unsicher","okay","sicher"].map((l,i)=>`<button class="v${i}" data-act="rate" data-t="${id}" data-v="${i}" aria-pressed="${v===i}">${l}</button>`).join("")}</span><span class="meta">${cc[id]||0} Karten · <a href="#karten" data-act="ktopic" data-t="${id}">lernen</a></span></div>`}).join("")}</div>`).join("");
+ $("#wR").value=S.settings.wR;$("#wP").value=S.settings.wP;calcGrade()}
+function calcGrade(){const R=stats("recht"),P=stats("praxis");const gr=parseFloat($("#gR").value.replace(",","."))||R.simAvg,gp=parseFloat($("#gP").value.replace(",","."))||P.simAvg;const wR=+$("#wR").value||1,wP=+$("#wP").value||1;
+ const out=$("#gOut");if(!gr||!gp){out.innerHTML=`<h3>Gesamtnote</h3><p class="mut">Trag beide Noten ein oder mach je eine Simulation pro Teil.</p>`;return}
+ const tot=(gr*wR+gp*wP)/(wR+wP);const pass=gr<=4&&gp<=4;const f=x=>x.toFixed(2).replace(".",",");
+ out.innerHTML=`<h3>Gesamtnote</h3><div class="res ${pass?"ok":"bad"}" style="margin:8px 0">${pass?f(tot):"nicht bestanden"}</div><p class="small">(${f(gr)} × ${wR} + ${f(gp)} × ${wP}) ÷ ${wR+wP}${pass?"":` · ${gr>4?"Rechtskunde":"Praxis"} liegt unter „ausreichend“. Eine gute Note im anderen Teil gleicht das nicht aus.`}</p>${pass?`<p class="small mut">Puffer bis 4,0: Recht ${f(4-gr)}, Praxis ${f(4-gp)}.</p>`:""}`}
+
+/* ---------- routing & events ---------- */
+const VIEWS=["heute","karten","pruefung","material","themen"];
+function route(){const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:"heute";for(const x of VIEWS)$("#v-"+x).classList.toggle("on",x===v);document.querySelectorAll("nav a").forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+v));render()}
+function render(){const ex=S.settings.exam;$("#exam").value=ex;const d=daysLeft();$("#cdN").textContent=d>=0?d:"–";
+ const v=(VIEWS.find(x=>$("#v-"+x).classList.contains("on")))||"heute";
+ if(v==="heute")renderHeute();if(v==="karten"){renderList();renderLearn()}if(v==="pruefung"){renderSims();renderChat()}if(v==="material"){renderMat();renderPrev()}if(v==="themen")renderThemen()}
+window.addEventListener("hashchange",route);
+$("#exam").addEventListener("change",e=>{if(!e.target.value)return;S.settings.exam=e.target.value;putMeta("settings");render()});
+$("#kPart").addEventListener("change",()=>{topicOpts($("#kTopic"),$("#kPart").value,"Alle Themen");queue=null;cur=null;render()});
+$("#kTopic").addEventListener("change",()=>{queue=null;cur=null;render()});
+$("#kSearch").addEventListener("input",renderList);
+$("#mFile").addEventListener("change",onFile);
+["gR","gP"].forEach(i=>$("#"+i).addEventListener("input",calcGrade));
+["wR","wP"].forEach(i=>$("#"+i).addEventListener("change",()=>{S.settings.wR=+$("#wR").value||1;S.settings.wP=+$("#wP").value||1;putMeta("settings");calcGrade()}));
+$("#sPart").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||busy)return;simPart=b.dataset.v;$("#sPart").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));topicOpts($("#sTopic"),simPart,"Gemischt / schwächste Themen")});
+$("#ans").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.metaKey||e.ctrlKey)){e.preventDefault();send()}});
+function send(){const t=$("#ans").value.trim();if(!t||busy||!chat.length||!sample)return;if(dict&&$("#mic").getAttribute("aria-pressed")==="true")dict.stop().catch(()=>{});chat.push({role:"user",text:t});$("#ans").value="";ask()}
+document.addEventListener("keydown",e=>{if(!$("#v-karten").classList.contains("on")||!cur||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||$("#dlg").open)return;
+ if(e.key===" "&&!shown){e.preventDefault();shown=true;renderLearn()}else if(shown&&/^[1-4]$/.test(e.key)){grade(cur.id,+e.key-1);if(e.key==="1")queue.push(cur);next();renderList()}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
+ if(a==="learn"){buildQueue();$("#learn").scrollIntoView({behavior:"smooth",block:"nearest"})}
+ else if(a==="golearn"){setTimeout(buildQueue,0)}
+ else if(a==="show"){shown=true;renderLearn()}
+ else if(a==="g"){const g=+b.dataset.g;grade(cur.id,g);if(g===0)queue.push(cur);next();renderList()}
+ else if(a==="newcard")cardDialog(null);
+ else if(a==="edit")cardDialog(allCards().find(c=>c.id===b.dataset.id));
+ else if(a==="ktopic"){const t=b.dataset.t;$("#kPart").value=TN[t].p;topicOpts($("#kTopic"),TN[t].p,"Alle Themen");$("#kTopic").value=t;queue=null;cur=null;setTimeout(buildQueue,0)}
+ else if(a==="rate"){S.topics[b.dataset.t]=+b.dataset.v;putMeta("topics");renderThemen()}
+ else if(a==="simstart"){if(!sample||busy)return;if(ctrl)ctrl.abort();chat=[];$("#eval").innerHTML="";ask()}
+ else if(a==="send")send();
+ else if(a==="simend"){if(chat.length<3)return;evaluate()}
+ else if(a==="sview")showEval(b.dataset.id);
+ else if(a==="gaps"){const s=S.sims[b.dataset.id];if(!s)return;for(const l of s.luecken){const id=uidGen("u-");S.cards[id]={part:s.part,topic:l.thema,q:l.frage,a:l.antwort,src:"Simulation "+fmt(s.date)};put("cards",id,S.cards[id])}b.disabled=true;b.textContent=`${s.luecken.length} Karten übernommen`}
+ else if(a==="mrun")mRun();
+ else if(a==="msave")mSave();
+ else if(a==="mdrop"){mPrev=null;renderPrev()}
+ else if(a==="mdel"){const id=b.dataset.id;if(b.dataset.confirm!=="1"){b.dataset.confirm="1";b.textContent="Wirklich? Karten bleiben";return}delete S.protos[id];put("protos",id,null);render()}
+ else if(a==="exp"){const t=JSON.stringify(S);navigator.clipboard.writeText(t).then(()=>{b.textContent="Kopiert ✓"},()=>{b.textContent="Kopieren nicht erlaubt"})}
+ else if(a==="imp"){const f=$("#dlgF");f.innerHTML=`<h2>Sicherung einspielen</h2><p class="mut small">Füge den kopierten Sicherungstext ein. Vorhandene Einträge mit gleicher ID werden überschrieben, andere bleiben.</p><textarea id="impT" style="min-height:200px"></textarea><div class="row"><button class="pri" value="ok">Einspielen</button><button value="cancel">Abbrechen</button></div>`;
+  const d=$("#dlg");d.onclose=()=>{if(d.returnValue!=="ok")return;try{const v=JSON.parse($("#impT").value);for(const c of COLS)for(const id in v[c]||{}){S[c][id]=v[c][id];put(c,id,v[c][id])}for(const k of["settings","topics","log"])if(v[k]){S[k]=Object.assign(S[k],v[k]);putMeta(k)}render()}catch(err){setSync("Sicherung ungültig")}};d.returnValue="";d.showModal()}
+});
+
+topicOpts($("#kTopic"),"","Alle Themen");topicOpts($("#sTopic"),"recht","Gemischt / schwächste Themen");queue=null;
+route();aiState();
+
+/* ---------- capabilities ---------- */
+if(cl){
+ cl.use("sample").then(s=>{sample=s||null;aiState()}).catch(()=>{sample=null;aiState()});
+ cl.use("dictation").then(d=>{if(!d)return;dict=d;const m=$("#mic");m.hidden=false;let baseT="";
+  d.onPartial(({text})=>{$("#ans").value=baseT+text});d.onFinal(({text})=>{baseT=(baseT+text+" ");$("#ans").value=baseT});
+  d.onState(({state})=>{m.setAttribute("aria-pressed",state==="listening");m.textContent=state==="listening"?"Stopp":"Mikro"});
+  m.addEventListener("click",()=>{if(m.getAttribute("aria-pressed")==="true"){d.stop().catch(()=>{});return}baseT=$("#ans").value?$("#ans").value+" ":"";d.start().catch(e=>{if(e&&e.code==="not_granted")m.hidden=true})})}).catch(()=>{});
+ Promise.all([cl.use("db"),cl.use("user")]).then(async([d,u])=>{if(!d||!u){setSync("Nur in diesem Browser gespeichert");return}
+  const id=await u.id();if(!id){setSync("Nur in diesem Browser gespeichert");return}base=`data/users/${id}/lists/`;setSync("Lade …");
+  const to=new Promise((_,no)=>setTimeout(()=>no("timeout"),10000));
+  try{const res=await Promise.race([Promise.all([...COLS,"meta"].map(c=>d.collection(base+c).get())),to]);
+   const empty=res.every(r=>!r.docs.length),cached=res.some(r=>r.metadata&&r.metadata.fromCache);db=d;
+   if(empty){if(!cached){for(const c of COLS)for(const k in S[c])put(c,k,S[c][k]);for(const k of["settings","topics","log"])putMeta(k)}setSync("In deinem Konto gespeichert")}
+   else{COLS.forEach((c,i)=>{const m={};for(const doc of res[i].docs)m[doc.id]=doc.data();S[c]=m});for(const doc of res[4].docs){const v=doc.data();if(v&&v.v&&S[doc.id]!==undefined)S[doc.id]=JSON.parse(JSON.stringify(v.v))}lsSave();setSync("In deinem Konto gespeichert");render()}}
+  catch(e){setSync("Cloud nicht erreichbar – lokal gespeichert")}}).catch(()=>setSync("Nur in diesem Browser gespeichert"));
+}else{sample=null;aiState();setSync("Nur in diesem Browser gespeichert")}
+}
+</script>
+</body>
+</html>
