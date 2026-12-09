@@ -371,18 +371,39 @@ const allCards=()=>{const m={};for(const c of B)m[c.id]=c;for(const id in S.card
 
 /* ---------- spaced repetition ---------- */
 const JOB_END="2027-04-30",SAT0="2027-01-09",START="2027-01-01";
+// Feiertage Niedersachsen (bis zur Prüfung)
+const HOLI={"2027-01-01":"Neujahr","2027-03-26":"Karfreitag","2027-03-29":"Ostermontag","2027-05-01":"Tag der Arbeit","2027-05-06":"Christi Himmelfahrt"};
+// Echter Dienstplan: A = Arbeit bis, F = Fortbildung bis, U = Urlaub, X = frei
+const ROSTER={
+"2027-01-04":"A19:00","2027-01-05":"A19:00","2027-01-06":"A18:00","2027-01-07":"X","2027-01-08":"A17:00","2027-01-09":"A14:00","2027-01-10":"X",
+"2027-01-11":"A19:00","2027-01-12":"A18:30","2027-01-13":"A19:00","2027-01-14":"F16:30","2027-01-15":"F16:30|Urlaub","2027-01-16":"F16:30|Urlaub","2027-01-17":"X",
+"2027-01-18":"A19:00","2027-01-19":"A19:00","2027-01-20":"A19:00","2027-01-21":"X","2027-01-22":"A17:00","2027-01-23":"A14:00","2027-01-24":"X",
+"2027-01-25":"A19:00","2027-01-26":"A18:30","2027-01-27":"A19:00","2027-01-28":"X","2027-01-29":"F17:30","2027-01-30":"X","2027-01-31":"X"};
+const hm=s=>{const[a,b]=s.split(":");return +a+(+b||0)/60};
+const shortT=s=>s.replace(/:00$/,"");
+function workLoad(end){const e=hm(end);return e>=18.5?[30,5]:e>=18?[45,6]:e>=16.5?[90,10]:[150,15]}
+function workDay(end,wd){const[m,n]=workLoad(end),e=hm(end);
+ if(wd===6||wd===0)return{k:"sat",s:"bis "+shortT(end),l:"Arbeit bis "+shortT(end)+" Uhr",m,n,t:"Nachmittag: neues Thema und fällige Karten"};
+ if(e>=18.5)return{k:"late",s:"bis "+shortT(end),l:"Arbeit bis "+shortT(end)+" Uhr",m,n,t:"Nur fällige Karten, gern in der Pause oder unterwegs"};
+ return{k:"work",s:"bis "+shortT(end),l:"Arbeit bis "+shortT(end)+" Uhr",m,n,t:e>=18?"Fällige Karten, abends kurz ein Thema anlesen":"Fällige Karten und ein Thema nacharbeiten"}}
 function dayInfo(d){const o=(S.days||{})[d],wd=pD(d).getDay(),job=d<=JOB_END,ex=S.settings.exam;
  if(d===ex)return{k:"exam",s:"Prüfung",l:"Prüfungstag",m:0,n:0,t:"Viel Erfolg!"};
  if(d>ex)return{k:"post",s:"–",l:"Nach der Prüfung",m:0,n:0,t:""};
  if(o==="free"&&d<START)return{k:"pre",s:"frei",l:"Frei",m:0,n:0,t:"Kein Lernen geplant"};
  if(d<START)return{k:"pre",s:"Vorlauf",l:"Vor dem Lernstart",m:0,n:5,t:"Optional: einrichten und Unterlagen einlesen"};
+ const r=!o&&ROSTER[d];
+ if(r){const[c,note]=r.split("|");
+  if(c[0]==="A")return workDay(c.slice(1),wd);
+  if(c[0]==="F")return{k:"fobi",s:"FoBi",l:(note?note+", ":"")+"Fortbildung bis "+shortT(c.slice(1))+" Uhr",m:60,n:6,t:"Abends fällige Karten; Fortbildungsinhalte gleich als Karten einlesen"};
+  if(c==="U")return{k:"free",s:"Urlaub",l:"Urlaub",m:270,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"}}
+ if(!o&&HOLI[d])return{k:"free",s:"Feiertag",l:HOLI[d]+" (frei)",m:wd===0?180:270,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"};
  const ph=phases().find(f=>d>=f.a&&d<=f.b);
  if(ph&&ph.pbu&&wd>=1&&wd<=5&&!o)return{k:"pbu",s:"PBU",l:"PBU bis ca. 16 Uhr",m:45,n:5,t:"Mitschrift einlesen, fällige Karten"};
  let work=false,until="";
  if(o==="work")work=true;else if(o==="free"||o==="off")work=false;
- else if(job){if(wd>=1&&wd<=3){work=true;until="19"}else if(wd===5){work=true;until="17"}else if(wd===6&&d>=SAT0&&diff(SAT0,d)%14===0)work=true}
+ else if(job&&!r){if(wd>=1&&wd<=3){work=true;until="19"}else if(wd===5){work=true;until="17"}else if(wd===6&&d>=SAT0&&diff(SAT0,d)%14===0)work=true}
  if(o==="off")return{k:"off",s:"Pause",l:"Freier Tag ohne Lernen",m:0,n:0,t:"Erholung – fällige Karten warten bis morgen"};
- if(work){if(wd===6||wd===0)return{k:"sat",s:"Arbeit",l:"Arbeitssamstag",m:60,n:8,t:"Fällige Karten und ein Thema wiederholen"};
+ if(work){if(wd===6||wd===0)return workDay("14:00",6);
   if(until==="19")return{k:"late",s:"bis 19",l:"Arbeit bis 19 Uhr",m:30,n:5,t:"Nur fällige Karten, gern in der Pause oder unterwegs"};
   return{k:"work",s:until?"bis "+until:"Arbeit",l:until?"Arbeit bis "+until+" Uhr":"Arbeitstag",m:90,n:10,t:"Fällige Karten und ein Thema nacharbeiten"}}
  if(wd===0)return{k:"sun",s:"So",l:"Sonntag",m:180,n:15,t:"Vormittag lernen, Nachmittag frei"};
@@ -390,7 +411,7 @@ function dayInfo(d){const o=(S.days||{})[d],wd=pD(d).getDay(),job=d<=JOB_END,ex=
  return{k:"free",s:"frei",l:wd===4?"Freier Donnerstag":"Freier Tag",m:270,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"}}
 const fmtM=m=>m>=60?String(Math.round(m/30)/2).replace(".",",")+" h":m?m+" Min":"–";
 function newLimit(){return dayInfo(today()).n}
-function renderWeek(){const t=today();let h="";for(let i=0;i<7;i++){const d=addD(t,i),x=dayInfo(d),dt=pD(d);const w=x.k==="late"||x.k==="work"||x.k==="sat"||x.k==="pbu";
+function renderWeek(){const t=today();let h="";for(let i=0;i<7;i++){const d=addD(t,i),x=dayInfo(d),dt=pD(d);const w=x.k==="late"||x.k==="work"||x.k==="sat"||x.k==="pbu"||x.k==="fobi";
   h+=`<button data-act="day" data-d="${d}" class="${i?"":"td"}${S.days[d]?" ov":""}" title="${esc(x.l)} – ${esc(fmtM(x.m))}. Tippen ändert den Tag."><span class="lv ${w?"w":""}" style="height:${Math.min(100,x.m/360*100)}%"></span><span>${["So","Mo","Di","Mi","Do","Fr","Sa"][dt.getDay()]} ${dt.getDate()}.</span><b>${x.m&&x.m<60?x.m+"m":fmtM(x.m)}</b><small>${esc(x.s)}${S.days[d]?" *":""}</small></button>`}
  $("#wk").innerHTML=h;let wsum=0,tot=0;for(let i=0;i<7;i++)wsum+=dayInfo(addD(t,i)).m;for(let d=t;d<=S.settings.exam;d=addD(d,1))tot+=dayInfo(d).m;
  $("#wkN").textContent=`${fmtM(wsum)} in den nächsten 7 Tagen, rund ${Math.round(tot/60)} Lernstunden bis zur Prüfung. Tippe auf einen Tag, um ihn als frei, Arbeitstag oder Pause zu markieren (*).`}
