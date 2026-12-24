@@ -374,11 +374,10 @@ const JOB_END="2027-04-30",SAT0="2027-01-09",START="2027-01-01";
 // Feiertage Niedersachsen (bis zur Prüfung)
 const HOLI={"2027-01-01":"Neujahr","2027-03-26":"Karfreitag","2027-03-29":"Ostermontag","2027-05-01":"Tag der Arbeit","2027-05-06":"Christi Himmelfahrt"};
 // Echter Dienstplan: A = Arbeit bis, F = Fortbildung bis, U = Urlaub, X = frei
-const ROSTER={
-"2027-01-04":"A19:00","2027-01-05":"A19:00","2027-01-06":"A18:00","2027-01-07":"X","2027-01-08":"A17:00","2027-01-09":"A14:00","2027-01-10":"X",
-"2027-01-11":"A19:00","2027-01-12":"A18:30","2027-01-13":"A19:00","2027-01-14":"F16:30","2027-01-15":"F16:30|Urlaub","2027-01-16":"F16:30|Urlaub","2027-01-17":"X",
-"2027-01-18":"A19:00","2027-01-19":"A19:00","2027-01-20":"A19:00","2027-01-21":"X","2027-01-22":"A17:00","2027-01-23":"A14:00","2027-01-24":"X",
-"2027-01-25":"A19:00","2027-01-26":"A18:30","2027-01-27":"A19:00","2027-01-28":"X","2027-01-29":"F17:30","2027-01-30":"X","2027-01-31":"X"};
+const ROSTER_END="2027-05-15";
+const ROSTER={"2027-01-04": "A19:00", "2027-01-05": "A19:00", "2027-01-06": "A18:00", "2027-01-08": "A17:00", "2027-01-09": "A14:00", "2027-01-11": "A19:00", "2027-01-12": "A18:30", "2027-01-13": "A19:00", "2027-01-14": "F17:30", "2027-01-15": "F17:30|Urlaub", "2027-01-16": "F17:30|Urlaub", "2027-01-18": "A19:00", "2027-01-19": "A19:00", "2027-01-20": "A19:00", "2027-01-22": "A17:00", "2027-01-23": "A14:00", "2027-01-25": "A19:00", "2027-01-26": "A18:30", "2027-01-27": "A19:00", "2027-01-29": "F17:30", "2027-02-01": "A19:00", "2027-02-02": "A18:30", "2027-02-03": "A19:00", "2027-02-05": "A17:00", "2027-02-06": "A14:00", "2027-02-08": "A19:00", "2027-02-09": "A18:30", "2027-02-10": "A19:00", "2027-02-12": "A17:00", "2027-02-15": "A19:00", "2027-02-16": "A18:30", "2027-02-17": "A19:00", "2027-02-19": "U", "2027-02-20": "F17:30|Urlaub", "2027-02-22": "A19:00", "2027-02-23": "A18:30", "2027-02-24": "A19:00", "2027-02-26": "A17:00", "2027-03-15": "A19:00", "2027-03-16": "A18:30", "2027-03-17": "A19:00", "2027-03-19": "A17:00", "2027-03-20": "A14:00", "2027-03-22": "A19:00", "2027-03-23": "A18:30", "2027-03-24": "U", "2027-03-25": "U", "2027-03-27": "U", "2027-03-30": "A18:30", "2027-03-31": "A19:00", "2027-04-02": "A17:00", "2027-04-03": "A14:00", "2027-04-05": "A19:00", "2027-04-06": "A18:30", "2027-04-07": "A19:00", "2027-04-09": "A17:00", "2027-04-12": "A19:00", "2027-04-13": "A18:30", "2027-04-14": "A19:00", "2027-04-16": "A17:00", "2027-04-17": "A14:00", "2027-04-19": "A19:00", "2027-04-20": "A18:30", "2027-04-21": "A19:00", "2027-04-23": "A17:00", "2027-04-26": "U", "2027-04-27": "U", "2027-04-28": "U", "2027-04-29": "U", "2027-04-30": "U", "2027-05-03": "A19:00", "2027-05-04": "A18:30", "2027-05-05": "A19:00", "2027-05-07": "A17:00", "2027-05-10": "A19:00", "2027-05-11": "A18:30", "2027-05-12": "A19:00", "2027-05-14": "A17:00", "2027-05-15": "A14:00"};
+// Termine aus deinem Kalender (Home Assistant)
+const EXTRA={"2027-01-07": {"note": "Blutuntersuchung 9 Uhr, vorher Kochen", "m": 240}, "2027-01-12": {"note": "Online-Fortbildung AMTS 20–21:30", "m": 15, "n": 3, "t": "Nur ein paar fällige Karten in der Mittagspause"}, "2027-01-14": {"note": "Darmfachberater, Münster", "m": 30, "n": 3, "t": "Fällige Karten auf der Fahrt oder abends – kein neues Thema"}, "2027-01-15": {"note": "Darmfachberater, Münster", "m": 30, "n": 3, "t": "Fällige Karten auf der Fahrt oder abends – kein neues Thema"}, "2027-01-16": {"note": "Darmfachberater, Münster", "m": 30, "n": 3, "t": "Fällige Karten auf der Fahrt oder abends – kein neues Thema"}, "2027-01-29": {"note": "ATHINA Aufbauseminar 2"}, "2027-01-31": {"note": "Impfschulung 9–14 Uhr", "m": 150, "n": 10, "t": "Nachmittag: Thema „Impfen & STIKO“ – passt zur Schulung"}, "2027-02-16": {"note": "Geburtstag Mama", "m": 15, "n": 0, "t": "Höchstens fällige Karten"}, "2027-02-18": {"note": "Geburtstag Betti", "m": 180, "n": 15}, "2027-02-20": {"note": "ATHINA Aufbauseminar 3"}, "2027-02-24": {"note": "Geburtstag Lina", "m": 15, "n": 0, "t": "Höchstens fällige Karten"}, "2027-03-01": {"note": "abends Online-Fortbildung Medikationsberatung 19–21:30", "m": 15, "n": 3, "t": "Nur fällige Karten in der PBU-Pause"}, "2027-03-06": {"note": "Kloatscheeten", "m": 20, "n": 0, "t": "Freier Tag – höchstens fällige Karten"}, "2027-03-09": {"note": "Geburtstag Papa", "m": 15, "n": 0, "t": "Höchstens fällige Karten"}};
 const hm=s=>{const[a,b]=s.split(":");return +a+(+b||0)/60};
 const shortT=s=>s.replace(/:00$/,"");
 function workLoad(end){const e=hm(end);return e>=18.5?[30,5]:e>=18?[45,6]:e>=16.5?[90,10]:[150,15]}
@@ -386,17 +385,19 @@ function workDay(end,wd){const[m,n]=workLoad(end),e=hm(end);
  if(wd===6||wd===0)return{k:"sat",s:"bis "+shortT(end),l:"Arbeit bis "+shortT(end)+" Uhr",m,n,t:"Nachmittag: neues Thema und fällige Karten"};
  if(e>=18.5)return{k:"late",s:"bis "+shortT(end),l:"Arbeit bis "+shortT(end)+" Uhr",m,n,t:"Nur fällige Karten, gern in der Pause oder unterwegs"};
  return{k:"work",s:"bis "+shortT(end),l:"Arbeit bis "+shortT(end)+" Uhr",m,n,t:e>=18?"Fällige Karten, abends kurz ein Thema anlesen":"Fällige Karten und ein Thema nacharbeiten"}}
-function dayInfo(d){const o=(S.days||{})[d],wd=pD(d).getDay(),job=d<=JOB_END,ex=S.settings.exam;
+function dayInfo(d){const x=baseDay(d),e=!(S.days||{})[d]&&EXTRA[d];if(!e||x.k==="exam"||x.k==="post")return x;
+ return Object.assign({},x,{l:x.l+" · "+e.note,m:e.m!=null?Math.min(x.m,e.m):x.m,n:e.n!=null?Math.min(x.n,e.n):x.n,t:e.t||x.t,ev:e.note})}
+function baseDay(d){const o=(S.days||{})[d],wd=pD(d).getDay(),job=d<=JOB_END,ex=S.settings.exam;
  if(d===ex)return{k:"exam",s:"Prüfung",l:"Prüfungstag",m:0,n:0,t:"Viel Erfolg!"};
  if(d>ex)return{k:"post",s:"–",l:"Nach der Prüfung",m:0,n:0,t:""};
  if(o==="free"&&d<START)return{k:"pre",s:"frei",l:"Frei",m:0,n:0,t:"Kein Lernen geplant"};
  if(d<START)return{k:"pre",s:"Vorlauf",l:"Vor dem Lernstart",m:0,n:5,t:"Optional: einrichten und Unterlagen einlesen"};
- const r=!o&&ROSTER[d];
+ const r=!o&&(ROSTER[d]||(d<=ROSTER_END?"X":""));
  if(r){const[c,note]=r.split("|");
   if(c[0]==="A")return workDay(c.slice(1),wd);
   if(c[0]==="F")return{k:"fobi",s:"FoBi",l:(note?note+", ":"")+"Fortbildung bis "+shortT(c.slice(1))+" Uhr",m:60,n:6,t:"Abends fällige Karten; Fortbildungsinhalte gleich als Karten einlesen"};
-  if(c==="U")return{k:"free",s:"Urlaub",l:"Urlaub",m:270,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"}}
- if(!o&&HOLI[d])return{k:"free",s:"Feiertag",l:HOLI[d]+" (frei)",m:wd===0?180:270,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"};
+  if(c==="U")return{k:d>="2027-04-01"?"full":"free",s:"Urlaub",l:"Urlaub",m:d>="2027-04-01"?360:270,n:d>="2027-04-01"?30:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"}}
+ if(!o&&HOLI[d])return{k:"free",s:"Feiertag",l:HOLI[d]+" (frei)",m:wd===0?180:job?270:360,n:25,t:"Hauptlerntag: neues Thema, Karten, Simulation"};
  const ph=phases().find(f=>d>=f.a&&d<=f.b);
  if(ph&&ph.pbu&&wd>=1&&wd<=5&&!o)return{k:"pbu",s:"PBU",l:"PBU bis ca. 16 Uhr",m:45,n:5,t:"Mitschrift einlesen, fällige Karten"};
  let work=false,until="";
