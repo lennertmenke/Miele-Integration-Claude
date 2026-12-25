@@ -1,0 +1,86 @@
+[
+ [
+  "praxis",
+  "qms",
+  "Ist die Anwendung der BAK-Leitlinien verpflichtend?",
+  "Nein, sie sind Handlungsempfehlungen.\n\nAber: Bindet die Apotheke eine Leitlinie in ihr QMS ein, muss sie sie im Rahmen der QMS-Vorgaben berücksichtigen.",
+  "Fit für das Dritte Staatsexamen, Kap. 1, Verständnisfrage 1"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Braucht man ein zertifiziertes QMS, um ein Pflegeheim zu beliefern?",
+  "Nur, wenn der Heimversorgungsvertrag es verlangt.\n\nIn jedem Fall müssen die Prozesse der Belieferung im QMS der Apotheke beschrieben sein, weil sie dann zu ihren pharmazeutischen Tätigkeiten gehören.",
+  "Fit für das Dritte Staatsexamen, Kap. 1, Verständnisfrage 2"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Gehört eine Bedienungsanleitung (z. B. für eine Analysenwaage) zur Struktur- oder zur Prozessqualität?",
+  "• Anleitung: beschreibt Arbeitsprozesse bei der Bedienung, also Prozessqualität\n• Vorhandensein der Waage und Festlegung ihrer Benutzung: Strukturqualität",
+  "Fit für das Dritte Staatsexamen, Kap. 1, Verständnisfrage 3"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Sind Produkte eines QMS-zertifizierten Unternehmens automatisch besser als die eines nicht zertifizierten?",
+  "Nein. Das Zertifikat sagt nur, dass Prozessbeschreibungen und Qualitätskontrollen die Normen erfüllen. Über die tatsächliche Produktqualität sagt es nichts aus.",
+  "Fit für das Dritte Staatsexamen, Kap. 1, Verständnisfrage 4"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Muss ein QMS nach ApBetrO eine Prozessbeschreibung für die Warenannahme enthalten?",
+  "Nein, die Warenannahme ist keine pharmazeutische Tätigkeit.\n\nAspekte davon (Einscannen, Abgleich mit der Bestellung, Einräumen) können aber bei den Festlegungen zur Vermeidung von Verwechslungen eine Rolle spielen.",
+  "Fit für das Dritte Staatsexamen, Kap. 1, Verständnisfrage 5"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Ist eine Apothekenrevision Teil des QMS?",
+  "Sie ist eine externe Qualitätskontrolle und kann als solche als Bestandteil des QMS gelten.",
+  "Fit für das Dritte Staatsexamen, Kap. 1, Verständnisfrage 6"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Erkläre Struktur-, Prozess- und Ergebnisqualität mit je einem Beispiel aus der Apotheke.",
+  "• Struktur: Rahmenbedingungen und Ausstattung, z. B. Räume, Geräte, Qualifikation des Personals (vor allem durch die ApBetrO vorgegeben)\n• Prozess: festgelegte Abläufe, z. B. Beratung oder Herstellung nach BAK-Leitlinie\n• Ergebnis: das Resultat, z. B. Rezepturqualität im Ringversuch oder Kundenzufriedenheit; bei Dienstleistungen schwer messbar\n\nGute Strukturqualität ist Voraussetzung für gute Produkte, aber keine Garantie.",
+  "Fit für das Dritte Staatsexamen, Kap. 1.1"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Wie ist ein QMS aufgebaut, und was ist der PDCA-Zyklus?",
+  "Drei Ebenen:\n• QM-Handbuch\n• Verfahrensanweisungen\n• Arbeitsanweisungen mit Formblättern und Checklisten\n\nPDCA ist der kontinuierliche Verbesserungsprozess: Plan (planen), Do (ausführen), Check (überprüfen), Act (verbessern).",
+  "Fit für das Dritte Staatsexamen, Kap. 1.2"
+ ],
+ [
+  "praxis",
+  "qms",
+  "QMS nach ApBetrO, nach ISO 9001 und nach BAK-Mustersatzung: Was ist der Unterschied?",
+  "• ApBetrO: Pflicht für jede Apotheke, für die pharmazeutischen Tätigkeiten; keine Zertifizierung\n• ISO 9001: freiwillig, für alle Unternehmensprozesse, Zertifizierung durch externes Audit\n• BAK-Mustersatzung: freiwillig, geht bei den pharmazeutischen Prozessen (vor allem Beratung) über ISO 9001 hinaus; Bewertung durch Kollegen, Zertifikat der Landesapothekerkammer\n\nDas Buch nennt ISO 9001:2015. Im September 2026 ist ISO 9001:2026 erschienen; alte Zertifikate gelten in einer Übergangszeit von 3 Jahren weiter.",
+  "Fit für das Dritte Staatsexamen, Kap. 1.2; ISO-Stand ergänzt"
+ ],
+ [
+  "praxis",
+  "qms",
+  "Welche externen Qualitätsüberprüfungen gibt es für Apotheken?",
+  "• ZL-Ringversuche: für gut Messbares, z. B. Qualität von Rezepturen und Wasser, Blutwertbestimmungen\n• Pseudo-Customer-Besuche: geschulte Kollegen prüfen die Beratung (Eigendiagnose, Präparatewunsch) und geben direkt Feedback\n• Außerdem: Kundenumfragen, externe Audits",
+  "Fit für das Dritte Staatsexamen, Kap. 1.3"
+ ],
+ [
+  "recht",
+  "apbetro",
+  "Was verlangt § 2a ApBetrO zum Qualitätsmanagementsystem?",
+  "• Der Apothekenleiter muss ein QMS betreiben, passend zu Art und Umfang der pharmazeutischen Tätigkeiten; Abläufe festlegen und dokumentieren\n• Regelmäßige Selbstinspektionen durch pharmazeutisches Personal, bei Bedarf Korrekturen\n• Teilnahme an externen Qualitätsüberprüfungen: Soll-Vorschrift\n• Überprüfungen, Selbstinspektionen und Maßnahmen dokumentieren\n• Neu seit 22.09.2026: Das QMS muss auch Regelungen für Krisensituationen enthalten, auch für kurzfristige Energiemangellagen\n\nDas Buch ordnet die Selbstinspektion § 3 zu, sie steht in § 2a Abs. 2.",
+  "§ 2a ApBetrO (i. d. F. BGBl. 2026 I Nr. 266) · Fit für das Dritte Staatsexamen, Kap. 1.2, aktualisiert"
+ ],
+ [
+  "recht",
+  "apbetro",
+  "PTA oder PhiP berät: Was muss dazu im QMS geregelt sein?",
+  "Festzulegen ist, in welchen Fällen ein Apotheker zur Beratung hinzuzuziehen ist, z. B. in einer schriftlichen Beratungsbefugnis, die aktuell gehalten wird.\n\nPersonal darf nur entsprechend Ausbildung und Kenntnissen eingesetzt werden und ist regelmäßig zu unterweisen, auch im Umgang mit dem QMS. Die Unterweisung wird dokumentiert.\n\n⚠ § 3 und § 20 wurden 2026 teilweise geändert: vor der Prüfung am Gesetzestext gegenlesen.",
+  "§§ 3, 20 ApBetrO · Fit für das Dritte Staatsexamen, Kap. 1.2"
+ ]
+]
