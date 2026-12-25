@@ -131,6 +131,10 @@ label{font-weight:600;font-size:14px;display:block;margin-bottom:4px}
 .topics{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .tp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 .tp .meta{grid-column:1/-1;font-size:13px;color:var(--mut);margin-top:-4px}
+.lex{columns:2;column-gap:28px;margin:8px 0 0}
+.lex div{display:grid;grid-template-columns:6em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+.lex dt{font-weight:700}.lex dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:900px){.lex{columns:1}}
 .rate{display:flex;gap:4px}
 .rate button{min-height:36px;min-width:36px;padding:4px 8px;font-size:13px}
 .rate button[aria-pressed=true].v0{background:var(--mut);color:var(--bg)}
@@ -290,6 +294,10 @@ dialog::backdrop{background:rgb(0 0 0/.45)}
  <h2>Themenkatalog</h2>
  <p class="mut" style="margin-top:-4px">Schätze jedes Thema ehrlich ein. Die Zahl hinter einem Thema zeigt, wie oft es in deinen Altprotokollen vorkam.</p>
  <div class="topics" id="topics"></div>
+ <h2 style="margin-top:40px" id="lexH">Abkürzungen <span class="mut small" id="lexN" aria-live="polite"></span></h2>
+ <p class="mut" style="margin-top:-4px">Aus „Fit für das Dritte Staatsexamen“. Anmerkungen zu veralteten oder verkürzten Einträgen sind ergänzt.</p>
+ <input id="lexQ" type="search" placeholder="Abkürzung oder Bedeutung suchen" aria-label="Abkürzungen durchsuchen">
+ <dl class="lex" id="lex"></dl>
 </div></div></section>
 </main>
 
@@ -372,6 +380,9 @@ const allCards=()=>{const m={};for(const c of B)m[c.id]=c;for(const id in S.card
 /* ---------- spaced repetition ---------- */
 const JOB_END="2027-04-30",SAT0="2027-01-09",START="2027-01-01";
 // Feiertage Niedersachsen (bis zur Prüfung)
+/* Buch: Fit für das Dritte Staatsexamen */
+B.push(...[["f-90b1c81f", "recht", "amg", "Welche Bundesoberbehörde ist wofür zuständig: BfArM, PEI, BVL?", "• BfArM: die meisten Humanarzneimittel, Medizinprodukte, dazu die Bundesopiumstelle (BtM)\n• PEI: Impfstoffe, Sera, Blutzubereitungen, Allergene, monoklonale Antikörper, Arzneimittel für neuartige Therapien\n• BVL: Tierarzneimittel (immunologische Tierarzneimittel: PEI)", "Fit für das Dritte Staatsexamen, Abkürzungsverzeichnis (ergänzt)"], ["f-4ce7f884", "praxis", "rhb", "Pharmakovigilanz: Was bedeuten GVP, QPPV, PSUR und USR?", "• GVP: Good Pharmacovigilance Practices, EU-Leitlinien zur Arzneimittelüberwachung\n• QPPV: Qualified Person for Pharmacovigilance, die verantwortliche Person beim Zulassungsinhaber\n• PSUR: Periodic Safety Update Report, regelmäßiger Bericht mit Nutzen-Risiko-Bewertung\n• USR: Urgent Safety Restriction, dringende vorläufige Sicherheitsbeschränkung der Produktinformation", "Fit für das Dritte Staatsexamen, Abkürzungsverzeichnis (ergänzt)"], ["f-a89452cf", "praxis", "rez", "Was leisten DAC, NRF und ZL für die Rezeptur?", "• DAC: Deutscher Arzneimittel-Codex, Monographien für Stoffe, die nicht im Arzneibuch stehen\n• NRF: Neues Rezeptur-Formularium, standardisierte und geprüfte Rezepturvorschriften\n• ZL: Zentrallaboratorium Deutscher Apotheker, u. a. Ringversuche zur Rezepturqualität", "Fit für das Dritte Staatsexamen, Abkürzungsverzeichnis (ergänzt)"]].map(([id,part,topic,q,a,src])=>({id,part,topic,q,a,src,builtin:1})));
+const LEX=[["AAppO", "Approbationsordnung für Apotheker", ""], ["ABDA", "Bundesvereinigung Deutscher Apothekerverbände e. V.", ""], ["ABP", "Arzneimittelbezogene Probleme", ""], ["AMK", "Arzneimittelkommission der Deutschen Apotheker", ""], ["AMNOG", "Arzneimittelmarkt-Neuordnungsgesetz", ""], ["ApBetrO", "Apothekenbetriebsordnung", ""], ["ApoVWG", "Apothekenversorgung-Weiterentwicklungsgesetz", ""], ["ARMIN", "Arzneimittelinitiative Sachsen-Thüringen", "Modellprojekt, inzwischen beendet"], ["BAK", "Bundesapothekerkammer", ""], ["BfArM", "Bundesinstitut für Arzneimittel und Medizinprodukte", ""], ["BGW", "Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege", ""], ["BMI", "Body Mass Index", ""], ["BPhD", "Bundesverband der Pharmaziestudierenden in Deutschland e. V.", ""], ["BtM", "Betäubungsmittel", ""], ["BVL", "Bundesamt für Verbraucherschutz und Lebensmittelsicherheit", "Im Buch verkürzt; zuständig für Tierarzneimittel"], ["CLP", "Classification, Labelling and Packaging", "EU-Verordnung 1272/2008 zur Gefahrstoffkennzeichnung"], ["DAC", "Deutscher Arzneimittel-Codex", ""], ["D-A-CH", "Referenzwerte für Nährstoffe: Deutschland, Österreich, Schweiz", ""], ["DGE", "Deutsche Gesellschaft für Ernährung", ""], ["eHBA", "elektronischer Heilberufsausweis", ""], ["EMA", "Europäische Arzneimittelagentur (European Medicines Agency)", ""], ["FCC", "Food Chemicals Codex", ""], ["G-BA", "Gemeinsamer Bundesausschuss", ""], ["GD", "Gesellschaft für Dermopharmazie", ""], ["GKV", "Gesetzliche Krankenversicherung", ""], ["GMP", "Good Manufacturing Practice", ""], ["GVP", "Guideline on Good Pharmacovigilance Practices", ""], ["HBA", "Heilberufsausweis", ""], ["HDL", "High Density Lipoprotein", ""], ["IQWiG", "Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen", ""], ["LDL", "Low Density Lipoprotein", ""], ["MDR", "Medical Device Regulation", "EU-Verordnung 2017/745"], ["MIR", "Mittleres Infrarot", ""], ["MPG", "Medizinproduktegesetz", "Veraltet: abgelöst durch MDR und MPDG"], ["MPV", "Medizinprodukte-Verordnung", "Veraltet: abgelöst durch MDR und MPDG"], ["NIR", "Nahinfrarot", ""], ["NRF", "Neues Rezeptur-Formularium", ""], ["pDL", "Pharmazeutische Dienstleistung", ""], ["PEI", "Paul-Ehrlich-Institut", ""], ["PhiP", "Pharmazeut im Praktikum", ""], ["PSUR", "Periodic Safety Update Report", ""], ["QM", "Qualitätsmanagement", ""], ["QMS", "Qualitätsmanagementsystem", ""], ["QPPV", "Qualified Person for Pharmacovigilance", ""], ["RKI", "Robert Koch-Institut", ""], ["SGB V", "Sozialgesetzbuch, Fünftes Buch", ""], ["STIKO", "Ständige Impfkommission", ""], ["TI", "Telematikinfrastruktur", ""], ["UAW", "Unerwünschte Arzneimittelwirkung", ""], ["USR", "Urgent Safety Restriction", ""], ["VOASG", "Vor-Ort-Apotheken-Stärkungsgesetz", ""], ["ZL", "Zentrallaboratorium Deutscher Apotheker", ""], ["ZLG", "Zentralstelle der Länder für Gesundheitsschutz bei Arzneimitteln und Medizinprodukten", "Im Buch verkürzt"]];
 const HOLI={"2027-01-01":"Neujahr","2027-03-26":"Karfreitag","2027-03-29":"Ostermontag","2027-05-01":"Tag der Arbeit","2027-05-06":"Christi Himmelfahrt"};
 // Echter Dienstplan: A = Arbeit bis, F = Fortbildung bis, U = Urlaub, X = frei
 const ROSTER_END="2027-04-30";
@@ -569,7 +580,9 @@ function renderMat(){const cnt={};let tot=0;for(const k in S.protos)for(const q 
  $("#mlist").innerHTML=ms.map(([id,m])=>`<li><span class="bar ${m.part==="praxis"?"p":""}"></span><span><b>${esc(m.title)}</b><br><span class="small mut">${{pbu:"PBU",proto:"Altprotokoll",notiz:"Notizen"}[m.type]||""} · ${fmt(m.date)} · ${m.nCards} Karten${m.qs&&m.qs.length?` · ${m.qs.length} Fragen`:""}</span></span><span><button data-act="mdel" data-id="${esc(id)}">Entfernen</button></span></li>`).join("")||`<li><span></span><span class="mut small">Noch nichts eingelesen.</span></li>`}
 
 /* ---------- topics & grades ---------- */
-function renderThemen(){const cnt={},cc={};for(const k in S.protos)for(const q of S.protos[k].qs||[])cnt[q.thema]=(cnt[q.thema]||0)+1;for(const c of allCards())cc[c.topic]=(cc[c.topic]||0)+1;
+function renderLex(){const q=$("#lexQ").value.trim().toLowerCase(),r=LEX.filter(x=>!q||x.join(" ").toLowerCase().includes(q));$("#lexN").textContent=`(${r.length})`;
+ $("#lex").innerHTML=r.map(([a,b,n])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}${n?`<br><span class="small mut">${esc(n)}</span>`:""}</dd></div>`).join("")||`<p class="mut">Keine Abkürzung gefunden.</p>`}
+function renderThemen(){renderLex();const cnt={},cc={};for(const k in S.protos)for(const q of S.protos[k].qs||[])cnt[q.thema]=(cnt[q.thema]||0)+1;for(const c of allCards())cc[c.topic]=(cc[c.topic]||0)+1;
  $("#topics").innerHTML=["recht","praxis"].map(p=>`<div><h3 style="color:var(--${p[0]});margin-bottom:6px">${PN[p]} <span class="small mut">${Math.round(stats(p).ts*100)} %</span></h3>${TOPICS[p].map(([id,n])=>{const v=S.topics[id];return`<div class="tp"><span>${esc(n)}${cnt[id]?` <span class="pill ${p[0]}">${cnt[id]}× gefragt</span>`:""}</span><span class="rate">${["neu","unsicher","okay","sicher"].map((l,i)=>`<button class="v${i}" data-act="rate" data-t="${id}" data-v="${i}" aria-pressed="${v===i}">${l}</button>`).join("")}</span><span class="meta">${cc[id]||0} Karten · <a href="#karten" data-act="ktopic" data-t="${id}">lernen</a></span></div>`}).join("")}</div>`).join("");
  $("#wR").value=S.settings.wR;$("#wP").value=S.settings.wP;calcGrade()}
 function calcGrade(){const R=stats("recht"),P=stats("praxis");const gr=parseFloat($("#gR").value.replace(",","."))||R.simAvg,gp=parseFloat($("#gP").value.replace(",","."))||P.simAvg;const wR=+$("#wR").value||1,wP=+$("#wP").value||1;
@@ -588,6 +601,7 @@ $("#exam").addEventListener("change",e=>{if(!e.target.value)return;S.settings.ex
 $("#kPart").addEventListener("change",()=>{topicOpts($("#kTopic"),$("#kPart").value,"Alle Themen");queue=null;cur=null;render()});
 $("#kTopic").addEventListener("change",()=>{queue=null;cur=null;render()});
 $("#kSearch").addEventListener("input",renderList);
+$("#lexQ").addEventListener("input",renderLex);
 $("#mFile").addEventListener("change",onFile);
 ["gR","gP"].forEach(i=>$("#"+i).addEventListener("input",calcGrade));
 ["wR","wP"].forEach(i=>$("#"+i).addEventListener("change",()=>{S.settings.wR=+$("#wR").value||1;S.settings.wP=+$("#wP").value||1;putMeta("settings");calcGrade()}));

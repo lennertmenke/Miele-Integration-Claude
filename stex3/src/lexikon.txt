@@ -1,0 +1,53 @@
+AAppO|Approbationsordnung für Apotheker|
+ABDA|Bundesvereinigung Deutscher Apothekerverbände e. V.|
+ABP|Arzneimittelbezogene Probleme|
+AMK|Arzneimittelkommission der Deutschen Apotheker|
+AMNOG|Arzneimittelmarkt-Neuordnungsgesetz|
+ApBetrO|Apothekenbetriebsordnung|
+ApoVWG|Apothekenversorgung-Weiterentwicklungsgesetz|
+ARMIN|Arzneimittelinitiative Sachsen-Thüringen|Modellprojekt, inzwischen beendet
+BAK|Bundesapothekerkammer|
+BfArM|Bundesinstitut für Arzneimittel und Medizinprodukte|
+BGW|Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege|
+BMI|Body Mass Index|
+BPhD|Bundesverband der Pharmaziestudierenden in Deutschland e. V.|
+BtM|Betäubungsmittel|
+BVL|Bundesamt für Verbraucherschutz und Lebensmittelsicherheit|Im Buch verkürzt; zuständig für Tierarzneimittel
+CLP|Classification, Labelling and Packaging|EU-Verordnung 1272/2008 zur Gefahrstoffkennzeichnung
+DAC|Deutscher Arzneimittel-Codex|
+D-A-CH|Referenzwerte für Nährstoffe: Deutschland, Österreich, Schweiz|
+DGE|Deutsche Gesellschaft für Ernährung|
+eHBA|elektronischer Heilberufsausweis|
+EMA|Europäische Arzneimittelagentur (European Medicines Agency)|
+FCC|Food Chemicals Codex|
+G-BA|Gemeinsamer Bundesausschuss|
+GD|Gesellschaft für Dermopharmazie|
+GKV|Gesetzliche Krankenversicherung|
+GMP|Good Manufacturing Practice|
+GVP|Guideline on Good Pharmacovigilance Practices|
+HBA|Heilberufsausweis|
+HDL|High Density Lipoprotein|
+IQWiG|Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen|
+LDL|Low Density Lipoprotein|
+MDR|Medical Device Regulation|EU-Verordnung 2017/745
+MIR|Mittleres Infrarot|
+MPG|Medizinproduktegesetz|Veraltet: abgelöst durch MDR und MPDG
+MPV|Medizinprodukte-Verordnung|Veraltet: abgelöst durch MDR und MPDG
+NIR|Nahinfrarot|
+NRF|Neues Rezeptur-Formularium|
+pDL|Pharmazeutische Dienstleistung|
+PEI|Paul-Ehrlich-Institut|
+PhiP|Pharmazeut im Praktikum|
+PSUR|Periodic Safety Update Report|
+QM|Qualitätsmanagement|
+QMS|Qualitätsmanagementsystem|
+QPPV|Qualified Person for Pharmacovigilance|
+RKI|Robert Koch-Institut|
+SGB V|Sozialgesetzbuch, Fünftes Buch|
+STIKO|Ständige Impfkommission|
+TI|Telematikinfrastruktur|
+UAW|Unerwünschte Arzneimittelwirkung|
+USR|Urgent Safety Restriction|
+VOASG|Vor-Ort-Apotheken-Stärkungsgesetz|
+ZL|Zentrallaboratorium Deutscher Apotheker|
+ZLG|Zentralstelle der Länder für Gesundheitsschutz bei Arzneimitteln und Medizinprodukten|Im Buch verkürzt
